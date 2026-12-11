@@ -1,0 +1,18 @@
+{
+  "name": "Echo Words",
+  "short_name": "Echo Words",
+  "description": "符合大腦記憶原理的北歐風英語字彙隨身應用",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F6F3EC",
+  "theme_color": "#F6F3EC",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
