@@ -2230,7 +2230,7 @@ mark.hl {
 
         <!-- Sub-tabs inside Explore -->
         <div class="segmented-control" role="tablist">
-          <button class="seg-btn active" data-explore-tab="themes" role="tab" aria-selected="true">六大主題</button>
+          <button class="seg-btn active" data-explore-tab="themes" role="tab" aria-selected="true">主題分類</button>
           <button class="seg-btn" data-explore-tab="pairs" role="tab" aria-selected="false">易混淆配對</button>
           <button class="seg-btn" data-explore-tab="quiz" role="tab" aria-selected="false">搭配快測</button>
         </div>
@@ -5804,7 +5804,14 @@ window.VOCAB_CATEGORIES = [
     name: "易混淆配對",
     icon: "🔗",
     tone: "terracotta",
-    desc: "24 組最常讓人看錯的雙胞胎單字，對照著背一次搞定。"
+    desc: "30 組最常讓人看錯的雙胞胎單字，對照著背一次搞定。"
+  },
+  {
+    id: "notebook",
+    name: "筆記本擴充",
+    icon: "📓",
+    tone: "fjord",
+    desc: "從你的手寫藍筆筆記本精選整理的新增單字與片語，隨時專攻複習。"
   }
 ];
 
@@ -9169,6 +9176,6453 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
 ]);
 
 
+// Echo Words Vocabulary — Notebook Batch 1 (Pages 1–3)
+window.VOCAB_DATA = (window.VOCAB_DATA || []).concat([
+  // ==================== Page 1 ====================
+  {
+    id: "tap_water",
+    word: "tap water",
+    ipa: "/ˈtæp ˌwɔː.tər/",
+    pos: "n.",
+    meaning: "自來水",
+    category: "notebook",
+    collocations: ["safe tap water", "turn on the tap"],
+    example: {
+      en: "In most Nordic cities, **tap water** is clean enough to drink straight from the faucet.",
+      zh: "在大多數北歐城市，自來水乾淨到可以直接生飲。"
+    },
+    memory: {
+      type: "visual",
+      label: "日常畫面",
+      tip: "tap 是水龍頭開關：從水龍頭（tap）流出來的水就是自來水（對比 bottled water 瓶裝水）！"
+    },
+    derivatives: []
+  },
+  {
+    id: "immense",
+    word: "immense",
+    ipa: "/ɪˈmens/",
+    pos: "adj.",
+    meaning: "巨大的、龐大的、極大的",
+    category: "notebook",
+    collocations: ["immense pressure / value / scale"],
+    example: {
+      en: "Upgrading the regional power grid requires **immense** upfront investment.",
+      zh: "升級區域電網需要龐大的前期投資。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "im-（不能）+ mense（測量，同 measure）：大到「無法丈量」→ 巨大無比！"
+    },
+    derivatives: [
+      { word: "immensely", pos: "adv.", meaning: "極大地、非常地" }
+    ]
+  },
+  {
+    id: "recoup",
+    word: "recoup",
+    ipa: "/rɪˈkuːp/",
+    pos: "v.",
+    meaning: "收回（成本）、彌補（損失）",
+    category: "notebook",
+    collocations: ["recoup costs / losses / an investment"],
+    example: {
+      en: "It took three years for the studio to **recoup** its initial equipment **costs**.",
+      zh: "這間工作室花了三年才收回最初的設備成本。"
+    },
+    memory: {
+      type: "story",
+      label: "趣味聯想",
+      tip: "re-（拿回來）+ coup（聯想 coupon 折價券／收益）：把花出去的本錢「重新賺回來、補平虧損」！"
+    },
+    derivatives: [
+      { word: "recoupment", pos: "n.", meaning: "成本回收、補償" }
+    ]
+  },
+  // ==================== Page 2 ====================
+  {
+    id: "construct",
+    word: "construct",
+    ipa: "/kənˈstrʌkt/",
+    pos: "v. / n.",
+    meaning: "v. 構成、建造、構思；n. 概念建構",
+    category: "notebook",
+    collocations: ["construct an argument / model", "social construct"],
+    example: {
+      en: "Historians **construct** timelines from letters, maps, and trade ledgers.",
+      zh: "歷史學家透過信件、地圖與貿易帳冊建構出時間軸。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "con-（一起）+ struct（建造，同 structure 結構）：把零散元素「拼裝建成整體」→ 構成、建造！"
+    },
+    derivatives: [
+      { word: "construction", pos: "n.", meaning: "建造、建築、構造" },
+      { word: "constructive", pos: "adj.", meaning: "具建設性的" }
+    ]
+  },
+  {
+    id: "encompass",
+    word: "encompass",
+    ipa: "/ɪnˈkʌm.pəs/",
+    pos: "v.",
+    meaning: "包含、涵蓋、圍繞",
+    category: "notebook",
+    collocations: ["encompass a wide range of"],
+    example: {
+      en: "The new transit pass **encompasses** buses, ferries, and commuter rail.",
+      zh: "這張新的交通月票涵蓋公車、渡輪與通勤鐵路。"
+    },
+    memory: {
+      type: "visual",
+      label: "畫面聯想",
+      tip: "en-（包進來）+ compass（圓規）：用圓規「畫一個大圓把所有東西圈進來」→ 全面涵蓋、包含！"
+    },
+    derivatives: []
+  },
+  {
+    id: "school",
+    word: "school",
+    ipa: "/skuːl/",
+    pos: "n.",
+    meaning: "學派、流派（熟詞僻義）；魚群",
+    category: "notebook",
+    collocations: ["school of thought（思想學派）", "a school of fish"],
+    example: {
+      en: "Two rival **schools of thought** disagree on how best to curb inflation.",
+      zh: "兩個對立的學派對於如何有效抑制通膨意見分歧。"
+    },
+    memory: {
+      type: "story",
+      label: "熟詞僻義",
+      tip: "在學術與評論文章裡看到 **school of thought** 別翻成「思考學校」，是指共享同套理論的「學派」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "passage",
+    word: "passage",
+    ipa: "/ˈpæs.ɪdʒ/",
+    pos: "n.",
+    meaning: "（法案）通過；通道；文章段落；時間流逝",
+    category: "notebook",
+    collocations: ["passage of a bill / law", "passage of time"],
+    example: {
+      en: "The **passage of** the clean-air bill required months of bipartisan negotiation.",
+      zh: "潔淨空氣法案的通過歷經了數個月的跨黨派協商。"
+    },
+    memory: {
+      type: "root",
+      label: "多義串聯",
+      tip: "來自 pass（通過）：人走過去是「通道」、時間走過去是「流逝」、法案在議會過關就是「通過」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "put_forward",
+    word: "put forward",
+    ipa: "/pʊt ˈfɔːr.wərd/",
+    pos: "phr.",
+    meaning: "提出（建議、理論、候選人）",
+    category: "notebook",
+    collocations: ["put forward a proposal / theory", "put forth"],
+    example: {
+      en: "Urban planners **put forward** a bold plan to convert empty offices into housing.",
+      zh: "都市規劃師提出一項大膽計畫，將空置辦公室改建為住宅。"
+    },
+    memory: {
+      type: "visual",
+      label: "動作意象",
+      tip: "把想法「往前擺到桌面上（put forward）」給大家討論！和 **put forth** 幾乎同義。"
+    },
+    derivatives: [
+      { word: "put forth", pos: "phr.", meaning: "發表、提出（觀點或努力）" }
+    ]
+  },
+  {
+    id: "inundate",
+    word: "inundate",
+    ipa: "/ˈɪn.ʌn.deɪt/",
+    pos: "v.",
+    meaning: "淹沒、氾濫；使應接不暇、湧入壓倒",
+    category: "notebook",
+    collocations: ["be inundated with + 大量訊息 / 訂單"],
+    example: {
+      en: "After the viral review, the small bakery was **inundated with** online orders.",
+      zh: "爆紅評論一出，這間小烘焙坊瞬間被大量網路訂單淹沒。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根畫面",
+      tip: "in-（進入）+ und（波浪，同 redundant 溢出來）：像洪水巨浪「湧進來把人淹沒」→ 氾濫、應接不暇！必搭 with。"
+    },
+    derivatives: [
+      { word: "inundation", pos: "n.", meaning: "洪水氾濫；大量湧入" }
+    ]
+  },
+  {
+    id: "by_means_of",
+    word: "by means of",
+    ipa: "/baɪ miːnz əv/",
+    pos: "phr.",
+    meaning: "藉由…方法、透過…手段",
+    category: "notebook",
+    collocations: ["by means of + 工具 / 機制"],
+    example: {
+      en: "Deep-sea robots map the ocean floor **by means of** high-frequency sonar.",
+      zh: "深海機器人藉由高頻聲納繪製海底地形圖。"
+    },
+    memory: {
+      type: "story",
+      label: "正式連接片語",
+      tip: "means 單複數同形，指「方法、手段」（如 a means to an end）。**by means of** 就是更正式版的 through / using！"
+    },
+    derivatives: []
+  },
+  {
+    id: "thereby",
+    word: "thereby",
+    ipa: "/ˌðeəˈbaɪ/",
+    pos: "adv.",
+    meaning: "從而、藉此、因此（常接 V-ing 表自然結果）",
+    category: "notebook",
+    collocations: ["thereby + V-ing"],
+    example: {
+      en: "The plant installed solar panels, **thereby** cutting its annual electricity bill in half.",
+      zh: "該工廠安裝了太陽能板，從而將年度電費減半。"
+    },
+    memory: {
+      type: "story",
+      label: "邏輯轉折詞",
+      tip: "there（前述行為）+ by（藉由）：「藉由剛才那件事，從而造成…」！寫作與閱讀最愛接 V-ing，和 therefore / thus 同屬因果家族。"
+    },
+    derivatives: []
+  },
+  {
+    id: "cultivation",
+    word: "cultivation",
+    ipa: "/ˌkʌl.tɪˈveɪ.ʃən/",
+    pos: "n.",
+    meaning: "種植、耕作；培養（習慣、關係或品味）",
+    category: "notebook",
+    collocations: ["crop cultivation", "under cultivation"],
+    example: {
+      en: "Terraced hillsides made rice **cultivation** possible even in mountainous regions.",
+      zh: "梯田讓山區也得以進行稻作種植。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根聯想",
+      tip: "cult- = 耕耘照料（同 agriculture 農業 / culture 文化）：種田是耕作，用心經營人脈或品味也是 cultivate！"
+    },
+    derivatives: [
+      { word: "cultivate", pos: "v.", meaning: "耕作、種植；細心培養" }
+    ]
+  },
+  {
+    id: "pallid",
+    word: "pallid",
+    ipa: "/ˈpæl.ɪd/",
+    pos: "adj.",
+    meaning: "臉色慘白的；蒼白無力的、軟弱乏味的",
+    category: "notebook",
+    collocations: ["pallid complexion", "pallid imitation / defense"],
+    example: {
+      en: "Critics called the sequel a **pallid** imitation of the original film.",
+      zh: "影評人稱這部續集只是對原作蒼白無力的模仿。"
+    },
+    memory: {
+      type: "root",
+      label: "熟詞聯想",
+      tip: "開頭同 **pale**（蒼白的）！除了形容人「臉色毫無血色」，也常用來形容作品或論點「軟弱無力、毫無生氣」。"
+    },
+    derivatives: []
+  },
+  {
+    id: "hearing",
+    word: "hearing",
+    ipa: "/ˈhɪə.rɪŋ/",
+    pos: "n.",
+    meaning: "聽證會、法庭審訊（熟詞僻義）；聽力",
+    category: "notebook",
+    collocations: ["public / congressional hearing", "hold a hearing"],
+    example: {
+      en: "Regulators held a public **hearing** before deciding on the utility rate hike.",
+      zh: "監管機構在決定是否調漲公用事業費率前，舉行了一場公聽會。"
+    },
+    memory: {
+      type: "story",
+      label: "熟詞僻義",
+      tip: "法官或國會議員坐下來「聽取（hear）」雙方陳述證詞的正式會議 → 聽證會、審訊！"
+    },
+    derivatives: []
+  },
+  {
+    id: "impeachment",
+    word: "impeachment",
+    ipa: "/ɪmˈpiːtʃ.mənt/",
+    pos: "n.",
+    meaning: "彈劾案、對公職人員的正式指控",
+    category: "notebook",
+    collocations: ["impeachment proceedings / trial"],
+    example: {
+      en: "Constitutional scholars debated the legal threshold for **impeachment**.",
+      zh: "憲法學者就彈劾案的法律門檻展開辯論。"
+    },
+    memory: {
+      type: "story",
+      label: "幽默聯想",
+      tip: "記法：im- + **peach**（桃子）——想像國會議員氣到拿「桃子」丟失職官員並發起彈劾！注意 impeach 是提出指控，未必等於立刻免職。"
+    },
+    derivatives: [
+      { word: "impeach", pos: "v.", meaning: "彈劾；質疑（證人可信度）" }
+    ]
+  },
+  {
+    id: "sustain",
+    word: "sustain",
+    ipa: "/səˈsteɪn/",
+    pos: "v.",
+    meaning: "遭受（傷害或損失）；維持、支撐（成長或生命）",
+    category: "notebook",
+    collocations: ["sustain injuries / losses", "sustain growth"],
+    example: {
+      en: "Coastal bridges **sustained** minor structural damage during the typhoon.",
+      zh: "沿海橋樑在颱風期間遭受了輕微結構受損。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根雙義記",
+      tip: "sus-（在下方）+ tain（撐住，同 maintain）：① 撐住讓它不倒 → 維持支撐；② 硬撐著承受衝擊 → 遭受（損失／受傷）！"
+    },
+    derivatives: [
+      { word: "sustainable", pos: "adj.", meaning: "永續的、可長期維持的" },
+      { word: "sustained", pos: "adj.", meaning: "持續不斷的、長期的" }
+    ]
+  },
+  {
+    id: "amidst",
+    word: "amidst",
+    ipa: "/əˈmɪdst/",
+    pos: "prep.",
+    meaning: "在…之中、在…過程中（多指動盪或熱鬧氛圍）",
+    category: "notebook",
+    collocations: ["amidst uncertainty / controversy"],
+    example: {
+      en: "The firm launched its new service **amidst** growing concerns over data privacy.",
+      zh: "該公司在資料隱私疑慮升溫之際推出了這項新服務。"
+    },
+    memory: {
+      type: "root",
+      label: "拼字拆解",
+      tip: "a- + **mid**（中間，同 middle）+ -st：置身於某種情境的正中央！和 **amid** 完全同義，語氣略更書面優雅。"
+    },
+    derivatives: [
+      { word: "amid", pos: "prep.", meaning: "在…之中（簡潔版）" }
+    ]
+  },
+  {
+    id: "ascertain",
+    word: "ascertain",
+    ipa: "/ˌæs.əˈteɪn/",
+    pos: "v.",
+    meaning: "查明、弄清、確定（確切事實或原因）",
+    category: "notebook",
+    collocations: ["ascertain the cause / facts / truth"],
+    example: {
+      en: "Investigators examined flight logs to **ascertain** the exact cause of the delay.",
+      zh: "調查人員檢視飛航紀錄，以查明延誤的確切原因。"
+    },
+    memory: {
+      type: "root",
+      label: "熟詞藏裡面",
+      tip: "as- + **certain**（確定的）：調查到完全 **certain**（確定無疑）為止 → 查明、弄清！"
+    },
+    derivatives: []
+  },
+  {
+    id: "orbit",
+    word: "orbit",
+    ipa: "/ˈɔːr.bɪt/",
+    pos: "v. / n.",
+    meaning: "v. 繞軌道運行；n. 軌道、勢力範圍",
+    category: "notebook",
+    collocations: ["in orbit", "orbital variation"],
+    example: {
+      en: "Weather satellites **orbit** Earth continuously to track developing storms.",
+      zh: "氣象衛星持續繞地球軌道運行，以追蹤正在形成的風暴。"
+    },
+    memory: {
+      type: "visual",
+      label: "形狀聯想",
+      tip: "字首 **O** 就像一顆圓形軌道！天文文章必考形容詞 **orbital**（軌道的，如 orbital variation 軌道變化）。"
+    },
+    derivatives: [
+      { word: "orbital", pos: "adj.", meaning: "軌道的" }
+    ]
+  },
+  {
+    id: "asteroid",
+    word: "asteroid",
+    ipa: "/ˈæs.tər.ɔɪd/",
+    pos: "n.",
+    meaning: "小行星",
+    category: "notebook",
+    collocations: ["asteroid belt", "asteroid impact"],
+    example: {
+      en: "Many geologists link the dinosaur extinction to a massive **asteroid** impact.",
+      zh: "許多地質學家將恐龍滅絕與一次巨大的小行星撞擊連結起來。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "aster-（星星，同 astronomy 天文學 / astronaut 太空人）+ -oid（像…的）：長得像小星星在太空飄的岩石 → 小行星！"
+    },
+    derivatives: []
+  },
+  {
+    id: "barb",
+    word: "barb",
+    ipa: "/bɑːrb/",
+    pos: "n.",
+    meaning: "倒鉤（魚鉤或鐵絲網）；帶刺的尖刻話",
+    category: "notebook",
+    collocations: ["barbed wire（鐵絲網）", "trade barbs"],
+    example: {
+      en: "A honeybee's stinger has tiny **barbs** that anchor it in the skin.",
+      zh: "蜜蜂的螫針帶有細小倒鉤，會牢牢鉤住皮膚。"
+    },
+    memory: {
+      type: "visual",
+      label: "畫面聯想",
+      tip: "記住常見詞 **barbed wire**（有刺鐵絲網）！想像魚鉤或蜜蜂尾針上勾住拔不出來的小倒刺，也常比喻言辭帶刺。"
+    },
+    derivatives: [
+      { word: "barbed", pos: "adj.", meaning: "有倒鉤的；帶刺尖刻的" }
+    ]
+  },
+  {
+    id: "sting",
+    word: "sting",
+    ipa: "/stɪŋ/",
+    pos: "v. / n.",
+    meaning: "v. 刺痛、螫；使深受刺痛；n. 螫傷、螫針（stinger）",
+    category: "notebook",
+    collocations: ["bee stinger", "take the sting out of"],
+    example: {
+      en: "Cold winds made our cheeks **sting** during the morning walk.",
+      zh: "晨間散步時，寒風吹得我們臉頰隱隱刺痛。"
+    },
+    memory: {
+      type: "visual",
+      label: "字族串聯",
+      tip: "蜜蜂「螫（sting）」人的器官就是 **stinger**（螫針）；變化形不規則：sting - stung - stung！"
+    },
+    derivatives: [
+      { word: "stinger", pos: "n.", meaning: "（蜜蜂、蠍子的）螫針" }
+    ]
+  },
+  {
+    id: "clothesline",
+    word: "clothesline",
+    ipa: "/ˈkloʊðz.laɪn/",
+    pos: "n.",
+    meaning: "晾衣繩",
+    category: "notebook",
+    collocations: ["hang laundry on a clothesline"],
+    example: {
+      en: "Drying linen sheets outdoors on a **clothesline** saves energy and smells fresh.",
+      zh: "把亞麻床單晾在戶外晾衣繩上既省電又帶有清新氣息。"
+    },
+    memory: {
+      type: "visual",
+      label: "直覺合成詞",
+      tip: "clothes（衣服）+ line（繩索）＝院子裡拉起來掛衣服的晾衣繩！"
+    },
+    derivatives: []
+  },
+  {
+    id: "leafy",
+    word: "leafy",
+    ipa: "/ˈliː.fi/",
+    pos: "adj.",
+    meaning: "多葉的、枝葉茂密的、綠樹成蔭的",
+    category: "notebook",
+    collocations: ["leafy greens（深綠葉菜）", "leafy neighborhood"],
+    example: {
+      en: "The cafe sits on a quiet, **leafy** street lined with birch trees.",
+      zh: "這間咖啡館坐落在一條安靜、白樺樹成蔭的街道上。"
+    },
+    memory: {
+      type: "visual",
+      label: "詞根直覺",
+      tip: "leaf（樹葉）+ -y（充滿…的）＝綠葉茂密的！常形容「綠意盎然的社區」或「葉菜類蔬菜」。"
+    },
+    derivatives: []
+  },
+  {
+    id: "canopy",
+    word: "canopy",
+    ipa: "/ˈkæn.ə.pi/",
+    pos: "n.",
+    meaning: "樹冠層、樹蔭覆蓋；遮雨篷、華蓋",
+    category: "notebook",
+    collocations: ["forest canopy", "under a canopy of"],
+    example: {
+      en: "Sunlight barely filters through the dense tropical forest **canopy**.",
+      zh: "陽光幾乎難以穿透茂密的熱帶雨林樹冠層。"
+    },
+    memory: {
+      type: "visual",
+      label: "自然畫面",
+      tip: "想像走進森林抬頭看，大樹枝葉在頭頂交織成一把巨大的「天然綠色遮陽篷」→ 樹冠層、遮篷！"
+    },
+    derivatives: []
+  },
+  {
+    id: "counteract",
+    word: "counteract",
+    ipa: "/ˌkaʊn.tərˈækt/",
+    pos: "v.",
+    meaning: "對抗、中和、抵銷（負面影響或作用）",
+    category: "notebook",
+    collocations: ["counteract the effects of"],
+    example: {
+      en: "Regular stretching helps **counteract** the stiffness caused by sitting all day.",
+      zh: "規律伸展有助於抵銷整天久坐造成的身體僵硬。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "counter-（反向對抗）+ act（作用）：施加一個「反方向的作用力」把壞效果中和抵銷掉！"
+    },
+    derivatives: []
+  },
+  {
+    id: "compensate",
+    word: "compensate",
+    ipa: "/ˈkɒm.pən.seɪt/",
+    pos: "v.",
+    meaning: "補償、賠償；彌補、抵銷（不足之處）",
+    category: "notebook",
+    collocations: ["compensate for + 缺陷／損失", "financial compensation"],
+    example: {
+      en: "Clear signage can **compensate for** a store's tucked-away side-street location.",
+      zh: "清楚醒目的招牌能彌補店面位於隱密巷弄的劣勢。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根 + 介係詞",
+      tip: "com-（一起）+ pens（秤重、付錢，同 expense）：在天平另一端放上砝碼讓兩邊平衡！記住必搭 **compensate for**（彌補某不足）。"
+    },
+    derivatives: [
+      { word: "compensation", pos: "n.", meaning: "賠償金、薪酬福利；補償" }
+    ]
+  },
+  {
+    id: "shrink",
+    word: "shrink",
+    ipa: "/ʃrɪŋk/",
+    pos: "v.",
+    meaning: "縮減、縮小、萎縮（市場、份額或衣物縮水）",
+    category: "notebook",
+    collocations: ["shrink by + 百分比", "shrinking market / workforce"],
+    example: {
+      en: "Print newspaper circulation has continued to **shrink** over the past decade.",
+      zh: "紙本報紙的發行量在過去十年間持續萎縮。"
+    },
+    memory: {
+      type: "story",
+      label: "不規則三態",
+      tip: "毛衣洗完縮水、市場規模變小都用 shrink！三態順口溜：shrink - shrank - shrunk。"
+    },
+    derivatives: [
+      { word: "shrinkage", pos: "n.", meaning: "縮水、收縮量；零售庫存損耗" }
+    ]
+  },
+  {
+    id: "contaminate",
+    word: "contaminate",
+    ipa: "/kənˈtæm.ɪ.neɪt/",
+    pos: "v.",
+    meaning: "汙染、弄髒、使受毒物或細菌感染",
+    category: "notebook",
+    collocations: ["contaminate groundwater / food", "cross-contamination"],
+    example: {
+      en: "Industrial runoff can **contaminate** nearby rivers if left unfiltered.",
+      zh: "工業廢水若未經濾除，可能會汙染鄰近河川。"
+    },
+    memory: {
+      type: "story",
+      label: "近義區分",
+      tip: "pollute 偏指大範圍環境空氣／水汙染；**contaminate** 更強調「原本純淨的食物、樣本或水源混入了髒東西／細菌」而不能再用了！"
+    },
+    derivatives: [
+      { word: "contamination", pos: "n.", meaning: "汙染、玷汙" },
+      { word: "contaminant", pos: "n.", meaning: "汙染物、雜質" }
+    ]
+  },
+  {
+    id: "monastery",
+    word: "monastery",
+    ipa: "/ˈmɒn.ə.stər.i/",
+    pos: "n.",
+    meaning: "修道院、僧院",
+    category: "notebook",
+    collocations: ["medieval monastery"],
+    example: {
+      en: "Centuries ago, scholars copied rare manuscripts inside quiet stone **monasteries**.",
+      zh: "數世紀前，學者在寧靜的石造修道院裡抄寫珍貴手稿。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "mono-（單一獨處，同 monk 僧侶）+ -ery（場所）：修士遠離塵囂、獨自清修的地方 → 修道院！"
+    },
+    derivatives: [
+      { word: "monastic", pos: "adj.", meaning: "修道院的、簡樸苦修的" }
+    ]
+  },
+  {
+    id: "bombard",
+    word: "bombard",
+    ipa: "/bɒmˈbɑːrd/",
+    pos: "v.",
+    meaning: "炮轟；接連不斷地提出（問題、廣告或粒子撞擊）",
+    category: "notebook",
+    collocations: ["bombard someone with + 問題 / 廣告"],
+    example: {
+      en: "Shoppers today are **bombarded with** promotional emails every morning.",
+      zh: "現今消費者每天早上都被排山倒海的促銷郵件轟炸。"
+    },
+    memory: {
+      type: "visual",
+      label: "畫面聯想",
+      tip: "開頭就是 **bomb**（炸彈）！除了真的炮擊，最常用被動 **be bombarded with** 比喻被訊息、提問或宇宙粒子不斷轟炸！"
+    },
+    derivatives: [
+      { word: "bombardment", pos: "n.", meaning: "轟炸、連番衝擊" }
+    ]
+  },
+  {
+    id: "vaporize",
+    word: "vaporize",
+    ipa: "/ˈveɪ.pə.raɪz/",
+    pos: "v.",
+    meaning: "使蒸發、氣化；瞬間化為烏有",
+    category: "notebook",
+    collocations: ["vaporize on impact"],
+    example: {
+      en: "Extreme heat from the meteorite impact instantly **vaporized** surrounding ice.",
+      zh: "隕石撞擊產生的極端高溫瞬間使周圍冰層氣化蒸發。"
+    },
+    memory: {
+      type: "root",
+      label: "同源字拆解",
+      tip: "vapor（水蒸氣）+ -ize（使成為）：瞬間變成一團蒸氣煙消雲散！"
+    },
+    derivatives: [
+      { word: "vapor", pos: "n.", meaning: "蒸氣、水氣（如 water vapor）" }
+    ]
+  },
+  {
+    id: "notion",
+    word: "notion",
+    ipa: "/ˈnoʊ.ʃən/",
+    pos: "n.",
+    meaning: "概念、觀念、想法、主張",
+    category: "notebook",
+    collocations: ["challenge / dispel the notion that"],
+    example: {
+      en: "Recent studies challenge the **notion that** multitasking improves efficiency.",
+      zh: "近期研究挑戰了「多工處理能提升效率」的觀念。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根聯想",
+      tip: "not- = 知道（同 note / notify）：腦海裡形成的一個「觀念想法」。超常用句型：the notion that + 同位語子句。"
+    },
+    derivatives: []
+  },
+  {
+    id: "thesis",
+    word: "thesis",
+    ipa: "/ˈθiː.sɪs/",
+    pos: "n.",
+    meaning: "論點、核心論斷；學位論文",
+    category: "notebook",
+    collocations: ["central thesis", "support a thesis"],
+    example: {
+      en: "The book's central **thesis** is that walkable neighborhoods foster stronger community ties.",
+      zh: "這本書的核心論點在於，適合步行的社區能培養更緊密的鄰里連結。"
+    },
+    memory: {
+      type: "root",
+      label: "單複數與詞族",
+      tip: "單數 thesis，複數把 -is 改成 -es（theses）。前面學過的 **hypothesis**（hypo- 下面 + thesis）就是在正式論點之前的「假說」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "cold_snap",
+    word: "cold snap",
+    ipa: "/ˈkoʊld snæp/",
+    pos: "n.",
+    meaning: "突如其來的寒流、短暫驟冷天氣",
+    category: "notebook",
+    collocations: ["a sudden cold snap"],
+    example: {
+      en: "An unexpected spring **cold snap** damaged blossoms across the apple orchards.",
+      zh: "一場突如其來的春季寒流凍傷了蘋果園裡的花苞。"
+    },
+    memory: {
+      type: "visual",
+      label: "聲音聯想",
+      tip: "snap 是「啪」一聲瞬間彈指：氣溫像彈指一樣「突然驟降」的一波冷空氣 → 寒流！"
+    },
+    derivatives: []
+  },
+  {
+    id: "in_turn",
+    word: "in turn",
+    ipa: "/ɪn tɜːrn/",
+    pos: "phr.",
+    meaning: "進而、反過來、相應地；輪流依序",
+    category: "notebook",
+    collocations: ["which in turn + V"],
+    example: {
+      en: "Lower shipping costs reduce retail prices, which **in turn** boosts consumer demand.",
+      zh: "運費下降會壓低零售價格，進而推升消費需求。"
+    },
+    memory: {
+      type: "story",
+      label: "因果鏈神片語",
+      tip: "閱讀長句必認識 **which in turn** ＝「這又反過來／進而導致下一個連鎖效應（A → B → C）」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "physiological",
+    word: "physiological",
+    ipa: "/ˌfɪz.i.əˈlɒdʒ.ɪ.kəl/",
+    pos: "adj.",
+    meaning: "生理上的、身體機能的（對比 psychological 心理的）",
+    category: "notebook",
+    collocations: ["physiological response / stress"],
+    example: {
+      en: "Deep breathing triggers measurable **physiological** changes such as a slower heart rate.",
+      zh: "深呼吸會引發可量測的生理變化，例如心率放緩。"
+    },
+    memory: {
+      type: "pair",
+      label: "形近對比",
+      tip: "開頭 **phys-** 同 physical（身體的）→ 生理上的；開頭 **psych-** 才是 psychological（心理上的）！科學文章常把兩者並排比較。"
+    },
+    derivatives: [
+      { word: "physiology", pos: "n.", meaning: "生理學、生理機能" }
+    ]
+  },
+  {
+    id: "ponder",
+    word: "ponder",
+    ipa: "/ˈpɒn.dər/",
+    pos: "v.",
+    meaning: "沉思、仔細反覆思考",
+    category: "notebook",
+    collocations: ["ponder a question / decision"],
+    example: {
+      en: "Board members paused to **ponder** the long-term impact of entering a new market.",
+      zh: "董事會成員停下來沉思進入新市場的長期影響。"
+    },
+    memory: {
+      type: "visual",
+      label: "畫面聯想",
+      tip: "字根 pond- 原意是「重量」（同 pound 磅）：在心裡把一個問題「反覆掂量份量」；也可想像坐在平靜池塘（pond）邊安靜沉思！"
+    },
+    derivatives: []
+  },
+  {
+    id: "presume",
+    word: "presume",
+    ipa: "/prɪˈzjuːm/",
+    pos: "v.",
+    meaning: "推定、假定、認定（在無反證前合理推測）",
+    category: "notebook",
+    collocations: ["presume that", "be presumed innocent"],
+    example: {
+      en: "In many legal systems, defendants are **presumed** innocent until proven guilty.",
+      zh: "在許多法律體系中，被告在被證明有罪前皆推定為無罪。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "pre-（事先）+ sume（拿取，同 assume）：根據常理「先假定認定如此」！衍生字 **presumably**（大概、按理說）在評論文章超高頻。"
+    },
+    derivatives: [
+      { word: "presumably", pos: "adv.", meaning: "大概、按理推測" },
+      { word: "presumption", pos: "n.", meaning: "推定、假定；冒昧" }
+    ]
+  },
+  {
+    id: "other_than",
+    word: "other than",
+    ipa: "/ˈʌð.ər ðæn/",
+    pos: "phr.",
+    meaning: "除了…之外、不同於",
+    category: "notebook",
+    collocations: ["other than + N", "none other than"],
+    example: {
+      en: "The study found no major side effects **other than** mild drowsiness.",
+      zh: "研究發現除了輕微嗜睡之外，沒有其他重大副作用。"
+    },
+    memory: {
+      type: "story",
+      label: "高頻排除片語",
+      tip: "在否定句或問句裡等於 **except**（除了…之外），閱讀邏輯條件時要特別留心它排除掉的項目！"
+    },
+    derivatives: []
+  },
+  {
+    id: "snipe",
+    word: "snipe",
+    ipa: "/snaɪp/",
+    pos: "v.",
+    meaning: "暗中抨擊、挑刺冷箭批評；狙擊",
+    category: "notebook",
+    collocations: ["snipe at someone", "political sniping"],
+    example: {
+      en: "Rival campaigns spent the final week **sniping at** each other's tax proposals.",
+      zh: "對立陣營在最後一週不斷互相挑刺攻擊彼此的稅改提案。"
+    },
+    memory: {
+      type: "visual",
+      label: "畫面聯想",
+      tip: "就是狙擊手 **sniper** 的動詞！引申為躲在暗處「放冷箭、言詞抨擊挑毛病」，常搭介係詞 at。"
+    },
+    derivatives: [
+      { word: "sniping", pos: "n.", meaning: "暗中言詞攻擊、互相挑刺" }
+    ]
+  },
+  {
+    id: "outstrip",
+    word: "outstrip",
+    ipa: "/ˌaʊtˈstrɪp/",
+    pos: "v.",
+    meaning: "超過、凌駕、遠遠跑在…前面（尤指需求超過供給）",
+    category: "notebook",
+    collocations: ["demand outstrips supply", "outstrip expectations"],
+    example: {
+      en: "Orders for electric bikes quickly **outstripped** the factory's monthly capacity.",
+      zh: "電動自行車的訂單迅速超過了工廠每月的產能。"
+    },
+    memory: {
+      type: "root",
+      label: "字首直覺",
+      tip: "out-（超越勝過，同 outperform / outweigh）：在賽道上把對手「甩在後頭」→ 遠遠超過！商業最常考：demand outstrips supply（供不應求）。"
+    },
+    derivatives: []
+  },
+  {
+    id: "boldface",
+    word: "boldface",
+    ipa: "/ˈboʊld.feɪs/",
+    pos: "n. / adj.",
+    meaning: "粗體字、黑體字",
+    category: "notebook",
+    collocations: ["in boldface", "boldface type"],
+    example: {
+      en: "Key terms are printed in **boldface** so readers can scan the page quickly.",
+      zh: "關鍵術語以粗體印出，讓讀者能快速瀏覽頁面。"
+    },
+    memory: {
+      type: "visual",
+      label: "排版直覺",
+      tip: "bold（加粗）+ face（字體 typeface）＝文章中「加粗的黑體字」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "cache",
+    word: "cache",
+    ipa: "/kæʃ/",
+    pos: "n. / v.",
+    meaning: "n. 貯藏處、快取記憶體；v. 偷偷貯藏起來",
+    category: "notebook",
+    collocations: ["food cache", "clear browser cache"],
+    example: {
+      en: "Scrub jays **cache** thousands of acorns each autumn to survive the winter.",
+      zh: "叢鴉每年秋天都會貯藏數千顆橡實以度過寒冬。"
+    },
+    memory: {
+      type: "story",
+      label: "發音亮點",
+      tip: "發音完全同 **cash**（/kæʃ/）！動物藏糧食或電腦暫存資料的「快取（cache）」都是把寶貝先「藏起來備用」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "rot",
+    word: "rot",
+    ipa: "/rɒt/",
+    pos: "v. / n.",
+    meaning: "v. 腐爛、腐敗、腐蝕；n. 腐朽",
+    category: "notebook",
+    collocations: ["rot away", "rotted wood"],
+    example: {
+      en: "Without proper ventilation, damp wooden beams can gradually **rot**.",
+      zh: "如果缺乏適當通風，潮濕的木樑可能會逐漸腐爛。"
+    },
+    memory: {
+      type: "visual",
+      label: "熟詞串聯",
+      tip: "常看影評網「爛番茄 Rotten Tomatoes」的 **rotten** 就是它的形容詞！過去式雙寫 t：rotted。"
+    },
+    derivatives: [
+      { word: "rotten", pos: "adj.", meaning: "腐爛的、變質的" }
+    ]
+  },
+  {
+    id: "perishable",
+    word: "perishable",
+    ipa: "/ˈper.ɪ.ʃə.bəl/",
+    pos: "adj.",
+    meaning: "易腐敗的、容易變質的（如生鮮食品）",
+    category: "notebook",
+    collocations: ["perishable goods / produce"],
+    example: {
+      en: "Refrigerated trucks are essential for shipping **perishable** berries across long distances.",
+      zh: "冷藏貨車對於長途運送易腐敗的莓果至關重要。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "perish（消亡、腐壞）+ -able（容易…的）：放不久就容易壞掉的生鮮食品！反義 **nonperishable** 就是罐頭、乾糧等耐放食品。"
+    },
+    derivatives: [
+      { word: "perish", pos: "v.", meaning: "喪生、腐壞消亡" },
+      { word: "nonperishable", pos: "adj.", meaning: "不易腐壞的、可久放的" }
+    ]
+  },
+  // ==================== Page 3 ====================
+  {
+    id: "contribute_to",
+    word: "contribute to",
+    ipa: "/kənˈtrɪb.juːt tuː/",
+    pos: "phr.",
+    meaning: "導致、促成（某結果，好壞皆可）；貢獻於",
+    category: "notebook",
+    collocations: ["contribute to + 結果／問題"],
+    example: {
+      en: "Poor insulation directly **contributes to** higher winter heating bills.",
+      zh: "隔熱不佳會直接導致冬季暖氣費升高。"
+    },
+    memory: {
+      type: "story",
+      label: "閱讀必注意語氣",
+      tip: "別只記「做好事貢獻」！在科學與商業文章裡，**contribute to** 經常中性表示「是造成某問題的原因之一（導致、促成）」。"
+    },
+    derivatives: [
+      { word: "contribution", pos: "n.", meaning: "貢獻、促成因素" }
+    ]
+  },
+  {
+    id: "acclaim",
+    word: "acclaim",
+    ipa: "/əˈkleɪm/",
+    pos: "n. / v.",
+    meaning: "n. 高度讚譽、好評；v. 公開稱讚",
+    category: "notebook",
+    collocations: ["critical / popular acclaim", "widely acclaimed"],
+    example: {
+      en: "The architect received international **acclaim** for her timber library design.",
+      zh: "這位建築師憑藉木造圖書館設計贏得國際高度讚譽。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "ac-（向著）+ claim（呼喊，同 exclaim）：大家齊聲「叫好歡呼」→ 高度讚譽！常見搭配 receive popular acclaim。"
+    },
+    derivatives: [
+      { word: "acclaimed", pos: "adj.", meaning: "備受讚譽的（如 critically acclaimed）" }
+    ]
+  },
+  {
+    id: "regain",
+    word: "regain",
+    ipa: "/rɪˈɡeɪn/",
+    pos: "v.",
+    meaning: "重新獲得、恢復（地位、信心或體力）",
+    category: "notebook",
+    collocations: ["regain market share / momentum / trust"],
+    example: {
+      en: "Consistent service quality helped the airline **regain** passenger trust.",
+      zh: "穩定一致的服務品質幫助這家航空公司重拾旅客信任。"
+    },
+    memory: {
+      type: "root",
+      label: "直覺拆字",
+      tip: "re-（重新）+ gain（獲得）＝失去後再贏回來、恢復原有水準！"
+    },
+    derivatives: []
+  },
+  {
+    id: "mass",
+    word: "mass",
+    ipa: "/mæs/",
+    pos: "n. / adj.",
+    meaning: "n. 質量（物理）、大量、大眾；adj. 大規模的",
+    category: "notebook",
+    collocations: ["mass production", "body mass", "critical mass"],
+    example: {
+      en: "Standardized parts enabled **mass** production and lowered consumer prices.",
+      zh: "標準化零件使大量生產成為可能，並降低了消費價格。"
+    },
+    memory: {
+      type: "story",
+      label: "一字三用",
+      tip: "物理指物體的「質量」、商管指「大量生產（mass production）」與「大眾市場（mass market）」、形容詞則是 massive（龐大的）。"
+    },
+    derivatives: [
+      { word: "massive", pos: "adj.", meaning: "龐大的、大規模的" }
+    ]
+  },
+  {
+    id: "exhaust",
+    word: "exhaust",
+    ipa: "/ɪɡˈzɔːst/",
+    pos: "v. / n.",
+    meaning: "v. 耗盡、用完（資源或選項）；使筋疲力盡；n. 廢氣",
+    category: "notebook",
+    collocations: ["exhaust supplies / options", "exhaust emissions"],
+    example: {
+      en: "Rapid mining could **exhaust** the region's shallow copper reserves within a decade.",
+      zh: "快速開採可能會在十年內耗盡該地區的淺層銅礦儲量。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根聯想",
+      tip: "ex-（向外抽空）+ haust（汲取）：把水井「整個抽乾用完」→ 耗盡！也記得它兩個不同意思的形容詞：exhausting（累人的）vs exhaustive（詳盡的）。",
+      pairedWith: "exhaustive"
+    },
+    derivatives: []
+  },
+  {
+    id: "sabbatical",
+    word: "sabbatical",
+    ipa: "/səˈbæt.ɪ.kəl/",
+    pos: "n.",
+    meaning: "休學術假、帶薪長休進修假",
+    category: "notebook",
+    collocations: ["take a sabbatical", "on sabbatical"],
+    example: {
+      en: "She took a six-month **sabbatical** in Sweden to finish writing her book.",
+      zh: "她休了六個月的進修長假待在瑞典，專心完成她的著作。"
+    },
+    memory: {
+      type: "story",
+      label: "詞源故事",
+      tip: "來自 Sabbath（安息日）：古代每七年讓土地休耕一年，現在演變成教授或資深員工每工作數年放一次充電的「學術長假」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "slacken",
+    word: "slacken",
+    ipa: "/ˈslæk.ən/",
+    pos: "v.",
+    meaning: "放緩、減弱、鬆弛（需求、速度或力道）",
+    category: "notebook",
+    collocations: ["demand / pace slackens", "slackening growth"],
+    example: {
+      en: "Housing demand began to **slacken** as borrowing costs climbed.",
+      zh: "隨著借貸成本攀升，購屋需求開始放緩減弱。"
+    },
+    memory: {
+      type: "visual",
+      label: "繩索畫面",
+      tip: "slack 是繩子「鬆垮沒拉緊」＋ -en（變得）：原本繃緊加速的節奏「鬆下來、慢下來」→ 減弱放緩！"
+    },
+    derivatives: [
+      { word: "slack", pos: "adj. / n.", meaning: "鬆弛的、蕭條的；餘裕空間" }
+    ]
+  },
+  {
+    id: "reproduce",
+    word: "reproduce",
+    ipa: "/ˌriː.prəˈdjuːs/",
+    pos: "v.",
+    meaning: "繁殖、生殖；複製、重現（實驗結果或藝術品）",
+    category: "notebook",
+    collocations: ["reproduce asexually / sexually", "reproduce results"],
+    example: {
+      en: "Other labs must be able to **reproduce** the findings for a study to gain acceptance.",
+      zh: "其他實驗室必須能重現相同結果，一項研究才會獲得認可。"
+    },
+    memory: {
+      type: "root",
+      label: "雙領域記法",
+      tip: "re-（再次）+ produce（產出）：生物「再次產出下一代」＝繁殖；科學界「再次做出同樣結果」＝可重複驗證！"
+    },
+    derivatives: [
+      { word: "reproduction", pos: "n.", meaning: "繁殖；複製品、重現" },
+      { word: "reproducible", pos: "adj.", meaning: "可重現的、可複製的" }
+    ]
+  },
+  {
+    id: "offspring",
+    word: "offspring",
+    ipa: "/ˈɒf.spriŋ/",
+    pos: "n.",
+    meaning: "後代、子代、幼崽（單複數同形！）",
+    category: "notebook",
+    collocations: ["produce / raise offspring"],
+    example: {
+      en: "Emperor penguins take turns keeping their **offspring** warm on the ice.",
+      zh: "皇帝企鵝會輪流在冰上替牠們的幼崽保暖。"
+    },
+    memory: {
+      type: "visual",
+      label: "畫面 + 語法提醒",
+      tip: "off（分支出來）+ spring（湧現、嫩芽）：從父母「冒出來的新生命」→ 後代！特別注意：**單複數同形**，絕不加 s！"
+    },
+    derivatives: []
+  },
+  {
+    id: "membrane",
+    word: "membrane",
+    ipa: "/ˈmem.breɪn/",
+    pos: "n.",
+    meaning: "薄膜、細胞膜、生物皮膜",
+    category: "notebook",
+    collocations: ["cell membrane", "thin membrane"],
+    example: {
+      en: "Water passes through the semipermeable **membrane** while salt stays behind.",
+      zh: "水分穿透半透薄膜，而鹽分則被留在另一側。"
+    },
+    memory: {
+      type: "visual",
+      label: "自然意象",
+      tip: "生物與淨水科技常見字！像包在細胞或蛋殼內側那層薄薄柔韌的「膜（cell membrane 細胞膜）」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "cartilage",
+    word: "cartilage",
+    ipa: "/ˈkɑːr.təl.ɪdʒ/",
+    pos: "n.",
+    meaning: "軟骨（關節、鼻樑、耳朵裡的彈性組織）",
+    category: "notebook",
+    collocations: ["joint cartilage"],
+    example: {
+      en: "Sharks have skeletons made entirely of flexible **cartilage** rather than hard bone.",
+      zh: "鯊魚的骨架完全由具彈性的軟骨構成，而非硬骨。"
+    },
+    memory: {
+      type: "story",
+      label: "生物常識記憶",
+      tip: "摸摸自己的耳朵或鼻尖——那塊軟軟有彈性、保護骨頭不互相摩擦的組織就是 **cartilage**（軟骨）！"
+    },
+    derivatives: []
+  },
+  {
+    id: "perilous",
+    word: "perilous",
+    ipa: "/ˈper.əl.əs/",
+    pos: "adj.",
+    meaning: "危險的、險峻的、充滿風險的",
+    category: "notebook",
+    collocations: ["perilous journey / condition"],
+    example: {
+      en: "Thick fog made the mountain pass **perilous** for early-morning drivers.",
+      zh: "濃霧讓這段山路對清晨駕駛來說險象環生。"
+    },
+    memory: {
+      type: "root",
+      label: "同源字拆解",
+      tip: "來自 **peril**（嚴重危險）+ -ous：充滿危機的！片語 **at your own peril** 指「後果自負」。"
+    },
+    derivatives: [
+      { word: "peril", pos: "n.", meaning: "嚴重危險、險境" }
+    ]
+  },
+  {
+    id: "lithosphere",
+    word: "lithosphere",
+    ipa: "/ˈlɪθ.ə.sfɪər/",
+    pos: "n.",
+    meaning: "岩石圈、地殼外層（地質學）",
+    category: "notebook",
+    collocations: ["Earth's lithosphere", "plate tectonics"],
+    example: {
+      en: "Earth's **lithosphere** is broken into giant tectonic plates that shift slowly.",
+      zh: "地球的岩石圈分裂成巨大的構造板塊，並緩慢移動。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "litho-（石頭，同 Paleolithic 舊石器時代）+ sphere（球層，同 atmosphere 大氣層）：包覆地球的「岩石外殼層」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "advent",
+    word: "advent",
+    ipa: "/ˈæd.vent/",
+    pos: "n.",
+    meaning: "出現、到來、問世（尤指重要技術或新時代）",
+    category: "notebook",
+    collocations: ["with the advent of + 新科技／時代"],
+    example: {
+      en: "**With the advent of** mobile banking, visits to physical branches fell sharply.",
+      zh: "隨著行動銀行的出現，前往實體分行的次數大幅下降。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "ad-（來到）+ vent（走來，同 event / adventure）：一件具時代意義的新事物「正式降臨到來」！常搭 **with the advent of**。"
+    },
+    derivatives: []
+  },
+  {
+    id: "prescient",
+    word: "prescient",
+    ipa: "/ˈpreʃ.ənt/",
+    pos: "adj.",
+    meaning: "有先見之明的、具預知能力的",
+    category: "notebook",
+    collocations: ["prescient warning / insight"],
+    example: {
+      en: "Her 2015 essay on supply-chain fragility now reads as remarkably **prescient**.",
+      zh: "她 2015 年關於供應鏈脆弱性的文章，如今讀來極具先見之明。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "pre-（事先）+ sci（知道，同 science 科學）：比別人都「提早知道未來趨勢」→ 先知先覺、有遠見！"
+    },
+    derivatives: [
+      { word: "prescience", pos: "n.", meaning: "先見之明、預見力" }
+    ]
+  },
+  {
+    id: "considerable",
+    word: "considerable",
+    ipa: "/kənˈsɪd.ər.ə.bəl/",
+    pos: "adj.",
+    meaning: "相當大的、可觀的、值得重視的",
+    category: "notebook",
+    collocations: ["considerable amount / effort / impact"],
+    example: {
+      en: "Restoring the historic theater required **considerable** time and craftsmanship.",
+      zh: "修復這座歷史劇院耗費了相當可觀的時間與工藝。"
+    },
+    memory: {
+      type: "pair",
+      label: "形近區分",
+      tip: "別跟 **considerate**（體貼的）搞混！consider**able**（值得列入考慮的份量 → 相當大／可觀的）；consider**ate** 才是「善解人意、體貼的」！副詞 considerably 也超常見。"
+    },
+    derivatives: [
+      { word: "considerably", pos: "adv.", meaning: "顯著地、相當大地" }
+    ]
+  },
+  {
+    id: "displacement",
+    word: "displacement",
+    ipa: "/dɪsˈpleɪs.mənt/",
+    pos: "n.",
+    meaning: "取代、位移、迫遷（居民或人力被擠走）",
+    category: "notebook",
+    collocations: ["job displacement", "population displacement"],
+    example: {
+      en: "City planners introduced rent caps to prevent resident **displacement**.",
+      zh: "都市規劃師推出租金上限，以防止原住戶被迫遷離。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "dis-（離開）+ place（位置）：把原本在那個位子上的人或物「挪走取代」→ 位移、被迫遷離、替代！"
+    },
+    derivatives: [
+      { word: "displace", pos: "v.", meaning: "取代、替代；迫使離開家園" }
+    ]
+  },
+  {
+    id: "homologous",
+    word: "homologous",
+    ipa: "/həˈmɒl.ə.ɡəs/",
+    pos: "adj.",
+    meaning: "同源的、結構對應一致的（生物演化或化學）",
+    category: "notebook",
+    collocations: ["homologous structures"],
+    example: {
+      en: "A whale's flipper and a human arm are **homologous** structures sharing a common ancestor.",
+      zh: "鯨魚的鰭與人類的手臂是源自共同祖先的同源構造。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解 + 對比",
+      tip: "homo-（相同）+ log（比例、關聯）：演化起源「相同」的構造叫 **homologous**（名詞 homology 同源性）；只是功能相似但起源不同則是 **analogous**（類比的）！",
+      pairedWith: "analogous"
+    },
+    derivatives: [
+      { word: "homology", pos: "n.", meaning: "同源性、一致性" }
+    ]
+  },
+  {
+    id: "analogous",
+    word: "analogous",
+    ipa: "/əˈnæl.ə.ɡəs/",
+    pos: "adj.",
+    meaning: "類似的、可比擬的（結構或功能上能作類比）",
+    category: "notebook",
+    collocations: ["be analogous to + N"],
+    example: {
+      en: "A bird's wing is functionally **analogous to** an insect's wing, though structurally different.",
+      zh: "鳥類的翅膀在功能上可比擬昆蟲的翅膀，儘管結構不同。"
+    },
+    memory: {
+      type: "root",
+      label: "詞族打包 + 介係詞",
+      tip: "來自 **analogy**（類比、比喻）！必搭介係詞 **to**（analogous to）。對照 **homologous**（同源的）一起記，自然科學文章秒懂！",
+      pairedWith: "homologous"
+    },
+    derivatives: [
+      { word: "analogy", pos: "n.", meaning: "類比、比喻（常搭 draw an analogy）" },
+      { word: "analog", pos: "n. / adj.", meaning: "相似物；類比訊號的（對比 digital）" }
+    ]
+  },
+  {
+    id: "frost",
+    word: "frost",
+    ipa: "/frɒst/",
+    pos: "n.",
+    meaning: "霜、嚴寒結霜天氣",
+    category: "notebook",
+    collocations: ["early / late frost", "frost damage"],
+    example: {
+      en: "Vineyard growers cover young vines overnight whenever **frost** is forecast.",
+      zh: "每當氣象預報會結霜，葡萄園農夫就會在夜間覆蓋保護幼藤。"
+    },
+    memory: {
+      type: "visual",
+      label: "畫面聯想",
+      tip: "跟 freeze（結冰）同家族！冬天清晨草地和窗玻璃上那層白白晶瑩的「霜」就是 frost。"
+    },
+    derivatives: [
+      { word: "frosty", pos: "adj.", meaning: "結霜嚴寒的；冷淡不友善的" }
+    ]
+  },
+  {
+    id: "haze",
+    word: "haze",
+    ipa: "/heɪz/",
+    pos: "n.",
+    meaning: "薄霧、霾、煙霧；思緒模糊",
+    category: "notebook",
+    collocations: ["thick / summer haze", "in a haze"],
+    example: {
+      en: "Distant mountain ridges softened into pale blue silhouettes behind the morning **haze**.",
+      zh: "遠方山脊在晨間薄霧後方柔和成淡藍色的剪影。"
+    },
+    memory: {
+      type: "visual",
+      label: "自然畫面",
+      tip: "比 fog（濃霧）薄而乾、常帶煙塵或微光感的「薄霧／霾」！形容詞 **hazy** 也指「記憶模糊不清」。"
+    },
+    derivatives: [
+      { word: "hazy", pos: "adj.", meaning: "薄霧籠罩的；模糊不清的" }
+    ]
+  },
+  {
+    id: "dissipate",
+    word: "dissipate",
+    ipa: "/ˈdɪs.ɪ.peɪt/",
+    pos: "v.",
+    meaning: "消散、驅散（霧氣、熱量、疑慮）；揮霍浪費",
+    category: "notebook",
+    collocations: ["heat / fog / fears dissipate"],
+    example: {
+      en: "Once the morning sun warmed the valley, the low **haze** quickly **dissipated**.",
+      zh: "當晨光溫暖山谷後，低空薄霧便迅速消散。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根畫面",
+      tip: "dis-（四處散開）+ sip（拋灑）：像熱氣或雲霧「往四面八方慢慢散掉不見」→ 消散、消除！"
+    },
+    derivatives: [
+      { word: "dissipation", pos: "n.", meaning: "消散、耗散" }
+    ]
+  },
+  {
+    id: "virtually",
+    word: "virtually",
+    ipa: "/ˈvɜːr.tʃu.ə.li/",
+    pos: "adv.",
+    meaning: "幾乎、實際上（99% 接近全部）；虛擬地",
+    category: "notebook",
+    collocations: ["virtually impossible / identical / all"],
+    example: {
+      en: "Without fast charging, long-distance trips were **virtually** impractical for early electric cars.",
+      zh: "在沒有快充的情況下，長途旅行對早期電動車而言幾乎不切實際。"
+    },
+    memory: {
+      type: "story",
+      label: "熟詞高頻義",
+      tip: "在閱讀文章裡 90% 不是指「VR 虛擬實境」，而是 **almost / practically**（幾乎、實質上）！"
+    },
+    derivatives: []
+  },
+  {
+    id: "bring_about",
+    word: "bring about",
+    ipa: "/brɪŋ əˈbaʊt/",
+    pos: "phr.",
+    meaning: "導致、引起、促成（重大變化）",
+    category: "notebook",
+    collocations: ["bring about change / reform"],
+    example: {
+      en: "Affordable broadband **brought about** a lasting shift in how rural clinics operate.",
+      zh: "平價寬頻網路促成了偏鄉診所運作方式的長遠轉變。"
+    },
+    memory: {
+      type: "story",
+      label: "因果片語",
+      tip: "等於 **cause / lead to**，常用來描述某事件或政策「催生、帶來」重大的社會或產業變革！"
+    },
+    derivatives: []
+  },
+  {
+    id: "given",
+    word: "given",
+    ipa: "/ˈɡɪv.ən/",
+    pos: "prep. / adj.",
+    meaning: "prep. 考慮到、鑑於；adj. 特定的、既定的",
+    category: "notebook",
+    collocations: ["given that + 子句", "on any given day"],
+    example: {
+      en: "**Given** the tight construction timeline, modular wood panels were the smartest choice.",
+      zh: "考量到緊湊的施工時程，模組化木板是最明智的選擇。"
+    },
+    memory: {
+      type: "story",
+      label: "雙用法精要",
+      tip: "放句首當介係詞 ＝「鑑於、考量到（considering）」；放名詞前（a given region）＝「某個特定既定的」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "descendant",
+    word: "descendant",
+    ipa: "/dɪˈsen.dənt/",
+    pos: "n.",
+    meaning: "後代、後裔、衍生物",
+    category: "notebook",
+    collocations: ["direct descendant of"],
+    example: {
+      en: "Modern birds are widely recognized as living **descendants** of small feathered dinosaurs.",
+      zh: "現代鳥類普遍被認定是小型羽毛恐龍的現存後裔。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "de-（往下）+ scend（爬，同 descend 下降）+ -ant（人／生物）：族譜上「一代代往下傳承的人」→ 後裔！（反義是 ancestor 祖先）"
+    },
+    derivatives: [
+      { word: "descend", pos: "v.", meaning: "下降；源自於（descend from）" },
+      { word: "descent", pos: "n.", meaning: "血統出身；下降、衰退" }
+    ]
+  },
+  {
+    id: "migrate",
+    word: "migrate",
+    ipa: "/maɪˈɡreɪt/",
+    pos: "v.",
+    meaning: "遷徙、移居、洄游；（軟體資料）遷移",
+    category: "notebook",
+    collocations: ["migrate southward", "seasonal migration"],
+    example: {
+      en: "Arctic terns **migrate** thousands of miles each year between polar summers.",
+      zh: "北極燕鷗每年在南北極夏季之間遷徙數千英里。"
+    },
+    memory: {
+      type: "root",
+      label: "詞族打包",
+      tip: "migr- = 移動搬家：**migrate**（遷徙）、**immigrate**（im- 移入他國 → 移民 immigrant）、**emigrate**（e- 移出母國）！"
+    },
+    derivatives: [
+      { word: "migration", pos: "n.", meaning: "遷徙、移居、洄游" },
+      { word: "immigrant", pos: "n.", meaning: "（移入的）移民" }
+    ]
+  },
+  {
+    id: "artisan",
+    word: "artisan",
+    ipa: "/ˌɑːr.tɪˈzæn/",
+    pos: "n.",
+    meaning: "工匠、職人、手工藝師傅",
+    category: "notebook",
+    collocations: ["skilled artisan", "artisan bread / pottery"],
+    example: {
+      en: "Local **artisans** hand-glaze every ceramic mug in small weekly batches.",
+      zh: "在地職人每週少量手工替每只陶瓷馬克杯上釉。"
+    },
+    memory: {
+      type: "root",
+      label: "熟詞聯想",
+      tip: "開頭就是 **art**（藝術／工藝）：用雙手把日常物品做出藝術質感的「匠人、職人」！"
+    },
+    derivatives: [
+      { word: "artisanal", pos: "adj.", meaning: "手工精製的、職人的" }
+    ]
+  },
+  {
+    id: "afterlife",
+    word: "afterlife",
+    ipa: "/ˈɑːf.tə.laɪf/",
+    pos: "n.",
+    meaning: "來世、死後世界",
+    category: "notebook",
+    collocations: ["belief in an afterlife"],
+    example: {
+      en: "Ancient Egyptian tombs were stocked with everyday items meant for the **afterlife**.",
+      zh: "古埃及陵墓裡擺滿了供來世使用的日常器物。"
+    },
+    memory: {
+      type: "visual",
+      label: "直覺合成詞",
+      tip: "after（之後）+ life（今生）＝今生結束之後的世界 → 來世！"
+    },
+    derivatives: []
+  },
+  {
+    id: "rival",
+    word: "rival",
+    ipa: "/ˈraɪ.vəl/",
+    pos: "n. / v.",
+    meaning: "n. 競爭對手；v. 與…媲美、旗鼓相當",
+    category: "notebook",
+    collocations: ["business rival", "rival A in quality"],
+    example: {
+      en: "Few coastal railways can **rival** the fjord route for sheer scenic drama.",
+      zh: "鮮少有沿海鐵路能在壯麗景緻上與這條峽灣路線媲美。"
+    },
+    memory: {
+      type: "story",
+      label: "有趣詞源",
+      tip: "源自拉丁文「住在同一條河（river）兩岸、爭搶水源的人」→ 競爭對手！當動詞很優雅，指「足以與之匹敵媲美」。"
+    },
+    derivatives: [
+      { word: "rivalry", pos: "n.", meaning: "競爭、敵對較勁" },
+      { word: "unrivaled", pos: "adj.", meaning: "無與倫比的、無可匹敵的" }
+    ]
+  },
+  {
+    id: "imperative",
+    word: "imperative",
+    ipa: "/ɪmˈper.ə.tɪv/",
+    pos: "adj. / n.",
+    meaning: "adj. 極其重要的、勢在必行的；命令式的；n. 當務之急",
+    category: "notebook",
+    collocations: ["it is imperative that", "strategic imperative"],
+    example: {
+      en: "It is **imperative** that hospitals maintain backup power during winter storms.",
+      zh: "醫院在冬季暴風雪期間維持備用電力是勢在必行的。"
+    },
+    memory: {
+      type: "pair",
+      label: "形近區分",
+      tip: "和 **imperial**（帝國的、皇家的）同源自「統治命令（emperor）」！**imperative**＝像皇帝下令一樣「刻不容緩、非做不可」；**imperial**＝帝國皇室的。",
+      pairedWith: "imperial"
+    },
+    derivatives: []
+  },
+  {
+    id: "imperial",
+    word: "imperial",
+    ipa: "/ɪmˈpɪə.ri.əl/",
+    pos: "adj.",
+    meaning: "帝國的、皇家的；英制單位的",
+    category: "notebook",
+    collocations: ["imperial palace / rule", "imperial units"],
+    example: {
+      en: "Archaeologists uncovered bronze seals dating back to the early **imperial** era.",
+      zh: "考古學家出土了可追溯至早期帝國時代的青銅印章。"
+    },
+    memory: {
+      type: "pair",
+      label: "詞族打包",
+      tip: "與 **emperor**（皇帝）、**empire**（帝國）、**imperium**（最高統治權）一家親！對照 **imperative**（極其重要勢在必行）。",
+      pairedWith: "imperative"
+    },
+    derivatives: [
+      { word: "imperium", pos: "n.", meaning: "最高統治權、帝權" }
+    ]
+  },
+  {
+    id: "vegetation",
+    word: "vegetation",
+    ipa: "/ˌvedʒ.əˈteɪ.ʃən/",
+    pos: "n.",
+    meaning: "植被、植物總稱（不可數名詞）",
+    category: "notebook",
+    collocations: ["dense vegetation", "vegetation cover"],
+    example: {
+      en: "Healthy hillside **vegetation** anchors topsoil and reduces landslide risk.",
+      zh: "健康的山坡植被能穩固表土並降低土石流風險。"
+    },
+    memory: {
+      type: "root",
+      label: "熟詞聯想",
+      tip: "開頭同 **vegetable**（蔬菜）：把整片大地上所有草木花叢統稱起來就是 **vegetation**（植被）！"
+    },
+    derivatives: []
+  },
+  {
+    id: "lush",
+    word: "lush",
+    ipa: "/lʌʃ/",
+    pos: "adj.",
+    meaning: "茂盛的、鬱鬱蔥蔥的；豐潤奢華的",
+    category: "notebook",
+    collocations: ["lush greenery / valleys / forest"],
+    example: {
+      en: "Frequent summer showers turn the highland meadows into **lush** green pastures.",
+      zh: "頻繁的夏季陣雨把高地草甸變成鬱鬱蔥蔥的綠牧場。"
+    },
+    memory: {
+      type: "visual",
+      label: "畫面感記憶",
+      tip: "短小又飽滿的字！想像陽光灑在吸飽水分、翠綠茂盛的草地與森林 → 鬱鬱蔥蔥（常搭配 vegetation / greenery）。"
+    },
+    derivatives: []
+  },
+  {
+    id: "terrain",
+    word: "terrain",
+    ipa: "/təˈreɪn/",
+    pos: "n.",
+    meaning: "地形、地勢、地貌（不可數）",
+    category: "notebook",
+    collocations: ["rugged / mountainous terrain"],
+    example: {
+      en: "All-wheel drive helps rural mail vans navigate steep, icy **terrain**.",
+      zh: "四輪驅動協助偏鄉郵務車行駛於陡峭結冰的地形。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根聯想",
+      tip: "terr- = 土地（同 territory 領土 / Mediterranean 地中海）：一片土地的高低起伏樣貌 → 地形地勢！"
+    },
+    derivatives: []
+  },
+  {
+    id: "bullion",
+    word: "bullion",
+    ipa: "/ˈbʊl.jən/",
+    pos: "n.",
+    meaning: "金塊、銀塊、貴金屬條（按重量計價）",
+    category: "notebook",
+    collocations: ["gold / silver bullion"],
+    example: {
+      en: "Central banks hold part of their foreign reserves in physical gold **bullion**.",
+      zh: "各國央行將部分外匯存底以實體金條形式保存。"
+    },
+    memory: {
+      type: "story",
+      label: "諧音畫面",
+      tip: "發音接近 **billion**（十億）：金庫裡堆成山、價值十億的閃亮「金塊、金條（gold bullion）」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "surrender",
+    word: "surrender",
+    ipa: "/səˈren.dər/",
+    pos: "v. / n.",
+    meaning: "v. 交出、放棄（權利或物品）；投降；n. 投降",
+    category: "notebook",
+    collocations: ["surrender control / a passport"],
+    example: {
+      en: "Founders were reluctant to **surrender** voting control in exchange for quick funding.",
+      zh: "創辦人不願交出投票控制權來換取快速融資。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "sur-（向上）+ render（交給）：舉起雙手「把武器或控制權交出去」→ 投降、放棄！"
+    },
+    derivatives: []
+  },
+  {
+    id: "metamorphose",
+    word: "metamorphose",
+    ipa: "/ˌmet.əˈmɔːr.foʊz/",
+    pos: "v.",
+    meaning: "變態（生物）、徹底蛻變改頭換面",
+    category: "notebook",
+    collocations: ["metamorphose from A into B"],
+    example: {
+      en: "Over a few weeks, aquatic tadpoles **metamorphose** into air-breathing frogs.",
+      zh: "短短幾週內，水生的蝌蚪就會蛻變成呼吸空氣的青蛙。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "meta-（改變）+ morph（形狀，同變形）：從毛毛蟲變蝴蝶、蝌蚪變青蛙的「徹底變形蛻變」！名詞 metamorphosis 更常見。"
+    },
+    derivatives: [
+      { word: "metamorphosis", pos: "n.", meaning: "變態發育；徹底蛻變" }
+    ]
+  },
+  {
+    id: "tadpole",
+    word: "tadpole",
+    ipa: "/ˈtæd.poʊl/",
+    pos: "n.",
+    meaning: "蝌蚪",
+    category: "notebook",
+    collocations: ["frog tadpole"],
+    example: {
+      en: "Warm shallow ponds provide safe nurseries where **tadpoles** grow quickly.",
+      zh: "溫暖的淺水池塘提供安全育幼環境，讓蝌蚪迅速成長。"
+    },
+    memory: {
+      type: "visual",
+      label: "趣味詞源",
+      tip: "古英語 toad（蟾蜍）+ poll（大頭）：身體幾乎只有一顆圓圓大頭加小尾巴的青蛙寶寶 → 蝌蚪！"
+    },
+    derivatives: []
+  },
+  {
+    id: "consequently",
+    word: "consequently",
+    ipa: "/ˈkɒn.sɪ.kwənt.li/",
+    pos: "adv.",
+    meaning: "因此、結果、所以（正式因果連接副詞）",
+    category: "notebook",
+    collocations: ["and consequently"],
+    example: {
+      en: "Rainfall fell well below average; **consequently**, hydropower output dropped.",
+      zh: "降雨量遠低於平均水準；因此，水力發電量隨之下滑。"
+    },
+    memory: {
+      type: "root",
+      label: "詞族聯想",
+      tip: "來自 **consequence**（後果）：作為前面事情的直接後果 → 「因此、結果」！比 so 正式許多。"
+    },
+    derivatives: [
+      { word: "consequent", pos: "adj.", meaning: "隨之發生的、作為結果的" }
+    ]
+  },
+  {
+    id: "expatriate",
+    word: "expatriate",
+    ipa: "/ekˈspæt.ri.ət/",
+    pos: "n. / v.",
+    meaning: "n. 旅外人士、外派人員（簡稱 expat）；v. 移居國外",
+    category: "notebook",
+    collocations: ["expatriate community / worker"],
+    example: {
+      en: "Many **expatriates** working in Zurich keep bank accounts in two currencies.",
+      zh: "許多在蘇黎世工作的外派人士會持有兩種幣別的銀行帳戶。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "ex-（離開向外）+ patri（祖國，同 patriot 愛國者）：離開祖國長期在海外生活工作的人 → 旅外人士（日常常簡稱 expat）！"
+    },
+    derivatives: []
+  },
+  {
+    id: "profess",
+    word: "profess",
+    ipa: "/prəˈfes/",
+    pos: "v.",
+    meaning: "公開表明、聲稱、自稱（有時暗示言行未必一致）",
+    category: "notebook",
+    collocations: ["profess to + V", "profess ignorance / loyalty"],
+    example: {
+      en: "Several firms **profess to** value transparency yet hide key pricing terms.",
+      zh: "數家公司口頭聲稱重視透明，卻隱瞞關鍵定價條款。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "pro-（公開向前）+ fess（說話承認，同 confess 坦白）：在眾人面前「公開宣稱」自己的立場或信仰，也正是 professor（教授）的詞源！"
+    },
+    derivatives: [
+      { word: "professed", pos: "adj.", meaning: "自稱的、口頭宣稱的" }
+    ]
+  },
+  {
+    id: "imitate",
+    word: "imitate",
+    ipa: "/ˈɪm.ɪ.teɪt/",
+    pos: "v.",
+    meaning: "模仿、仿效（動作、風格或外型）",
+    category: "notebook",
+    collocations: ["imitate a style / sound", "imitation leather"],
+    example: {
+      en: "Young songbirds learn local melodies by **imitating** adult birds nearby.",
+      zh: "幼年鳴禽透過模仿附近成鳥的歌聲來學習在地曲調。"
+    },
+    memory: {
+      type: "pair",
+      label: "細微語意區分",
+      tip: "**imitate** 是單純「照樣子模仿」（好壞皆可）；前面學過的 **emulate** 則是「以優秀榜樣為目標仿效並想追上」！",
+      pairedWith: "emulate"
+    },
+    derivatives: [
+      { word: "imitation", pos: "n.", meaning: "模仿；仿製品" }
+    ]
+  }
+]);
+
+
+// Echo Words Vocabulary — Notebook Batch 2 (Pages 4–5)
+window.VOCAB_DATA = (window.VOCAB_DATA || []).concat([
+  // ==================== Page 4 ====================
+  {
+    id: "havoc",
+    word: "havoc",
+    ipa: "/ˈhæv.ək/",
+    pos: "n.",
+    meaning: "大破壞、嚴重混亂（不可數名詞）",
+    category: "notebook",
+    collocations: ["wreak havoc on（對…造成嚴重破壞）", "play havoc with"],
+    example: {
+      en: "Freezing rain **wreaked havoc on** regional train schedules throughout the weekend.",
+      zh: "凍雨在整個週末對區域列車班表造成嚴重混亂。"
+    },
+    memory: {
+      type: "story",
+      label: "黃金固定搭配",
+      tip: "幾乎永遠和動詞 **wreak** 綁在一起出現：**wreak havoc on** ＝「造成一片狼藉與大破壞」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "majestic",
+    word: "majestic",
+    ipa: "/məˈdʒes.tɪk/",
+    pos: "adj.",
+    meaning: "雄偉壯麗的、莊嚴崇高的（山脈、建築或動物）",
+    category: "notebook",
+    collocations: ["majestic peaks / views / architecture"],
+    example: {
+      en: "The ferry glided silently beneath **majestic** snow-capped cliffs.",
+      zh: "渡輪在雄偉壯麗的雪頂峭壁下方靜靜滑行。"
+    },
+    memory: {
+      type: "root",
+      label: "熟詞聯想",
+      tip: "來自 **majesty**（陛下、威嚴）：擁有皇室般氣派宏偉的景象 → 壯麗崇高！"
+    },
+    derivatives: [
+      { word: "majesty", pos: "n.", meaning: "莊嚴、雄偉；陛下" }
+    ]
+  },
+  {
+    id: "chestnut",
+    word: "chestnut",
+    ipa: "/ˈtʃes.nʌt/",
+    pos: "n. / adj.",
+    meaning: "栗子、栗樹；紅褐栗色",
+    category: "notebook",
+    collocations: ["roasted chestnuts", "chestnut brown"],
+    example: {
+      en: "Warm roasted **chestnuts** are a classic autumn street treat across Europe.",
+      zh: "熱呼呼的烤栗子是歐洲各地經典的秋季街頭點心。"
+    },
+    memory: {
+      type: "visual",
+      label: "畫面聯想",
+      tip: "chest + nut：秋日裡烤得香噴噴、外殼油亮呈暖紅褐色的「栗子」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "celestial",
+    word: "celestial",
+    ipa: "/səˈles.ti.əl/",
+    pos: "adj.",
+    meaning: "天體的、天空的、天堂般的",
+    category: "notebook",
+    collocations: ["celestial bodies（天體）", "celestial navigation"],
+    example: {
+      en: "Before GPS, sailors crossed oceans using **celestial** navigation guided by the stars.",
+      zh: "在 GPS 問世之前，水手依靠星辰進行天文導航橫渡大洋。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根聯想",
+      tip: "celest- 源自拉丁文「天空、天堂」（同天花板 ceiling 的語源感）：星星、月亮、行星統稱 **celestial bodies**（天體）！"
+    },
+    derivatives: []
+  },
+  {
+    id: "courtship",
+    word: "courtship",
+    ipa: "/ˈkɔːrt.ʃɪp/",
+    pos: "n.",
+    meaning: "（動物）求偶行為；追求、戀愛時期",
+    category: "notebook",
+    collocations: ["courtship display / ritual"],
+    example: {
+      en: "Male peacocks fan out their bright feathers during elaborate **courtship** displays.",
+      zh: "雄孔雀會在華麗的求偶展示中展開鮮豔的尾羽。"
+    },
+    memory: {
+      type: "story",
+      label: "詞源故事",
+      tip: "動詞 court 原指「向宮廷貴族般殷勤追求、討好」：動物界跳舞唱歌吸引伴侶的「求偶儀式」就是 courtship！"
+    },
+    derivatives: []
+  },
+  {
+    id: "unchecked",
+    word: "unchecked",
+    ipa: "/ʌnˈtʃekt/",
+    pos: "adj.",
+    meaning: "不受控制的、未加遏止的、任其蔓延的",
+    category: "notebook",
+    collocations: ["go / left unchecked", "unchecked growth / power"],
+    example: {
+      en: "If left **unchecked**, invasive weeds can quickly crowd out native wildflowers.",
+      zh: "如果放任不管、不加控制，外來雜草很快就會排擠原生野花。"
+    },
+    memory: {
+      type: "story",
+      label: "熟詞延伸",
+      tip: "這裡的 check 是「煞車制衡（如 checks and balances）」！un- + checked ＝沒有煞車制衡 → 失控蔓延！常搭 **left unchecked**。"
+    },
+    derivatives: []
+  },
+  {
+    id: "projection",
+    word: "projection",
+    ipa: "/prəˈdʒek.ʃən/",
+    pos: "n.",
+    meaning: "預測、推估（財務／人口）；突出物、突起；投影",
+    category: "notebook",
+    collocations: ["sales / population projections", "fingerlike projection"],
+    example: {
+      en: "Updated **projections** show renewable energy surpassing coal earlier than expected.",
+      zh: "更新後的預測顯示，再生能源將比預期更早超越燃煤。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根雙義記",
+      tip: "pro-（向前）+ ject（投射）：把畫面「往前投射到未來」＝預測推估；物體表面「往外突出一塊」＝突起物！"
+    },
+    derivatives: [
+      { word: "project", pos: "v.", meaning: "預測、推算；投射、突出" }
+    ]
+  },
+  {
+    id: "pore",
+    word: "pore",
+    ipa: "/pɔːr/",
+    pos: "n. / v.",
+    meaning: "n. 毛孔、細孔；v. 專心研讀、凝神細看（pore over）",
+    category: "notebook",
+    collocations: ["pore over documents / maps", "skin pores"],
+    example: {
+      en: "Archivists **pored over** centuries-old shipping manifests looking for clues.",
+      zh: "檔案研究員埋首細讀數百年前的航運貨單以尋找線索。"
+    },
+    memory: {
+      type: "story",
+      label: "一字兩用提醒",
+      tip: "當名詞是皮膚或岩石的「細小毛孔」；當動詞必搭 **pore over** ＝「臉湊很近、全神貫注反覆研讀」，別寫成 pour（倒水）喔！"
+    },
+    derivatives: [
+      { word: "porous", pos: "adj.", meaning: "多孔滲透的；有漏洞的" }
+    ]
+  },
+  {
+    id: "account_for",
+    word: "account for",
+    ipa: "/əˈkaʊnt fɔːr/",
+    pos: "phr.",
+    meaning: "佔（多少比例）；解釋說明（原因）",
+    category: "notebook",
+    collocations: ["account for + 百分比", "account for a discrepancy"],
+    example: {
+      en: "Small family farms still **account for** over sixty percent of the region's harvest.",
+      zh: "小型家庭農場仍佔該地區收成量的六成以上。"
+    },
+    memory: {
+      type: "story",
+      label: "雙核心高頻義",
+      tip: "閱讀圖表與邏輯文章必考兩義：① 後面接數字百分比＝「佔了…比例」；② 後面接現象／差異＝「解釋…的原因」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "haven",
+    word: "haven",
+    ipa: "/ˈheɪ.vən/",
+    pos: "n.",
+    meaning: "庇護所、避風港、安全棲息地",
+    category: "notebook",
+    collocations: ["safe haven", "tax haven"],
+    example: {
+      en: "Quiet coastal wetlands serve as a vital **haven** for migrating shorebirds.",
+      zh: "寧靜的沿海濕地是遷徙水鳥重要的庇護棲息地。"
+    },
+    memory: {
+      type: "pair",
+      label: "拼字提醒",
+      tip: "只比 **heaven**（天堂）少一個 e！像天堂一樣讓人安心躲避風雨的「避風港（safe haven）」；金融常見 tax haven（避稅天堂）。"
+    },
+    derivatives: []
+  },
+  {
+    id: "set_forth",
+    word: "set forth",
+    ipa: "/set fɔːrθ/",
+    pos: "phr.",
+    meaning: "闡述、詳細陳述（原則、計畫或論點）；出發",
+    category: "notebook",
+    collocations: ["set forth guidelines / arguments"],
+    example: {
+      en: "The handbook clearly **sets forth** the safety standards for laboratory staff.",
+      zh: "這本手冊清楚闡述了實驗室人員的安全標準。"
+    },
+    memory: {
+      type: "story",
+      label: "正式片語",
+      tip: "forth ＝向前展示：把條款、理念「有條理地攤開陳述出來」！常見於法律、政策與論文引言。"
+    },
+    derivatives: []
+  },
+  {
+    id: "colony",
+    word: "colony",
+    ipa: "/ˈkɒl.ə.ni/",
+    pos: "n.",
+    meaning: "殖民地；（動物、細菌的）群落、棲息群",
+    category: "notebook",
+    collocations: ["ant / bee / penguin colony", "former colony"],
+    example: {
+      en: "A single honeybee **colony** can house tens of thousands of worker bees.",
+      zh: "單一個蜜蜂群落就能容納數萬隻工蜂。"
+    },
+    memory: {
+      type: "story",
+      label: "雙領域意思",
+      tip: "歷史指「殖民地（居民叫 colonist 殖民者）」；自然科學則指企鵝、螞蟻或珊瑚聚居在一起的「生物群落」！"
+    },
+    derivatives: [
+      { word: "colonist", pos: "n.", meaning: "殖民者、拓荒居民" },
+      { word: "colonize", pos: "v.", meaning: "殖民、開拓棲息" }
+    ]
+  },
+  {
+    id: "unfettered",
+    word: "unfettered",
+    ipa: "/ʌnˈfet.ərd/",
+    pos: "adj.",
+    meaning: "不受束縛的、自由奔放的、毫無限制的",
+    category: "notebook",
+    collocations: ["unfettered access / markets / freedom"],
+    example: {
+      en: "Critics warn that **unfettered** data collection threatens consumer privacy.",
+      zh: "批評者警告，不受限制的資料蒐集會威脅消費者隱私。"
+    },
+    memory: {
+      type: "visual",
+      label: "字根畫面",
+      tip: "**fetter** 原指鎖在腳踝（feet）上的「腳鐐束縛」！加上 un- 就是「解開腳鐐、徹底解放不受拘束」！"
+    },
+    derivatives: [
+      { word: "fetter", pos: "n. / v.", meaning: "腳鐐、束縛；約束限制" }
+    ]
+  },
+  {
+    id: "moisture",
+    word: "moisture",
+    ipa: "/ˈmɔɪs.tʃər/",
+    pos: "n.",
+    meaning: "水分、濕氣、潮氣",
+    category: "notebook",
+    collocations: ["retain moisture", "soil moisture"],
+    example: {
+      en: "A layer of pine mulch helps garden soil retain **moisture** during dry weeks.",
+      zh: "鋪上一層松樹覆蓋物有助於花園土壤在乾燥時期保持水分。"
+    },
+    memory: {
+      type: "root",
+      label: "詞族聯想",
+      tip: "來自 **moist**（濕潤的、潮濕的）！保養品常寫的 moisturizer（保濕乳液）也是這個家族。"
+    },
+    derivatives: [
+      { word: "moist", pos: "adj.", meaning: "微濕的、潮濕多雨的" }
+    ]
+  },
+  {
+    id: "inhale",
+    word: "inhale",
+    ipa: "/ɪnˈheɪl/",
+    pos: "v.",
+    meaning: "吸入、吸氣",
+    category: "notebook",
+    collocations: ["inhale deeply", "inhale fumes / pollen"],
+    example: {
+      en: "Take a moment to **inhale** slowly through your nose and let your shoulders drop.",
+      zh: "花點時間用鼻子緩緩吸氣，讓肩膀自然放鬆下沉。"
+    },
+    memory: {
+      type: "pair",
+      label: "一吸一吐成對記",
+      tip: "**in**-（往裡）+ hale（呼吸）＝吸氣；**ex**-（往外）+ hale ＝吐氣（**exhale**）！瑜珈課最常聽見的溫柔口令。",
+      pairedWith: "exhale"
+    },
+    derivatives: [
+      { word: "inhalation", pos: "n.", meaning: "吸入、吸氣" }
+    ]
+  },
+  {
+    id: "exhale",
+    word: "exhale",
+    ipa: "/eksˈheɪl/",
+    pos: "v.",
+    meaning: "呼出、吐氣",
+    category: "notebook",
+    collocations: ["exhale slowly", "exhale carbon dioxide"],
+    example: {
+      en: "Plants absorb the carbon dioxide that humans and animals **exhale**.",
+      zh: "植物會吸收人類與動物呼出的二氧化碳。"
+    },
+    memory: {
+      type: "pair",
+      label: "一吸一吐成對記",
+      tip: "**ex**-（同 exit 往外）+ hale（呼吸）＝呼出吐氣！與 **inhale**（往裡吸氣）成對記，一秒分清。",
+      pairedWith: "inhale"
+    },
+    derivatives: [
+      { word: "exhalation", pos: "n.", meaning: "呼氣、呼出物" }
+    ]
+  },
+  {
+    id: "fungus",
+    word: "fungus",
+    ipa: "/ˈfʌŋ.ɡəs/",
+    pos: "n.",
+    meaning: "真菌、菌類（如蘑菇、黴菌、酵母；複數 fungi）",
+    category: "notebook",
+    collocations: ["fungal infection", "soil fungi"],
+    example: {
+      en: "Underground **fungi** form networks that help forest trees exchange nutrients.",
+      zh: "地底真菌形成網絡，協助森林裡的樹木彼此交換養分。"
+    },
+    memory: {
+      type: "story",
+      label: "複數提醒",
+      tip: "單數 fungus，複數是 **fungi**（/ˈfʌŋ.ɡaɪ/），形容詞 fungal。生態文章超常出現！"
+    },
+    derivatives: [
+      { word: "fungi", pos: "n. (pl.)", meaning: "真菌（複數）" },
+      { word: "fungal", pos: "adj.", meaning: "真菌引起的、菌類的" }
+    ]
+  },
+  {
+    id: "crystallize",
+    word: "crystallize",
+    ipa: "/ˈkrɪs.təl.aɪz/",
+    pos: "v.",
+    meaning: "結晶；使（想法、計畫）逐漸成形清晰化",
+    category: "notebook",
+    collocations: ["crystallize an idea / opinion"],
+    example: {
+      en: "Several candid interviews helped **crystallize** the team's product vision.",
+      zh: "幾場坦率的訪談協助團隊讓產品願景變得清晰成形。"
+    },
+    memory: {
+      type: "visual",
+      label: "水晶畫面",
+      tip: "crystal（水晶、結晶）+ -ize：原本液態模糊的想法，慢慢「凝結成清澈透亮的水晶」→ 具體成形！"
+    },
+    derivatives: [
+      { word: "crystallization", pos: "n.", meaning: "結晶作用；具體成形" }
+    ]
+  },
+  {
+    id: "pugnacious",
+    word: "pugnacious",
+    ipa: "/pʌɡˈneɪ.ʃəs/",
+    pos: "adj.",
+    meaning: "好鬥的、好戰的、動不動愛爭辯起衝突的",
+    category: "notebook",
+    collocations: ["pugnacious tone / temperament"],
+    example: {
+      en: "His **pugnacious** debating style alienated potential allies on the committee.",
+      zh: "他咄咄逼人、好鬥的辯論風格疏遠了委員會裡潛在的盟友。"
+    },
+    memory: {
+      type: "visual",
+      label: "可愛聯想",
+      tip: "詞根 pug- = 拳頭（想像一隻皺眉握拳想吵架的巴哥犬 **pug**！）→ 愛挑釁好鬥的！"
+    },
+    derivatives: [
+      { word: "pugnacity", pos: "n.", meaning: "好鬥性、挑釁態度" }
+    ]
+  },
+  {
+    id: "proclaim",
+    word: "proclaim",
+    ipa: "/prəˈkleɪm/",
+    pos: "v.",
+    meaning: "正式宣告、公開表明、宣稱",
+    category: "notebook",
+    collocations: ["proclaim independence / victory", "self-proclaimed"],
+    example: {
+      en: "City leaders **proclaimed** the renovated harbor a car-free pedestrian zone.",
+      zh: "市政領袖正式宣告翻新後的港區為無車行人徒步區。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "pro-（向前公開）+ claim（大聲喊出）：站在台前「隆重向大眾宣布」→ 宣告、宣稱！"
+    },
+    derivatives: [
+      { word: "proclamation", pos: "n.", meaning: "公告、正式宣言" }
+    ]
+  },
+  {
+    id: "sacred",
+    word: "sacred",
+    ipa: "/ˈseɪ.krɪd/",
+    pos: "adj.",
+    meaning: "神聖的、莊嚴不可侵犯的",
+    category: "notebook",
+    collocations: ["sacred site / tradition", "hold sacred"],
+    example: {
+      en: "The mountain spring has been preserved as a **sacred** site for centuries.",
+      zh: "這處山泉數百年來一直被視為神聖之地而妥善保存。"
+    },
+    memory: {
+      type: "pair",
+      label: "拼字小心！",
+      tip: "千萬別跟 **scared**（害怕的）看反！**sa**cred（sa- 神聖的，同 sacrifice 獻祭）；**sca**red（sca- 嚇壞的）！"
+    },
+    derivatives: []
+  },
+  {
+    id: "truce",
+    word: "truce",
+    ipa: "/truːs/",
+    pos: "n.",
+    meaning: "休戰、停火協議、暫時休兵",
+    category: "notebook",
+    collocations: ["call / broker a truce"],
+    example: {
+      en: "After months of fierce price cuts, both retailers called an informal **truce**.",
+      zh: "歷經數個月激烈的價格戰後，兩家零售商達成了一項非正式休兵。"
+    },
+    memory: {
+      type: "story",
+      label: "詞源聯想",
+      tip: "源自古英語「信任、承諾（同 true）」：雙方約定彼此信任、暫時放下武器「休戰」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "acreage",
+    word: "acreage",
+    ipa: "/ˈeɪ.kər.ɪdʒ/",
+    pos: "n.",
+    meaning: "英畝數、土地面積（尤指農地或林地）",
+    category: "notebook",
+    collocations: ["planted / forest acreage"],
+    example: {
+      en: "Higher wheat prices encouraged farmers to expand their planted **acreage**.",
+      zh: "較高的小麥價格鼓勵農民擴大種植面積。"
+    },
+    memory: {
+      type: "root",
+      label: "熟詞拆解",
+      tip: "acre（英畝，約 4047 平方公尺）+ -age（總量集合）＝大片土地的總英畝面積！"
+    },
+    derivatives: []
+  },
+  {
+    id: "pneumonia",
+    word: "pneumonia",
+    ipa: "/njuːˈmoʊ.ni.ə/",
+    pos: "n.",
+    meaning: "肺炎（字首 p 不發音！）",
+    category: "notebook",
+    collocations: ["develop / contract pneumonia"],
+    example: {
+      en: "Early antibiotic treatment dramatically reduced deaths from bacterial **pneumonia**.",
+      zh: "早期抗生素治療大幅降低了細菌性肺炎的死亡率。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根 + 發音提醒",
+      tip: "pneum- = 肺／空氣，字首 **p 完全不發音**！順便記得筆記本上同組醫學病名：diphtheria（白喉）、rheumatic（風濕病的）。"
+    },
+    derivatives: [
+      { word: "diphtheria", pos: "n.", meaning: "白喉（傳染病）" },
+      { word: "rheumatic", pos: "adj.", meaning: "風濕病的" }
+    ]
+  },
+  {
+    id: "sap",
+    word: "sap",
+    ipa: "/sæp/",
+    pos: "n. / v.",
+    meaning: "n. 樹液、植物汁液；v. 逐漸消耗、削弱（體力或士氣）",
+    category: "notebook",
+    collocations: ["maple sap", "sap one's energy / strength"],
+    example: {
+      en: "High humidity can quickly **sap** a runner's stamina during summer races.",
+      zh: "高濕度會在夏季賽事中迅速消耗跑者的耐力。"
+    },
+    memory: {
+      type: "visual",
+      label: "畫面雙義",
+      tip: "楓糖漿就是從楓樹「樹液（sap）」熬出來的！當動詞想像把樹的生命汁液抽走 → 抽乾精力、逐漸削弱！"
+    },
+    derivatives: []
+  },
+  {
+    id: "twig",
+    word: "twig",
+    ipa: "/twɪɡ/",
+    pos: "n.",
+    meaning: "嫩枝、細樹枝",
+    category: "notebook",
+    collocations: ["dry twigs", "nest of twigs"],
+    example: {
+      en: "Birds gather dry grass and slender **twigs** each spring to weave their nests.",
+      zh: "鳥類每年春天都會收集乾草與細嫩樹枝築巢。"
+    },
+    memory: {
+      type: "visual",
+      label: "短字畫面",
+      tip: "branch 是大樹枝，從大樹枝分岔出來最細小的嫩枝就是 **twig**（踩上去會喀嚓作響那種）！"
+    },
+    derivatives: []
+  },
+  {
+    id: "retard",
+    word: "retard",
+    ipa: "/rɪˈtɑːrd/",
+    pos: "v.",
+    meaning: "減緩、延緩、阻礙（化學反應、成長或火勢）",
+    category: "notebook",
+    collocations: ["retard growth / decay", "flame retardant（阻燃劑）"],
+    example: {
+      en: "Cold storage helps **retard** bacterial growth in freshly harvested produce.",
+      zh: "低溫冷藏有助於減緩剛採收農產品中的細菌滋長。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "re- + tard（慢的，同 tardy 遲到）：在科學與工業領域純粹中性指「讓反應或成長變慢」！（如 flame retardant 防火阻燃材質）"
+    },
+    derivatives: [
+      { word: "retardant", pos: "n. / adj.", meaning: "阻燃劑、緩凝劑；起延緩作用的" }
+    ]
+  },
+  {
+    id: "prematurely",
+    word: "prematurely",
+    ipa: "/ˌprem.əˈtʃʊə.li/",
+    pos: "adv.",
+    meaning: "過早地、操之過急地、尚未成熟地",
+    category: "notebook",
+    collocations: ["end / judge / wear out prematurely"],
+    example: {
+      en: "Declaring victory **prematurely** led the team to overlook lingering software bugs.",
+      zh: "過早宣布勝利讓團隊忽略了仍未解決的軟體漏洞。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "pre-（在…之前）+ mature（成熟的）：果實還沒熟透就急著摘下來 → 過早地、倉促地！"
+    },
+    derivatives: [
+      { word: "premature", pos: "adj.", meaning: "過早的、早產的、時機未成熟的" }
+    ]
+  },
+  {
+    id: "namely",
+    word: "namely",
+    ipa: "/ˈneɪm.li/",
+    pos: "adv.",
+    meaning: "也就是、即（用來具體點名列舉前面提到的項目）",
+    category: "notebook",
+    collocations: ["namely, A and B", "namely that"],
+    example: {
+      en: "Two factors drove the recovery, **namely**, lower energy prices and steady exports.",
+      zh: "有兩大因素帶動了復甦，也就是能源價格下降與出口穩定。"
+    },
+    memory: {
+      type: "root",
+      label: "直覺記憶",
+      tip: "name（點名）+ -ly：前面先講個籠統總數，接著用 **namely**「一一唱名說清楚」＝也就是！"
+    },
+    derivatives: []
+  },
+  {
+    id: "larva",
+    word: "larva",
+    ipa: "/ˈlɑːr.və/",
+    pos: "n.",
+    meaning: "幼蟲（昆蟲卵孵化後的階段；複數 larvae）",
+    category: "notebook",
+    collocations: ["insect larvae", "larval stage"],
+    example: {
+      en: "In the insect life cycle, an egg hatches into a **larva** before forming a pupa.",
+      zh: "在昆蟲生命週期中，卵會先孵化成幼蟲，再結成蛹。"
+    },
+    memory: {
+      type: "story",
+      label: "單複數與演化順序",
+      tip: "自然科必記順序：egg（卵）→ **larva**（幼蟲，複數 larvae）→ pupa（蛹）→ adult（成蟲）！別跟火山熔岩 **lava** 搞混（少一個 r）。"
+    },
+    derivatives: [
+      { word: "larvae", pos: "n. (pl.)", meaning: "幼蟲（複數）" }
+    ]
+  },
+  {
+    id: "heirloom",
+    word: "heirloom",
+    ipa: "/ˈeə.luːm/",
+    pos: "n. / adj.",
+    meaning: "傳家寶；（農作物）代代相傳的原生傳統品種",
+    category: "notebook",
+    collocations: ["family heirloom", "heirloom tomatoes / seeds"],
+    example: {
+      en: "Chefs prize **heirloom** tomatoes for their rich flavor and vibrant colors.",
+      zh: "主廚們珍視原生傳統品種番茄，因為它們風味濃郁、色澤鮮豔。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "heir（繼承人，h 不發音）+ loom（古代織布機／工具）：像祖傳織布機一樣「代代傳給繼承人的寶物」→ 傳家寶／傳統原生種！"
+    },
+    derivatives: []
+  },
+  {
+    id: "appetizing",
+    word: "appetizing",
+    ipa: "/ˈæp.ə.taɪ.zɪŋ/",
+    pos: "adj.",
+    meaning: "令人垂涎的、開胃誘人的",
+    category: "notebook",
+    collocations: ["look / smell appetizing", "unappetizing"],
+    example: {
+      en: "Fresh cardamom buns filled the cozy cafe with an **appetizing** aroma.",
+      zh: "剛出爐的荳蔻捲讓溫馨的咖啡館瀰漫著令人垂涎的香氣。"
+    },
+    memory: {
+      type: "root",
+      label: "熟詞聯想",
+      tip: "來自 **appetite**（食慾、胃口）：看了立刻胃口大開的！加上 un- 就是反義 unappetizing（倒胃口的）。"
+    },
+    derivatives: [
+      { word: "unappetizing", pos: "adj.", meaning: "令人倒胃口的、不誘人的" }
+    ]
+  },
+  {
+    id: "bruise",
+    word: "bruise",
+    ipa: "/bruːz/",
+    pos: "n. / v.",
+    meaning: "n. 瘀傷、（水果）撞傷壓痕；v. 擦傷、使受挫",
+    category: "notebook",
+    collocations: ["bruise easily", "bruised ego"],
+    example: {
+      en: "Ripe peaches **bruise** easily during transport unless packed in soft trays.",
+      zh: "成熟的桃子如果在運送時沒用軟墊盒包裝，很容易撞傷壓瘀。"
+    },
+    memory: {
+      type: "visual",
+      label: "生活畫面",
+      tip: "不只指人撞到黑青「瘀傷」，農產與物流文章也常用來形容「水果表皮碰撞變軟壓傷」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "fraternal",
+    word: "fraternal",
+    ipa: "/frəˈtɜːr.nəl/",
+    pos: "adj.",
+    meaning: "異卵的（雙胞胎）；手足情誼的、兄弟般的",
+    category: "notebook",
+    collocations: ["fraternal twins（異卵雙胞胎）", "identical twins（同卵雙胞胎）"],
+    example: {
+      en: "Unlike identical twins, **fraternal** twins share roughly half of their genes, just like other siblings.",
+      zh: "不同於同卵雙胞胎，異卵雙胞胎跟一般手足一樣共享約一半的基因。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "frater- = 兄弟手足（同 fraternity 兄弟會）：遺傳學研究最常拿 **fraternal twins**（異卵）和 **identical twins**（同卵）做對照！"
+    },
+    derivatives: []
+  },
+  {
+    id: "resemble",
+    word: "resemble",
+    ipa: "/rɪˈzem.bəl/",
+    pos: "v.",
+    meaning: "與…相似、長得像（直接接受詞，不加 to / with！）",
+    category: "notebook",
+    collocations: ["closely resemble + N", "bear a resemblance to"],
+    example: {
+      en: "The sleek ceramic speaker closely **resembles** a minimalist table lamp.",
+      zh: "這款俐落的陶瓷喇叭外型非常像一盞極簡桌燈。"
+    },
+    memory: {
+      type: "story",
+      label: "語法關鍵提醒",
+      tip: "記住：**resemble 是及物動詞，後面直接接名詞**（resemble A，不要加 with！）；但換成名詞 **resemblance** 才要加 to（bear a resemblance to）。"
+    },
+    derivatives: [
+      { word: "resemblance", pos: "n.", meaning: "相似之處、相像" }
+    ]
+  },
+  {
+    id: "overlook",
+    word: "overlook",
+    ipa: "/ˌoʊ.vərˈlʊk/",
+    pos: "v.",
+    meaning: "忽略、沒注意到；俯瞰（風景）",
+    category: "notebook",
+    collocations: ["overlook a crucial detail", "overlook the harbor"],
+    example: {
+      en: "Early cost estimates **overlooked** the expense of training staff on the new system.",
+      zh: "早期的成本預估忽略了培訓員工使用新系統的開銷。"
+    },
+    memory: {
+      type: "visual",
+      label: "畫面雙義",
+      tip: "視線從上面「越過去看（over + look）」：① 飯店房間看出去＝「俯瞰海景」；② 視線滑過去漏掉重點＝「忽略、忽視」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "genetic",
+    word: "genetic",
+    ipa: "/dʒəˈnet.ɪk/",
+    pos: "adj.",
+    meaning: "基因的、遺傳的",
+    category: "notebook",
+    collocations: ["genetic relatedness / diversity / trait"],
+    example: {
+      en: "Small isolated wildlife populations often suffer from low **genetic** diversity.",
+      zh: "孤立的小型野生動物族群常面臨基因多樣性偏低的問題。"
+    },
+    memory: {
+      type: "root",
+      label: "熟詞延伸",
+      tip: "來自 **gene**（基因）：生物與醫學文章必備核心字，常搭配 relatedness（親緣關聯性）、mutation（突變）。"
+    },
+    derivatives: [
+      { word: "genetics", pos: "n.", meaning: "遺傳學" },
+      { word: "genetically", pos: "adv.", meaning: "在基因／遺傳上" }
+    ]
+  },
+  {
+    id: "in_that",
+    word: "in that",
+    ipa: "/ɪn ðæt/",
+    pos: "conj.",
+    meaning: "原因在於、因為、就…這一點而言",
+    category: "notebook",
+    collocations: ["differ in that + 子句", "unique in that"],
+    example: {
+      en: "This plan differs from earlier proposals **in that** it relies on private funding.",
+      zh: "這項計畫與早期提案的不同之處在於，它仰賴民間資金。"
+    },
+    memory: {
+      type: "story",
+      label: "長難句救星",
+      tip: "看到 **in that** 別愣住！它就是進階正式版的 **because / in the sense that**，用來點出兩個事物「具體差在哪一點上」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "annul",
+    word: "annul",
+    ipa: "/əˈnʌl/",
+    pos: "v.",
+    meaning: "正式廢止、宣告無效（合約、婚姻或判決）",
+    category: "notebook",
+    collocations: ["annul a contract / marriage", "annullable agreement"],
+    example: {
+      en: "The court moved to **annul** the agreement after discovering undisclosed conflicts.",
+      zh: "法院在發現未揭露的利益衝突後，著手宣告該協議無效。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "an-（使成為）+ **null**（零、空值，同 null and void 無效）：把一份合約正式「歸零作廢」→ 廢止取消！"
+    },
+    derivatives: [
+      { word: "annulment", pos: "n.", meaning: "廢止、宣告無效" },
+      { word: "annullable", pos: "adj.", meaning: "可被廢止取消的" }
+    ]
+  },
+  {
+    id: "drain",
+    word: "drain",
+    ipa: "/dreɪn/",
+    pos: "v. / n.",
+    meaning: "v. 耗盡、消耗（資金、精力）；排水；n. 沉重負擔、流失",
+    category: "notebook",
+    collocations: ["drain resources / reserves", "brain drain（人才外流）"],
+    example: {
+      en: "Prolonged lawsuits can quickly **drain** a small company's cash reserves.",
+      zh: "曠日費時的訴訟會迅速耗盡小型公司的現金儲備。"
+    },
+    memory: {
+      type: "visual",
+      label: "排水口畫面",
+      tip: "想像拔掉浴缸的「排水塞（drain）」，水嘩啦啦流光！引申為資金、精力或人才（brain drain）不斷流失耗盡。"
+    },
+    derivatives: [
+      { word: "draining", pos: "adj.", meaning: "極耗精力的、讓人疲憊的" }
+    ]
+  },
+  {
+    id: "debilitating",
+    word: "debilitating",
+    ipa: "/dɪˈbɪl.ɪ.teɪ.tɪŋ/",
+    pos: "adj.",
+    meaning: "使人衰弱的、嚴重削弱力量的（疾病、危機或打擊）",
+    category: "notebook",
+    collocations: ["debilitating illness / effect / debt"],
+    example: {
+      en: "Chronic migraines can have a **debilitating** impact on daily concentration.",
+      zh: "慢性偏頭痛會對日常專注力造成使人極度衰弱的衝擊。"
+    },
+    memory: {
+      type: "root",
+      label: "超好記詞根拆解！",
+      tip: "就像你筆記寫的：**de-**（拿走）+ **ability**（能力）→ **debility**（虛弱）！把你的能力整個抽走 → 使人衰弱無力！"
+    },
+    derivatives: [
+      { word: "debilitate", pos: "v.", meaning: "使衰弱、削弱力量" },
+      { word: "debility", pos: "n.", meaning: "虛弱、體力衰退" }
+    ]
+  },
+  {
+    id: "signify",
+    word: "signify",
+    ipa: "/ˈsɪɡ.nɪ.faɪ/",
+    pos: "v.",
+    meaning: "象徵、表示、意味著；有重要性",
+    category: "notebook",
+    collocations: ["signify a shift / approval"],
+    example: {
+      en: "Rising order backlogs often **signify** stronger manufacturing demand ahead.",
+      zh: "未交貨訂單增加往往象徵著未來製造業需求轉強。"
+    },
+    memory: {
+      type: "root",
+      label: "熟詞拆解",
+      tip: "sign（記號、信號）+ -ify（變成）：作為一個信號「代表、象徵」某種深層含義！"
+    },
+    derivatives: [
+      { word: "significance", pos: "n.", meaning: "重要性、深遠意義" }
+    ]
+  },
+  {
+    id: "whereas",
+    word: "whereas",
+    ipa: "/ˌweərˈæz/",
+    pos: "conj.",
+    meaning: "然而、反之、相較之下（引出兩者對比）",
+    category: "notebook",
+    collocations: ["A does X, whereas B does Y"],
+    example: {
+      en: "Wind output peaks in winter, **whereas** solar generation is highest in summer.",
+      zh: "風力發電在冬季達到高峰，反之太陽能發電在夏季最高。"
+    },
+    memory: {
+      type: "story",
+      label: "對比信號燈",
+      tip: "在長句中看到 **whereas** 立刻切分兩邊對照！它專門用來把 A 和 B 的差異清清楚楚擺在天平兩側。"
+    },
+    derivatives: []
+  },
+  {
+    id: "eject",
+    word: "eject",
+    ipa: "/iˈdʒekt/",
+    pos: "v.",
+    meaning: "噴出、拋射出；彈出（光碟／記憶卡）；逐出",
+    category: "notebook",
+    collocations: ["eject gas / dust / a passenger"],
+    example: {
+      en: "Volcanic eruptions can **eject** fine ash miles into the upper atmosphere.",
+      zh: "火山噴發能將細微火山灰拋射至數英里高的高空大氣層。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "e-（向外）+ ject（丟、投射，同 inject 注入 / reject 拒絕）：「用力往外彈射丟出」！"
+    },
+    derivatives: [
+      { word: "ejection", pos: "n.", meaning: "噴出、彈出、驅逐" }
+    ]
+  },
+  {
+    id: "elaborate",
+    word: "elaborate",
+    ipa: "/ɪˈlæb.ər.ət/",
+    pos: "adj. / v.",
+    meaning: "adj. 精巧複雜的、精心製作的；v. 詳細闡述（elaborate on）",
+    category: "notebook",
+    collocations: ["elaborate design / ritual", "elaborate on + 主題"],
+    example: {
+      en: "Could you **elaborate on** how the pricing tier affects small teams?",
+      zh: "你可以詳細說明這個定價方案會如何影響小型團隊嗎？"
+    },
+    memory: {
+      type: "root",
+      label: "詞根 + 發音小秘密",
+      tip: "e-（出來）+ labor（費工勞力）：花很多工夫「精雕細琢」的！當形容詞尾音輕念 /-ət/，當動詞「詳述（elaborate on）」尾音重念 /-eɪt/。"
+    },
+    derivatives: [
+      { word: "elaboration", pos: "n.", meaning: "詳細說明、精心設計" }
+    ]
+  },
+  {
+    id: "endorphin",
+    word: "endorphin",
+    ipa: "/enˈdɔːr.fɪn/",
+    pos: "n.",
+    meaning: "腦內啡（大腦分泌的天然止痛與愉悅物質）",
+    category: "notebook",
+    collocations: ["release endorphins"],
+    example: {
+      en: "Brisk outdoor walks release **endorphins** that naturally lift mood and ease tension.",
+      zh: "輕快的戶外健走會釋放腦內啡，自然提振心情並舒緩緊繃。"
+    },
+    memory: {
+      type: "root",
+      label: "醫學合成詞",
+      tip: "endo-（身體內部）+ morphine（嗎啡）：大腦自己製造的「天然快樂止痛劑」→ 腦內啡！"
+    },
+    derivatives: []
+  },
+  {
+    id: "converse",
+    word: "converse",
+    ipa: "/ˈkɒn.vɜːrs/",
+    pos: "n. / adj. / v.",
+    meaning: "n. / adj. 相反的情況／相反的；v. 交談對話",
+    category: "notebook",
+    collocations: ["the converse is also true", "conversely"],
+    example: {
+      en: "Higher prices can reduce demand, though the **converse** sometimes holds for luxury goods.",
+      zh: "較高的價格可能會降低需求，不過對精品而言相反情況有時也成立。"
+    },
+    memory: {
+      type: "story",
+      label: "閱讀高頻轉折詞",
+      tip: "除了動詞「交談（conversation）」，學術文章最愛用名詞 **the converse**（相反論斷）與副詞 **conversely**（相反地）！"
+    },
+    derivatives: [
+      { word: "conversely", pos: "adv.", meaning: "相反地、反過來說" }
+    ]
+  },
+  {
+    id: "nevertheless",
+    word: "nevertheless",
+    ipa: "/ˌnev.ə.ðəˈles/",
+    pos: "adv.",
+    meaning: "儘管如此、不過、仍然（與 nonetheless 同義）",
+    category: "notebook",
+    collocations: ["nevertheless / nonetheless"],
+    example: {
+      en: "The route was steep and misty; **nevertheless**, the view from the ridge rewarded every step.",
+      zh: "這段路既陡峭又起霧；儘管如此，山脊上的景色讓每一步都值得。"
+    },
+    memory: {
+      type: "story",
+      label: "雙胞胎轉折副詞",
+      tip: "never + the + less（絲毫不因此減少）＝**nonetheless**！兩者意思完全相同，都是強而有力的讓步轉折信號詞。"
+    },
+    derivatives: [
+      { word: "nonetheless", pos: "adv.", meaning: "儘管如此、仍然" }
+    ]
+  },
+  {
+    id: "symbiotic",
+    word: "symbiotic",
+    ipa: "/ˌsɪm.baɪˈɒt.ɪk/",
+    pos: "adj.",
+    meaning: "共生的、互利依存的（生物或商業夥伴關係）",
+    category: "notebook",
+    collocations: ["symbiotic relationship"],
+    example: {
+      en: "Clownfish and sea anemones share a **symbiotic** relationship that protects both species.",
+      zh: "小丑魚與海葵之間存在共生關係，能同時保護雙方物種。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "sym-（共同，同 symphony 交響樂）+ bio（生命，同 biology）：兩個生命「共同生活、彼此互惠依存」→ 共生的！（也常形容兩個產業互利共生）"
+    },
+    derivatives: [
+      { word: "symbiosis", pos: "n.", meaning: "共生關係、互利共存" }
+    ]
+  },
+  // ==================== Page 5 ====================
+  {
+    id: "deliberately",
+    word: "deliberately",
+    ipa: "/dɪˈlɪb.ər.ət.li/",
+    pos: "adv.",
+    meaning: "刻意地、故意地；從容審慎地",
+    category: "notebook",
+    collocations: ["deliberately designed / vague"],
+    example: {
+      en: "The architect **deliberately** angled the windows to capture soft afternoon sun.",
+      zh: "建築師刻意調整窗戶角度，以捕捉柔和的午後陽光。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根聯想",
+      tip: "de- + liber（天平秤重）：經過「仔細權衡考量」才做的決定 → 刻意地、審慎地（比 on purpose 正式）！"
+    },
+    derivatives: [
+      { word: "deliberate", pos: "adj. / v.", meaning: "刻意的、深思熟慮的；仔細商議" }
+    ]
+  },
+  {
+    id: "contour",
+    word: "contour",
+    ipa: "/ˈkɒn.tʊər/",
+    pos: "n.",
+    meaning: "輪廓、外形曲線、等高線（或音樂旋律線條）",
+    category: "notebook",
+    collocations: ["melodic contour", "contour map"],
+    example: {
+      en: "The hillside path follows the natural **contours** of the rocky shoreline.",
+      zh: "山坡步道順著多岩海岸線的自然起伏輪廓延伸。"
+    },
+    memory: {
+      type: "visual",
+      label: "美妝與地圖聯想",
+      tip: "彩妝修容叫 contouring，地圖的等高線叫 contour lines——都是描繪物體起伏「輪廓線條」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "sensibility",
+    word: "sensibility",
+    ipa: "/ˌsen.səˈbɪl.ə.ti/",
+    pos: "n.",
+    meaning: "審美品味、敏銳感受力（常指藝術或文化敏感度）",
+    category: "notebook",
+    collocations: ["artistic / modern sensibility"],
+    example: {
+      en: "Her pottery blends Japanese minimalism with a warm Nordic **sensibility**.",
+      zh: "她的陶藝作品融合了日式極簡與溫暖的北歐審美感受力。"
+    },
+    memory: {
+      type: "pair",
+      label: "細微詞義區分",
+      tip: "珍奧斯汀名著《理性與感性 Sense and Sensibility》！**sense** 是常識理性，**sensibility** 是對美感與情感的細膩「品味與感受力」。"
+    },
+    derivatives: []
+  },
+  {
+    id: "commission",
+    word: "commission",
+    ipa: "/kəˈmɪʃ.ən/",
+    pos: "v. / n.",
+    meaning: "v. 正式委託（創作、研究或建造）；n. 委員會；佣金",
+    category: "notebook",
+    collocations: ["commission a study / portrait", "sales commission"],
+    example: {
+      en: "The city **commissioned** an independent engineering study before repairing the bridge.",
+      zh: "市政府在修繕橋樑之前，正式委託進行了一項獨立工程研究。"
+    },
+    memory: {
+      type: "root",
+      label: "三義一次記",
+      tip: "com-（一起）+ miss（交派任務，同 mission）：① 交派任務給你做＝委託（v.）；② 一群被交派審查的人＝委員會（n.）；③ 成交抽成＝佣金（n.）！"
+    },
+    derivatives: [
+      { word: "commissioner", pos: "n.", meaning: "委員、專員、局長官員" }
+    ]
+  },
+  {
+    id: "confinement",
+    word: "confinement",
+    ipa: "/kənˈfaɪn.mənt/",
+    pos: "n.",
+    meaning: "圈養、監禁、限制於狹小空間",
+    category: "notebook",
+    collocations: ["raise in confinement", "solitary confinement"],
+    example: {
+      en: "Consumers increasingly favor eggs from hens raised outdoors rather than in **confinement**.",
+      zh: "消費者越來越偏好來自戶外放牧而非室內圈養母雞的雞蛋。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "con- + fine（邊界，同 finish）：被框在狹小界線裡面出不去 → 圈養、監禁！動詞 **confine A to B**（把 A 局限於 B）也極常見。"
+    },
+    derivatives: [
+      { word: "confine", pos: "v.", meaning: "限制、局限於；監禁" }
+    ]
+  },
+  {
+    id: "pare",
+    word: "pare",
+    ipa: "/peər/",
+    pos: "v.",
+    meaning: "削減、逐步精簡（開支、名單）；削皮",
+    category: "notebook",
+    collocations: ["pare back / down costs", "pared-down design"],
+    example: {
+      en: "The airline **pared** back unprofitable winter routes to protect its margins.",
+      zh: "這家航空公司削減了虧損的冬季航線以保護利潤率。"
+    },
+    memory: {
+      type: "visual",
+      label: "畫面聯想",
+      tip: "廚房的小水果刀就叫 paring knife（削皮刀）：像削蘋果皮一樣把多餘開支或冗贅設計「一刀刀精簡削掉」（pare back / pare down）！同義記 **trim**。"
+    },
+    derivatives: [
+      { word: "trim", pos: "v.", meaning: "修剪、縮減（預算或人力）" }
+    ]
+  },
+  {
+    id: "rule_out",
+    word: "rule out",
+    ipa: "/ruːl aʊt/",
+    pos: "phr.",
+    meaning: "排除（某種可能性或方案）",
+    category: "notebook",
+    collocations: ["rule out the possibility of"],
+    example: {
+      en: "Blood tests quickly **ruled out** a bacterial infection as the cause of the fever.",
+      zh: "抽血檢驗迅速排除了細菌感染作為發燒原因的可能性。"
+    },
+    memory: {
+      type: "visual",
+      label: "動作畫面",
+      tip: "拿尺（ruler）把清單上不可能的選項「直接畫一條線劃掉（out）」→ 排除可能性！"
+    },
+    derivatives: []
+  },
+  {
+    id: "tremendous",
+    word: "tremendous",
+    ipa: "/trɪˈmen.dəs/",
+    pos: "adj.",
+    meaning: "巨大的、極大的、了不起的",
+    category: "notebook",
+    collocations: ["tremendous potential / pressure / impact"],
+    example: {
+      en: "Battery storage holds **tremendous** potential for stabilizing solar-powered grids.",
+      zh: "儲能電池在穩定太陽能電網方面擁有巨大潛力。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根聯想",
+      tip: "trem- = 震動發抖（同 tremble）：規模大到「令人震撼發抖」→ 巨大的、極驚人的！"
+    },
+    derivatives: [
+      { word: "tremendously", pos: "adv.", meaning: "極大地、非常地" }
+    ]
+  },
+  {
+    id: "hemisphere",
+    word: "hemisphere",
+    ipa: "/ˈhem.ɪ.sfɪər/",
+    pos: "n.",
+    meaning: "（地球或大腦的）半球",
+    category: "notebook",
+    collocations: ["Northern / Western Hemisphere", "left hemisphere"],
+    example: {
+      en: "Seasons are reversed between the Northern and Southern **Hemispheres**.",
+      zh: "北半球與南半球的季節正好相反。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "hemi-（一半，同 semi-）+ sphere（球體）＝切一半的球體 → 半球！"
+    },
+    derivatives: []
+  },
+  {
+    id: "altitude",
+    word: "altitude",
+    ipa: "/ˈæl.tɪ.tjuːd/",
+    pos: "n.",
+    meaning: "海拔高度、高空高度",
+    category: "notebook",
+    collocations: ["at high altitudes", "cruising altitude"],
+    example: {
+      en: "Coffee grown at higher **altitudes** ripens more slowly, developing brighter flavors.",
+      zh: "種植於高海拔的咖啡豆熟成較慢，會發展出更明亮的風味。"
+    },
+    memory: {
+      type: "pair",
+      label: "三兄弟辨析",
+      tip: "三個長超像的字一次分清：**altitude**（海拔高度）、**attitude**（態度）、**aptitude**（天資才能）！"
+    },
+    derivatives: []
+  },
+  {
+    id: "settlement",
+    word: "settlement",
+    ipa: "/ˈset.əl.mənt/",
+    pos: "n.",
+    meaning: "聚落、定居點；（法律或勞資）和解協議、結算",
+    category: "notebook",
+    collocations: ["ancient settlement", "reach a legal settlement"],
+    example: {
+      en: "Archaeologists mapped an ancient coastal **settlement** dating back three thousand years.",
+      zh: "考古學家繪製出一處可追溯至三千年前的古老沿海聚落。"
+    },
+    memory: {
+      type: "root",
+      label: "雙核心義",
+      tip: "來自 settle（安頓下來／解決）：人們在某地安頓下來成為「聚落」；官司糾紛談妥落幕就是「和解」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "rule",
+    word: "rule",
+    ipa: "/ruːl/",
+    pos: "v.",
+    meaning: "裁定、判決（法院或主管機關）；統治（熟詞僻義！）",
+    category: "notebook",
+    collocations: ["rule in favor of / against", "court ruling"],
+    example: {
+      en: "The appeals court **ruled** that the city's short-term rental cap was lawful.",
+      zh: "上訴法院裁定該市的短期租屋上限規定合法。"
+    },
+    memory: {
+      type: "story",
+      label: "法律新聞高頻動詞",
+      tip: "別只記得名詞「規則」！看到 `The judge ruled that...` 就是「法官裁定判決…」，名詞叫 **ruling**（裁決）。"
+    },
+    derivatives: [
+      { word: "ruling", pos: "n.", meaning: "法院裁決、官方裁定" }
+    ]
+  },
+  {
+    id: "in_accordance_with",
+    word: "in accordance with",
+    ipa: "/ɪn əˈkɔːr.dəns wɪð/",
+    pos: "phr.",
+    meaning: "依照、按照、與…一致（正式法規用語）",
+    category: "notebook",
+    collocations: ["in accordance with regulations / guidelines"],
+    example: {
+      en: "All clinical data were stored **in accordance with** strict privacy laws.",
+      zh: "所有臨床數據皆依照嚴格的隱私法規進行儲存。"
+    },
+    memory: {
+      type: "story",
+      label: "正式搭配",
+      tip: "和前面學過的 **in compliance with** 幾乎同義，都是正式文件裡「完全照規定辦理」的高級講法！"
+    },
+    derivatives: []
+  },
+  {
+    id: "unrelenting",
+    word: "unrelenting",
+    ipa: "/ˌʌn.rɪˈlen.tɪŋ/",
+    pos: "adj.",
+    meaning: "不間斷的、毫無減弱的、堅定不移的（壓力、酷熱或追求）",
+    category: "notebook",
+    collocations: ["unrelenting pressure / heat / pace"],
+    example: {
+      en: "Despite **unrelenting** winter gales, crews kept the island ferry port open.",
+      zh: "儘管冬季強風絲毫沒有停歇，工作人員仍維持離島渡輪港正常運作。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "un-（不）+ relent（軟化、緩和下來）：完全不肯放軟、一點都不停歇 → 持續猛烈的、無情不懈的！（近義 relentless）"
+    },
+    derivatives: [
+      { word: "relentless", pos: "adj.", meaning: "堅持不懈的、無情的" }
+    ]
+  },
+  {
+    id: "poach",
+    word: "poach",
+    ipa: "/poʊtʃ/",
+    pos: "v.",
+    meaning: "偷獵、盜獵；挖角（對手公司的員工或客戶）；水波蛋煮法",
+    category: "notebook",
+    collocations: ["poach wildlife / talent", "poacher（盜獵者）"],
+    example: {
+      en: "Rival tech firms tried to **poach** senior engineers by offering generous equity.",
+      zh: "競爭對手科技公司試圖以優渥股權挖角資深工程師。"
+    },
+    memory: {
+      type: "story",
+      label: "跨領域趣味義",
+      tip: "在保育文章指「非法盜獵（盜獵者叫 poacher）」；在職場新聞裡，偷偷把別人家的人才抓過來就是「挖角」！早餐則是 poached egg（水波蛋）。"
+    },
+    derivatives: [
+      { word: "poacher", pos: "n.", meaning: "盜獵者、非法捕獵者" }
+    ]
+  },
+  {
+    id: "mortar",
+    word: "mortar",
+    ipa: "/ˈmɔːr.tər/",
+    pos: "n.",
+    meaning: "灰泥、砂漿（黏合磚石的建材）；研缽",
+    category: "notebook",
+    collocations: ["brick-and-mortar（實體店面）"],
+    example: {
+      en: "Many **brick-and-mortar** bookstores now pair online orders with in-store pickup.",
+      zh: "許多實體書店如今將線上訂購與門市取貨結合起來。"
+    },
+    memory: {
+      type: "story",
+      label: "商管超高頻詞組！",
+      tip: "本義是砌磚用的「砂漿灰泥」，商業閱讀必背複合詞 **brick-and-mortar**（磚塊與灰泥 → 實體門市／傳統實體店，對比純電商）！"
+    },
+    derivatives: []
+  },
+  {
+    id: "parasitic",
+    word: "parasitic",
+    ipa: "/ˌpær.əˈsɪt.ɪk/",
+    pos: "adj.",
+    meaning: "寄生的、依附他人維生的",
+    category: "notebook",
+    collocations: ["parasitic plant / infection / relationship"],
+    example: {
+      en: "Mistletoe is a **parasitic** plant that draws water and minerals from host trees.",
+      zh: "槲寄生是一種寄生植物，會從宿主樹木吸取水分與礦物質。"
+    },
+    memory: {
+      type: "story",
+      label: "電影記憶法",
+      tip: "奧斯卡電影《寄生上流》英文片名就是 **Parasite**（寄生蟲）！加上 -ic 就是形容詞「寄生的」。"
+    },
+    derivatives: [
+      { word: "parasite", pos: "n.", meaning: "寄生蟲、寄生生物" }
+    ]
+  },
+  {
+    id: "irrigation",
+    word: "irrigation",
+    ipa: "/ˌɪr.ɪˈɡeɪ.ʃən/",
+    pos: "n.",
+    meaning: "灌溉、水利引水系統",
+    category: "notebook",
+    collocations: ["drip irrigation", "irrigation canal"],
+    example: {
+      en: "Modern drip **irrigation** cuts farm water waste nearly in half.",
+      zh: "現代滴灌技術幾乎將農業用水浪費減少了一半。"
+    },
+    memory: {
+      type: "visual",
+      label: "自然畫面",
+      tip: "ir-（導入）+ rig（水流）：把河水引進農田溝渠滋潤作物 → 灌溉！"
+    },
+    derivatives: [
+      { word: "irrigate", pos: "v.", meaning: "灌溉、沖洗" }
+    ]
+  },
+  {
+    id: "glacier",
+    word: "glacier",
+    ipa: "/ˈɡleɪ.ʃər/",
+    pos: "n.",
+    meaning: "冰川、冰河",
+    category: "notebook",
+    collocations: ["retreating glaciers", "glacial pace（極為緩慢的速度）"],
+    example: {
+      en: "Melting mountain **glaciers** provide crucial summer freshwater for lowland valleys.",
+      zh: "融化的高山冰川在夏季為低地山谷提供關鍵淡水。"
+    },
+    memory: {
+      type: "visual",
+      label: "北歐風景聯想",
+      tip: "冰島與挪威最壯觀的藍白「冰川」！延伸形容詞 **glacial** 除了指冰河時期，也常比喻進度像冰川移動一樣「慢如牛步（at a glacial pace）」！"
+    },
+    derivatives: [
+      { word: "glacial", pos: "adj.", meaning: "冰川的、冰冷的；極為緩慢的" }
+    ]
+  },
+  {
+    id: "thrust",
+    word: "thrust",
+    ipa: "/θrʌst/",
+    pos: "n. / v.",
+    meaning: "n. 核心要旨、主軸；推力；v. 猛推、擠壓",
+    category: "notebook",
+    collocations: ["the main thrust of an argument", "rocket thrust"],
+    example: {
+      en: "The main **thrust** of the report is that preventive care lowers long-term costs.",
+      zh: "這份報告的核心要旨是：預防醫療能降低長期成本。"
+    },
+    memory: {
+      type: "visual",
+      label: "力量意象",
+      tip: "物理上是火箭往前衝的「推力」；在閱讀理解中，**the main thrust of** ＝把整篇文章往前推動的「核心主旨」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "liberal",
+    word: "liberal",
+    ipa: "/ˈlɪb.ər.əl/",
+    pos: "adj.",
+    meaning: "自由開明的；慷慨大量的（熟詞僻義！）",
+    category: "notebook",
+    collocations: ["liberal amounts of", "liberal arts", "liberal policy"],
+    example: {
+      en: "The chef finished the roasted vegetables with a **liberal** drizzle of olive oil.",
+      zh: "主廚在烤蔬菜上大方地淋了足量橄欖油作為收尾。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根雙義記",
+      tip: "liber- = 自由（同 liberty 自由）：① 政治與思想上指「開放自由派的」；② 形容份量或捐贈時指「出手闊綽大方、不吝嗇的」！反義 conservative。"
+    },
+    derivatives: [
+      { word: "liberally", pos: "adv.", meaning: "大方大量地；寬鬆自由地" }
+    ]
+  },
+  {
+    id: "denounce",
+    word: "denounce",
+    ipa: "/dɪˈnaʊns/",
+    pos: "v.",
+    meaning: "公開譴責、痛斥、抨擊",
+    category: "notebook",
+    collocations: ["denounce A as B", "publicly denounce"],
+    example: {
+      en: "Consumer advocates **denounced** the hidden renewal fees **as** misleading.",
+      zh: "消費者權益團體公開痛斥隱藏續約費用具有誤導性。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "de-（向下打擊）+ nounce（宣布，同 announce 宣布）：公開站出來「大聲宣告某事是不對的」→ 公開痛斥譴責！常搭 **denounce A as B**。"
+    },
+    derivatives: [
+      { word: "denunciation", pos: "n.", meaning: "公開譴責、抨擊" }
+    ]
+  },
+  {
+    id: "expedient",
+    word: "expedient",
+    ipa: "/ɪkˈspiː.di.ənt/",
+    pos: "adj. / n.",
+    meaning: "adj. 出於權宜便利的、實用的（未必合乎長遠原則）；n. 權宜之計",
+    category: "notebook",
+    collocations: ["politically expedient", "temporary expedient"],
+    example: {
+      en: "Cutting maintenance budgets may be **expedient** now, but it creates costlier repairs later.",
+      zh: "砍掉維護預算眼前看來方便省事，日後卻會造成更昂貴的修繕。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "ex-（解開出來）+ ped（腳，同 impede 絆腳）：把絆腳的障礙移開「求快求方便」→ 權宜的、走捷徑的！常帶點「只顧眼前方便」的微妙語氣。"
+    },
+    derivatives: [
+      { word: "expediency", pos: "n.", meaning: "權宜之計、眼前便利" },
+      { word: "expedite", pos: "v.", meaning: "加速辦理、催辦" }
+    ]
+  },
+  {
+    id: "grassroots",
+    word: "grassroots",
+    ipa: "/ˌɡrɑːsˈruːts/",
+    pos: "adj. / n.",
+    meaning: "基層的、草根的、由一般民眾自發推動的",
+    category: "notebook",
+    collocations: ["grassroots movement / campaign / support"],
+    example: {
+      en: "A **grassroots** neighborhood effort turned the vacant lot into a community garden.",
+      zh: "一場由社區居民自發推動的草根行動，將空地改造成了社區花園。"
+    },
+    memory: {
+      type: "visual",
+      label: "自然畫面",
+      tip: "grass（小草）+ roots（根部）：貼近泥土、由最基層一般大眾「由下往上」長出來的力量！"
+    },
+    derivatives: []
+  },
+  {
+    id: "antioxidant",
+    word: "antioxidant",
+    ipa: "/ˌæn.tiˈɒk.sɪ.dənt/",
+    pos: "n. / adj.",
+    meaning: "抗氧化劑；抗氧化的（如維生素 C、胡蘿蔔素）",
+    category: "notebook",
+    collocations: ["rich in antioxidants"],
+    example: {
+      en: "Wild Nordic blueberries are prized for being exceptionally rich in **antioxidants**.",
+      zh: "野生北歐藍莓因富含極高的抗氧化物質而備受推崇。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "anti-（對抗）+ oxid（氧化，同 oxygen 氧氣）+ -ant（物質）＝對抗細胞老化的「抗氧化劑」！筆記本同組還有 **carotene**（胡蘿蔔素）。"
+    },
+    derivatives: [
+      { word: "carotene", pos: "n.", meaning: "胡蘿蔔素" }
+    ]
+  },
+  {
+    id: "plaque",
+    word: "plaque",
+    ipa: "/plæk/",
+    pos: "n.",
+    meaning: "牙菌斑、動脈斑塊（醫學）；紀念牌匾",
+    category: "notebook",
+    collocations: ["dental / arterial plaque", "commemorative plaque"],
+    example: {
+      en: "A high-fiber diet helps slow the buildup of fatty **plaque** inside blood vessels.",
+      zh: "高纖飲食有助於減緩血管內脂肪斑塊的堆積。"
+    },
+    memory: {
+      type: "story",
+      label: "發音與雙義",
+      tip: "發音讀 /plæk/（像 black，別跟 plague 瘟疫混淆！）：掛在牆上的「金屬牌匾」，在醫學則指附著在牙齒或血管壁上的「斑塊」！"
+    },
+    derivatives: []
+  }
+]);
+
+
+// Echo Words Vocabulary — Notebook Batch 3 (Pages 6–8)
+window.VOCAB_DATA = (window.VOCAB_DATA || []).concat([
+  // ==================== Page 6 ====================
+  {
+    id: "crust",
+    word: "crust",
+    ipa: "/krʌst/",
+    pos: "n.",
+    meaning: "地殼（地質）；麵包外皮、硬表層",
+    category: "notebook",
+    collocations: ["Earth's crust", "crisp bread crust"],
+    example: {
+      en: "Earth's outer **crust** is far thinner beneath the ocean floor than under continents.",
+      zh: "地球外層地殼在海底的厚度遠薄於大陸下方。"
+    },
+    memory: {
+      type: "visual",
+      label: "日常聯想",
+      tip: "披薩邊和歐式麵包酥脆的外皮叫 **crust**，套到地球最外層硬殼就是「地殼」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "irregularity",
+    word: "irregularity",
+    ipa: "/ɪˌreɡ.jəˈlær.ə.ti/",
+    pos: "n.",
+    meaning: "不規則、異常現象；（財務／選舉）違規舞弊",
+    category: "notebook",
+    collocations: ["financial / accounting irregularities"],
+    example: {
+      en: "Internal auditors flagged minor billing **irregularities** before the annual report closed.",
+      zh: "內部稽核人員在年報結算前標記出幾項輕微的帳務異常。"
+    },
+    memory: {
+      type: "root",
+      label: "字首拆解",
+      tip: "ir-（不）+ regular（規律正常）+ -ity：不照正常規律走的狀況，在財經與新聞常委婉指「帳務違規或異常」！"
+    },
+    derivatives: [
+      { word: "irregular", pos: "adj.", meaning: "不規則的、不合常規的" }
+    ]
+  },
+  {
+    id: "ward_off",
+    word: "ward off",
+    ipa: "/wɔːrd ɒf/",
+    pos: "phr.",
+    meaning: "避開、防禦、擋掉（疾病、危險或惡意收購）",
+    category: "notebook",
+    collocations: ["ward off illness / rivals / cold"],
+    example: {
+      en: "Adequate sleep and warm meals help **ward off** winter colds.",
+      zh: "充足睡眠與溫熱飲食有助於抵禦冬季感冒。"
+    },
+    memory: {
+      type: "visual",
+      label: "盾牌畫面",
+      tip: "ward 源自「守護（同 guard）」：舉起盾牌把壞東西「擋開彈走（off）」→ 防範避開！"
+    },
+    derivatives: []
+  },
+  {
+    id: "splice",
+    word: "splice",
+    ipa: "/splaɪs/",
+    pos: "v.",
+    meaning: "接合、剪接拼接（繩索、影片或基因片段）",
+    category: "notebook",
+    collocations: ["gene splicing", "splice together"],
+    example: {
+      en: "Biologists can **splice** drought-resistant genes into staple crops.",
+      zh: "生物學家能將抗旱基因接合至主要糧食作物中。"
+    },
+    memory: {
+      type: "pair",
+      label: "形近區分",
+      tip: "**split**（分開裂開）vs **splice**（把兩端交疊「拼接黏合」成一條）！生技文章常考 gene splicing（基因剪接）。"
+    },
+    derivatives: []
+  },
+  {
+    id: "primate",
+    word: "primate",
+    ipa: "/ˈpraɪ.meɪt/",
+    pos: "n.",
+    meaning: "靈長類動物（猴子、猩猩、人類）",
+    category: "notebook",
+    collocations: ["nonhuman primates"],
+    example: {
+      en: "Complex social grooming plays a central role in bonding among **primates**.",
+      zh: "複雜的社交理毛行為在靈長類動物的群體連結中扮演核心角色。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根聯想",
+      tip: "prim- = 第一、最高等級（同 primary）：生物分類上排在最前列的「靈長類」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "pilfer",
+    word: "pilfer",
+    ipa: "/ˈpɪl.fər/",
+    pos: "v.",
+    meaning: "偷竊、小偷小摸、順手牽羊",
+    category: "notebook",
+    collocations: ["pilfer supplies / goods"],
+    example: {
+      en: "Better warehouse tracking cut down on staff **pilfering** small electronics.",
+      zh: "更完善的倉庫追蹤減少了小型電子產品遭順手牽羊的情況。"
+    },
+    memory: {
+      type: "story",
+      label: "詞義精準感",
+      tip: "不像 rob（搶劫）那麼暴力，**pilfer** 專指「趁人不注意偷拿小東西、小額順手牽羊」！"
+    },
+    derivatives: [
+      { word: "pilferage", pos: "n.", meaning: "小額偷竊、貨品失竊損耗" }
+    ]
+  },
+  {
+    id: "methodical",
+    word: "methodical",
+    ipa: "/məˈθɒd.ɪ.kəl/",
+    pos: "adj.",
+    meaning: "有條理的、有系統的、按部就班的",
+    category: "notebook",
+    collocations: ["methodical approach / investigation"],
+    example: {
+      en: "Her **methodical** review of every invoice uncovered a recurring billing error.",
+      zh: "她有條不紊地逐筆核對每張發票，揪出了一項反覆出現的計費錯誤。"
+    },
+    memory: {
+      type: "root",
+      label: "熟詞拆解",
+      tip: "method（方法）+ -ical：做事完全照著「方法步驟」一步步來 → 有系統、一板一眼井然有序！"
+    },
+    derivatives: [
+      { word: "methodically", pos: "adv.", meaning: "有條理地、系統性地" }
+    ]
+  },
+  {
+    id: "recess",
+    word: "recess",
+    ipa: "/ˈriː.ses/",
+    pos: "n.",
+    meaning: "休會、休庭、課間休息；凹處、深處",
+    category: "notebook",
+    collocations: ["in recess（休會中）", "recessed lighting（嵌燈）"],
+    example: {
+      en: "Lawmakers will vote on the transit bill once Parliament returns from summer **recess**.",
+      zh: "國會夏季休會結束復會後，議員將就交通法案進行表決。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根雙義",
+      tip: "re-（退回）+ cess（走，同 recession）：① 議會或學校「暫時退場休息」＝休會／下課；② 牆面「往裡縮進去」＝凹槽壁龕！"
+    },
+    derivatives: []
+  },
+  {
+    id: "arid",
+    word: "arid",
+    ipa: "/ˈær.ɪd/",
+    pos: "adj.",
+    meaning: "乾燥乾旱的、不毛的；枯燥乏味的",
+    category: "notebook",
+    collocations: ["arid climate / desert / region"],
+    example: {
+      en: "Succulents store water in thick leaves to survive in **arid** environments.",
+      zh: "多肉植物將水分儲存在厚實葉片中，以在乾旱環境下存活。"
+    },
+    memory: {
+      type: "visual",
+      label: "反義聯想",
+      tip: "和筆記本上的 **moist**（濕潤多雨）與 **lush**（鬱鬱蔥蔥）正好相對：一滴雨都很少下的乾燥沙漠氣候就是 **arid**！"
+    },
+    derivatives: [
+      { word: "aridity", pos: "n.", meaning: "乾旱程度、乾燥" }
+    ]
+  },
+  {
+    id: "turnover",
+    word: "turnover",
+    ipa: "/ˈtɜːrn.oʊ.vər/",
+    pos: "n.",
+    meaning: "員工流動率／離職率；營業額（英式）；庫存週轉率",
+    category: "notebook",
+    collocations: ["high staff turnover", "inventory turnover"],
+    example: {
+      en: "Flexible scheduling helped the clinic cut nurse **turnover** by thirty percent.",
+      zh: "彈性排班協助這間診所將護理師離職率降低了三成。"
+    },
+    memory: {
+      type: "visual",
+      label: "商管高頻義",
+      tip: "turn over（翻轉一輪）：員工一直走一批換一批就是「人員流動率」；貨物賣完又進貨一輪就是「週轉率／營業額」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "precipitation",
+    word: "precipitation",
+    ipa: "/prɪˌsɪp.ɪˈteɪ.ʃən/",
+    pos: "n.",
+    meaning: "降水、降雨量／降雪量；沉澱物",
+    category: "notebook",
+    collocations: ["annual precipitation", "heavy precipitation"],
+    example: {
+      en: "Annual **precipitation** in the valley falls mostly as snow between November and March.",
+      zh: "這個山谷的年降水量主要集中在十一月至三月，以雪的形式降下。"
+    },
+    memory: {
+      type: "visual",
+      label: "氣象高頻詞",
+      tip: "源自前面學過的 **precipitate**（急墜落下來）：雨、雪、冰雹從天上掉下來統稱 **precipitation**（降水）！化學指溶液「沉澱」。"
+    },
+    derivatives: []
+  },
+  {
+    id: "discern",
+    word: "discern",
+    ipa: "/dɪˈsɜːrn/",
+    pos: "v.",
+    meaning: "察覺、辨別、看清（隱微的差異或規律）",
+    category: "notebook",
+    collocations: ["discern a pattern / difference", "discerning taste"],
+    example: {
+      en: "It took years of satellite imaging to **discern** subtle shifts in ocean currents.",
+      zh: "歷經數年衛星影像分析，才辨別出洋流的細微變化。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "dis-（分開）+ cern（篩選、區分，同 concern）：用敏銳眼力把混在一起的細節「篩選看清」→ 辨別察覺！"
+    },
+    derivatives: [
+      { word: "discernible", pos: "adj.", meaning: "可察覺的、看得出的" },
+      { word: "discerning", pos: "adj.", meaning: "有眼光的、鑑賞力敏銳的" }
+    ]
+  },
+  {
+    id: "discourse",
+    word: "discourse",
+    ipa: "/ˈdɪs.kɔːrs/",
+    pos: "n.",
+    meaning: "論述、正式討論、公共對話",
+    category: "notebook",
+    collocations: ["public / political / academic discourse"],
+    example: {
+      en: "Thoughtful journalism raises the quality of public **discourse** on urban policy.",
+      zh: "有深度的新聞報導能提升大眾在都市政策上的公共討論品質。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根聯想",
+      tip: "dis- + course（奔跑、流動，同 course 課程）：思想像水流一樣來回「展開論述對話」→ 論述、對話！"
+    },
+    derivatives: []
+  },
+  {
+    id: "seismic",
+    word: "seismic",
+    ipa: "/ˈsaɪz.mɪk/",
+    pos: "adj.",
+    meaning: "地震的；影響極其深遠劇烈的（比喻）",
+    category: "notebook",
+    collocations: ["seismic activity / waves", "seismic shift（翻天覆地的巨變）"],
+    example: {
+      en: "Generative software triggered a **seismic** shift in how designers prototype ideas.",
+      zh: "生成式軟體在設計師製作原型的方式上引發了翻天覆地的巨變。"
+    },
+    memory: {
+      type: "visual",
+      label: "地質延伸比喻",
+      tip: "原指「地震波的」，商業與媒體超愛用 **seismic shift** 比喻「像大地震一樣震撼整個產業的巨變」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "tilt",
+    word: "tilt",
+    ipa: "/tɪlt/",
+    pos: "v. / n.",
+    meaning: "v. 使傾斜、偏向（某方）；n. 傾角、傾向",
+    category: "notebook",
+    collocations: ["tilt the balance in favor of", "Earth's axial tilt"],
+    example: {
+      en: "Lower battery prices may finally **tilt** the balance in favor of electric ferries.",
+      zh: "電池價格下降最終可能會讓天平傾向電動渡輪這一邊。"
+    },
+    memory: {
+      type: "visual",
+      label: "天平畫面",
+      tip: "地球自轉軸「傾斜（tilt）23.5 度」，在論辯與商業裡片語 **tilt the balance** 指「讓局勢天平倒向某一方」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "fault",
+    word: "fault",
+    ipa: "/fɔːlt/",
+    pos: "n.",
+    meaning: "地質斷層（熟詞僻義）；缺陷、故障、過失",
+    category: "notebook",
+    collocations: ["fault line（斷層線／重大分歧）", "find fault with"],
+    example: {
+      en: "Many earthquakes originate along deep **fault** lines where tectonic plates grind together.",
+      zh: "許多地震源於構造板塊互相擠壓摩擦的深層斷層線。"
+    },
+    memory: {
+      type: "story",
+      label: "地質與比喻義",
+      tip: "除了「錯誤、缺點」，地質學必考 **fault / fault line**（地層斷層），也常比喻社會或公司內部的「深層裂痕分歧」！"
+    },
+    derivatives: [
+      { word: "faulty", pos: "adj.", meaning: "有故障的、有缺陷的" }
+    ]
+  },
+  {
+    id: "strain",
+    word: "strain",
+    ipa: "/streɪn/",
+    pos: "n. / v.",
+    meaning: "n. 壓力負擔、拉傷；（病毒／植物）品系菌株；v. 繃緊、過度勞累",
+    category: "notebook",
+    collocations: ["put a strain on", "new viral strain"],
+    example: {
+      en: "Rapid summer tourism can put a heavy **strain on** small island water supplies.",
+      zh: "夏季觀光人潮激增會對小島供水系統帶來沉重壓力。"
+    },
+    memory: {
+      type: "visual",
+      label: "多義一次收",
+      tip: "想像把橡皮筋拉到極限快斷掉 → 沉重「壓力負擔（put a strain on）」或肌肉「拉傷」；醫學文章裡則指病毒「變異株（strain）」！"
+    },
+    derivatives: [
+      { word: "strained", pos: "adj.", meaning: "緊張緊繃的（如 strained relations）" }
+    ]
+  },
+  {
+    id: "pollinate",
+    word: "pollinate",
+    ipa: "/ˈpɒl.ɪ.neɪt/",
+    pos: "v.",
+    meaning: "給…授粉（蜜蜂、風力等傳播花粉）",
+    category: "notebook",
+    collocations: ["cross-pollinate（異花授粉／跨界激盪）"],
+    example: {
+      en: "Wild bumblebees **pollinate** a large share of orchard fruit trees every spring.",
+      zh: "野生熊蜂每年春天為果園裡很大比例的果樹授粉。"
+    },
+    memory: {
+      type: "root",
+      label: "同源字拆解",
+      tip: "來自 **pollen**（花粉）+ -ate（動詞）：幫花朵傳遞花粉！延伸詞 **cross-pollination** 常比喻跨領域靈感交流。"
+    },
+    derivatives: [
+      { word: "pollen", pos: "n.", meaning: "花粉" },
+      { word: "pollination", pos: "n.", meaning: "授粉作用" }
+    ]
+  },
+  {
+    id: "boomerang",
+    word: "boomerang",
+    ipa: "/ˈbuː.mə.ræŋ/",
+    pos: "n. / v.",
+    meaning: "n. 迴力鏢；v. 適得其反、自食惡果（反彈傷到自己）",
+    category: "notebook",
+    collocations: ["boomerang on someone"],
+    example: {
+      en: "Aggressive short-term price hikes can **boomerang** by driving loyal customers away.",
+      zh: "激進的短期漲價可能會適得其反，反而把忠實顧客逼走。"
+    },
+    memory: {
+      type: "visual",
+      label: "超生動畫面",
+      tip: "澳洲原住民丟出去會「飛一圈彈回來打到自己」的迴力鏢！當動詞完美對應中文「自食惡果、反噬」（同 backfire）。"
+    },
+    derivatives: []
+  },
+  {
+    id: "treatise",
+    word: "treatise",
+    ipa: "/ˈtriː.tɪs/",
+    pos: "n.",
+    meaning: "專著、系統性長篇學術論文（常搭 on）",
+    category: "notebook",
+    collocations: ["a treatise on + 學科／主題"],
+    example: {
+      en: "In 1776, Adam Smith published a landmark **treatise on** economics and trade.",
+      zh: "1776 年，亞當斯密發表了一部關於經濟學與貿易的里程碑專著。"
+    },
+    memory: {
+      type: "root",
+      label: "熟詞聯想",
+      tip: "來自 **treat**（深入探討處理某主題）：對一個領域進行全面系統性探討的厚重「專著論述」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "defy",
+    word: "defy",
+    ipa: "/dɪˈfaɪ/",
+    pos: "v.",
+    meaning: "違抗、藐視；打破常理、令…無法解釋（defy expectations）",
+    category: "notebook",
+    collocations: ["defy expectations / gravity / logic"],
+    example: {
+      en: "Boutique vinyl record sales continue to **defy** predictions of their decline.",
+      zh: "黑膠唱片銷量持續打破外界認為它將衰退的預測。"
+    },
+    memory: {
+      type: "story",
+      label: "新聞超高頻搭配",
+      tip: "除了「反抗權威」，財經與文化文章最愛用 **defy expectations / logic** ＝「出乎眾人意料、完全不按牌理出牌」！"
+    },
+    derivatives: [
+      { word: "defiant", pos: "adj.", meaning: "公然反抗的、不服從的" },
+      { word: "defiance", pos: "n.", meaning: "違抗、藐視（常搭 in defiance of）" }
+    ]
+  },
+  {
+    id: "restrain",
+    word: "restrain",
+    ipa: "/rɪˈstreɪn/",
+    pos: "v.",
+    meaning: "克制、抑制、約束、制止",
+    category: "notebook",
+    collocations: ["restrain growth / spending", "exercise restraint"],
+    example: {
+      en: "Central banks aim to **restrain** runaway credit growth without stalling hiring.",
+      zh: "央行旨在抑制失控的信貸擴張，同時不讓就業招聘停擺。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "re-（往回）+ strain（拉緊繩子）：把快要衝出去的馬或情緒「往回拉緊勒住」→ 克制、約束！"
+    },
+    derivatives: [
+      { word: "restraint", pos: "n.", meaning: "克制、約束、限制措施" }
+    ]
+  },
+  {
+    id: "grueling",
+    word: "grueling",
+    ipa: "/ˈɡruː.ə.lɪŋ/",
+    pos: "adj.",
+    meaning: "累垮人的、極為艱苦耗力的（賽程、訓練或行程）",
+    category: "notebook",
+    collocations: ["grueling schedule / marathon / process"],
+    example: {
+      en: "Preparing a restaurant for opening week involves a **grueling** fourteen-hour daily routine.",
+      zh: "籌備餐廳開幕週需要每天長達十四小時、極度耗費體力的行程。"
+    },
+    memory: {
+      type: "story",
+      label: "趣味詞源",
+      tip: "gruel 原意是「稀薄清淡的燕麥粥」：累到像整天只喝稀粥一樣精疲力竭 → 艱苦累垮人的！"
+    },
+    derivatives: []
+  },
+  {
+    id: "depict",
+    word: "depict",
+    ipa: "/dɪˈpɪkt/",
+    pos: "v.",
+    meaning: "描繪、刻畫、描述（透過繪畫、電影或文字）",
+    category: "notebook",
+    collocations: ["depict A as B", "vividly depict"],
+    example: {
+      en: "Nineteenth-century Scandinavian paintings often **depict** serene summer twilight.",
+      zh: "十九世紀的北歐畫作經常描繪寧靜的夏日暮光。"
+    },
+    memory: {
+      type: "root",
+      label: "熟詞聯想",
+      tip: "de- + **pict**（畫，同 picture 圖片）：用畫面或文字把場景生動「畫出來」→ 描繪刻畫！"
+    },
+    derivatives: [
+      { word: "depiction", pos: "n.", meaning: "描繪、刻畫、描述" }
+    ]
+  },
+  {
+    id: "pronounce",
+    word: "pronounce",
+    ipa: "/prəˈnaʊns/",
+    pos: "v.",
+    meaning: "正式宣告、宣稱（熟詞僻義）；發音",
+    category: "notebook",
+    collocations: ["pronounce a verdict / plan viable", "pronounced difference"],
+    example: {
+      en: "Inspectors **pronounced** the restored timber bridge safe for cyclists and pedestrians.",
+      zh: "檢驗人員正式宣告修復後的木橋可供單車族與行人安全通行。"
+    },
+    memory: {
+      type: "story",
+      label: "熟詞僻義亮點！",
+      tip: "除了「唸發音」，正式書面常指專家／法官「權威宣告」！而且它的形容詞 **pronounced** 超常考，意思是「非常顯著明顯的（如 pronounced effect）」！"
+    },
+    derivatives: [
+      { word: "pronounced", pos: "adj.", meaning: "顯著的、非常明顯的" }
+    ]
+  },
+  {
+    id: "rugged",
+    word: "rugged",
+    ipa: "/ˈrʌɡ.ɪd/",
+    pos: "adj.",
+    meaning: "崎嶇不平的（地形）；堅固耐操的（設備）；粗獷的",
+    category: "notebook",
+    collocations: ["rugged coastline / terrain", "rugged construction"],
+    example: {
+      en: "Norway's **rugged** coastline is carved by hundreds of deep glacial fjords.",
+      zh: "挪威崎嶇壯麗的海岸線由數百道深邃的冰河峽灣雕琢而成。"
+    },
+    memory: {
+      type: "visual",
+      label: "畫面聯想",
+      tip: "發音與 rough（粗糙崎嶇）接近！形容山岩崎嶇不平，也形容戶外裝備「耐摔耐操經得起風雨」。"
+    },
+    derivatives: []
+  },
+  {
+    id: "landlocked",
+    word: "landlocked",
+    ipa: "/ˈlænd.lɒkt/",
+    pos: "adj.",
+    meaning: "內陸的、四面被陸地包圍而沒有海岸線的",
+    category: "notebook",
+    collocations: ["landlocked country / region"],
+    example: {
+      en: "**Landlocked** countries like Switzerland rely heavily on rail corridors to reach seaports.",
+      zh: "像瑞士這樣的內陸國家高度仰賴鐵路運輸走廊通往海港。"
+    },
+    memory: {
+      type: "visual",
+      label: "直覺合成詞",
+      tip: "land（陸地）+ locked（鎖住）：被四周陸地「鎖在中間、碰不到海」→ 內陸的！"
+    },
+    derivatives: []
+  },
+  {
+    id: "be_geared_toward",
+    word: "be geared toward",
+    ipa: "/biː ɡɪərd təˈwɔːrd/",
+    pos: "phr.",
+    meaning: "旨在…、專為…而設計調整",
+    category: "notebook",
+    collocations: ["be geared toward / to + 對象或目標"],
+    example: {
+      en: "The evening workshop **is geared toward** beginners who want hands-on woodworking practice.",
+      zh: "這場晚間工作坊專為想親手體驗木工的初學者而設計。"
+    },
+    memory: {
+      type: "visual",
+      label: "齒輪畫面",
+      tip: "gear 是腳踏車或機器的「齒輪」：把所有齒輪「調校對準某個方向（toward）」→ 專為某目標量身打造！"
+    },
+    derivatives: []
+  },
+  {
+    id: "discipline",
+    word: "discipline",
+    ipa: "/ˈdɪs.ə.plɪn/",
+    pos: "n.",
+    meaning: "學科、專業領域（熟詞僻義）；紀律、自律訓練",
+    category: "notebook",
+    collocations: ["academic discipline", "fiscal discipline", "interdisciplinary"],
+    example: {
+      en: "Climate research draws on experts from multiple scientific **disciplines**.",
+      zh: "氣候研究匯聚了來自多個科學學科領域的專家。"
+    },
+    memory: {
+      type: "story",
+      label: "學術高頻義",
+      tip: "在大學與論文語境裡，**discipline** 幾乎都指「學科領域」！衍生字 **interdisciplinary**（跨學科的）超常見。"
+    },
+    derivatives: [
+      { word: "interdisciplinary", pos: "adj.", meaning: "跨學科的、跨領域的" }
+    ]
+  },
+  {
+    id: "vertebrate",
+    word: "vertebrate",
+    ipa: "/ˈvɜːr.tɪ.brət/",
+    pos: "n. / adj.",
+    meaning: "脊椎動物（的）",
+    category: "notebook",
+    collocations: ["marine vertebrates", "invertebrate（無脊椎動物）"],
+    example: {
+      en: "Fish, birds, and mammals all belong to the **vertebrate** group.",
+      zh: "魚類、鳥類與哺乳類都屬於脊椎動物群體。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根對比",
+      tip: "來自 vertebra（脊椎骨）：有脊椎的是 **vertebrate**，前面加否定 in- 就是 **invertebrate**（昆蟲、水母等無脊椎動物）！"
+    },
+    derivatives: [
+      { word: "invertebrate", pos: "n. / adj.", meaning: "無脊椎動物（的）" }
+    ]
+  },
+  // ==================== Page 7 ====================
+  {
+    id: "side_with",
+    word: "side with",
+    ipa: "/saɪd wɪð/",
+    pos: "phr.",
+    meaning: "支持、偏袒、與…站在同一陣線",
+    category: "notebook",
+    collocations: ["side with someone against"],
+    example: {
+      en: "The panel ultimately **sided with** local residents in preserving the historic trees.",
+      zh: "審查小組最終與當地居民站在同一陣線，保留了這批老樹。"
+    },
+    memory: {
+      type: "visual",
+      label: "站隊畫面",
+      tip: "side 當動詞＝「站到某人那一邊（with）」→ 力挺、支持某一方！"
+    },
+    derivatives: []
+  },
+  {
+    id: "subject_to",
+    word: "subject A to B",
+    ipa: "/səbˈdʒekt ... tuː/",
+    pos: "phr.",
+    meaning: "使 A 經歷、遭受或接受 B（考驗、審查、壓力）；adj. 受…約束的",
+    category: "notebook",
+    collocations: ["subject products to rigorous testing", "be subject to change"],
+    example: {
+      en: "Every new bridge cable is **subjected to** extreme load testing before installation.",
+      zh: "每條新橋纜在安裝前都會接受極限載重測試。"
+    },
+    memory: {
+      type: "story",
+      label: "發音與兩用",
+      tip: "當動詞重音在後 /səbˈdʒekt/＝「使…接受／遭受」；當形容詞 **be subject to**（重音在前）＝「受…管轄／可能會變動（subject to change）」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "provision",
+    word: "provision",
+    ipa: "/prəˈvɪʒ.ən/",
+    pos: "n.",
+    meaning: "（法律或合約的）條款規定；供應、儲備糧食（provisions）",
+    category: "notebook",
+    collocations: ["legal provision", "make provision for（為…做準備）"],
+    example: {
+      en: "A key **provision** in the lease allows tenants to renew at a fixed rate.",
+      zh: "租約中的一項關鍵條款允許房客以固定租金續約。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "pro-（事先）+ vis（看見，同 vision）：「事先想到並寫好／準備好」→ 合約裡的「條款規定」或旅途上的「補給物資」！動詞即 provide。"
+    },
+    derivatives: []
+  },
+  {
+    id: "comparable",
+    word: "comparable",
+    ipa: "/ˈkɒm.pər.ə.bəl/",
+    pos: "adj.",
+    meaning: "可比擬的、旗鼓相當的、大致同等的",
+    category: "notebook",
+    collocations: ["comparable to / with", "of comparable size / quality"],
+    example: {
+      en: "The compact electric heater delivers warmth **comparable to** much larger radiators.",
+      zh: "這款輕巧電暖器提供的暖度與大型暖氣片不相上下。"
+    },
+    memory: {
+      type: "root",
+      label: "熟詞延伸",
+      tip: "來自 **compare**（比較）+ -able：兩者份量等級相當「足以相提並論」！常搭介係詞 to。"
+    },
+    derivatives: [
+      { word: "incomparable", pos: "adj.", meaning: "無與倫比的、無可比擬的" }
+    ]
+  },
+  {
+    id: "inaccessible",
+    word: "inaccessible",
+    ipa: "/ˌɪn.əkˈses.ə.bəl/",
+    pos: "adj.",
+    meaning: "難以到達的、無法進入的；晦澀難懂的",
+    category: "notebook",
+    collocations: ["remote and inaccessible", "inaccessible to"],
+    example: {
+      en: "Heavy winter snow leaves several mountain huts **inaccessible** until late May.",
+      zh: "冬季大雪讓數座山屋直到五月下旬前都難以抵達。"
+    },
+    memory: {
+      type: "root",
+      label: "字首拆解",
+      tip: "in-（無法）+ access（進入、取得）+ -ible：進不去、到不了！也能形容論文寫得太艱深「讓人難以親近理解」。"
+    },
+    derivatives: [
+      { word: "accessible", pos: "adj.", meaning: "易抵達的、平易近人好懂的、無障礙的" }
+    ]
+  },
+  {
+    id: "ensconce",
+    word: "ensconce",
+    ipa: "/ɪnˈskɒns/",
+    pos: "v.",
+    meaning: "安頓、舒適安穩地安置（常作被動 be ensconced in）",
+    category: "notebook",
+    collocations: ["be safely / comfortably ensconced in"],
+    example: {
+      en: "On rainy evenings, she stayed comfortably **ensconced** in a wool armchair with a novel.",
+      zh: "在下雨的夜晚，她舒舒服服地窩在羊毛扶手椅裡讀小說。"
+    },
+    memory: {
+      type: "visual",
+      label: "溫暖畫面",
+      tip: "en-（放進）+ sconce（古代小掩體／壁燈）：把自己「安穩舒服地藏進溫暖小角落」裡！"
+    },
+    derivatives: []
+  },
+  {
+    id: "renowned",
+    word: "renowned",
+    ipa: "/rɪˈnaʊnd/",
+    pos: "adj.",
+    meaning: "聞名的、享譽盛名的、德高望重的",
+    category: "notebook",
+    collocations: ["be renowned for + 特色", "world-renowned"],
+    example: {
+      en: "Denmark is **renowned for** blending functional everyday design with warm craftsmanship.",
+      zh: "丹麥以將實用日常設計與溫潤工藝融為一體而聞名於世。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根聯想",
+      tip: "re-（一再）+ noun（名字，同 name）：名字被大家「一再提起傳頌」→ 遠近馳名！必搭介係詞 **for**。"
+    },
+    derivatives: [
+      { word: "renown", pos: "n.", meaning: "聲望、名聲" }
+    ]
+  },
+  {
+    id: "primitive",
+    word: "primitive",
+    ipa: "/ˈprɪm.ɪ.tɪv/",
+    pos: "adj.",
+    meaning: "原始的、早期的、簡陋未開化的",
+    category: "notebook",
+    collocations: ["primitive tools / societies / conditions"],
+    example: {
+      en: "Early navigators crossed vast oceans using surprisingly **primitive** wooden compasses.",
+      zh: "早期航海家靠著相當原始簡陋的木製羅盤橫渡浩瀚大洋。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "prim-（最初、第一，同 primary / prime）：人類歷史「最初起點」的樣貌 → 原始早期的！（近義 rudimentary）"
+    },
+    derivatives: []
+  },
+  {
+    id: "exhibit",
+    word: "exhibit",
+    ipa: "/ɪɡˈzɪb.ɪt/",
+    pos: "v. / n.",
+    meaning: "v. 展現、表現出（特徵或症狀）；展覽；n. 展品",
+    category: "notebook",
+    collocations: ["exhibit signs / symptoms / behavior of"],
+    example: {
+      en: "Children who sleep well **exhibit** stronger recall during morning lessons.",
+      zh: "睡眠充足的孩子在早上的課程中展現出更強的記憶提取能力。"
+    },
+    memory: {
+      type: "story",
+      label: "科學寫作高頻動詞",
+      tip: "除了「博物館展覽」，在科學與商業文章中常當作高級版的 **show / display**（展現出某種特徵或現象）！"
+    },
+    derivatives: [
+      { word: "exhibition", pos: "n.", meaning: "展覽會、展示" }
+    ]
+  },
+  {
+    id: "metropolitan",
+    word: "metropolitan",
+    ipa: "/ˌmet.rəˈpɒl.ɪ.tən/",
+    pos: "adj.",
+    meaning: "大都會的、大城市的",
+    category: "notebook",
+    collocations: ["metropolitan area（都會區）"],
+    example: {
+      en: "A unified fare card connects rail and bus lines across the entire **metropolitan** area.",
+      zh: "統一票卡串聯了整個都會區的鐵路與公車路線。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "metro-（母城，聯想捷運 Metro）+ polis（城市，同 **metropolis** 大都會）：大都會區的！"
+    },
+    derivatives: [
+      { word: "metropolis", pos: "n.", meaning: "大都會、中心大城" }
+    ]
+  },
+  {
+    id: "apparel",
+    word: "apparel",
+    ipa: "/əˈpær.əl/",
+    pos: "n.",
+    meaning: "服飾、成衣、服裝（商業統稱，不可數）",
+    category: "notebook",
+    collocations: ["athletic / outdoor apparel", "apparel industry"],
+    example: {
+      en: "Outdoor **apparel** brands increasingly use recycled wool and waterproof membranes.",
+      zh: "戶外服飾品牌越來越常採用再生羊毛與防水薄膜。"
+    },
+    memory: {
+      type: "story",
+      label: "商業分類詞",
+      tip: "clothes 是日常口語「衣服」，財經與零售業報告講「成衣／服飾產業」一律用 **apparel**！"
+    },
+    derivatives: []
+  },
+  {
+    id: "liquidation",
+    word: "liquidation",
+    ipa: "/ˌlɪk.wɪˈdeɪ.ʃən/",
+    pos: "n.",
+    meaning: "清倉拍賣、企業破產清算（變賣資產換現金）",
+    category: "notebook",
+    collocations: ["liquidation sale", "go into liquidation"],
+    example: {
+      en: "The closing furniture chain announced a storewide **liquidation** sale.",
+      zh: "即將歇業的連鎖家具商宣布舉辦全館清倉拍賣。"
+    },
+    memory: {
+      type: "visual",
+      label: "金融液態畫面",
+      tip: "來自 **liquid**（液體／流動現金）：把賣不掉的庫存與廠房「全部變賣融化成現金（liquid cash）」→ 清算、清倉！"
+    },
+    derivatives: [
+      { word: "liquidate", pos: "v.", meaning: "清算變現、清倉" },
+      { word: "liquidity", pos: "n.", meaning: "（金融）流動性、現金變現能力" }
+    ]
+  },
+  {
+    id: "culvert",
+    word: "culvert",
+    ipa: "/ˈkʌl.vərt/",
+    pos: "n.",
+    meaning: "涵洞、地下排水道（讓水流穿過道路或鐵路下方）",
+    category: "notebook",
+    collocations: ["drainage culvert", "road culvert"],
+    example: {
+      en: "Replacing narrow road **culverts** allowed migrating salmon to swim upstream again.",
+      zh: "更換狹窄的道路涵洞後，洄游鮭魚得以再次游向上游。"
+    },
+    memory: {
+      type: "visual",
+      label: "工程畫面",
+      tip: "想像馬路或鐵軌底下讓溪水或雨水穿過去的拱形水泥「涵洞／暗渠」——生態文章常討論涵洞如何影響魚類洄游產卵（spawning）！"
+    },
+    derivatives: []
+  },
+  {
+    id: "harbor",
+    word: "harbor",
+    ipa: "/ˈhɑːr.bər/",
+    pos: "v. / n.",
+    meaning: "v. 心懷、抱有（疑慮、幻想或怨恨）；窩藏（熟詞僻義！）；n. 港口",
+    category: "notebook",
+    collocations: ["harbor doubts / illusions / resentment"],
+    example: {
+      en: "Few economists still **harbor** the illusion that inflation will vanish overnight.",
+      zh: "幾乎沒有經濟學家仍抱有「通膨會一夜消失」的幻想。"
+    },
+    memory: {
+      type: "visual",
+      label: "熟詞僻義畫面",
+      tip: "港口（harbor）是讓船停泊藏身的地方；當動詞就是讓某種念頭或幻想「一直停泊藏在你心裡」→ 心懷、抱有！"
+    },
+    derivatives: []
+  },
+  {
+    id: "watchdog",
+    word: "watchdog",
+    ipa: "/ˈwɒtʃ.dɒɡ/",
+    pos: "n.",
+    meaning: "監督團體、監察機構（盯緊企業或政府不違規）",
+    category: "notebook",
+    collocations: ["consumer / privacy / financial watchdog"],
+    example: {
+      en: "An independent consumer **watchdog** tested twelve air purifiers for real-world noise.",
+      zh: "一個獨立的消費者監督團體測試了十二款空氣清淨機的實際噪音。"
+    },
+    memory: {
+      type: "visual",
+      label: "看門狗意象",
+      tip: "watch（盯著看）+ dog（狗）：像盡責的看門狗一樣替大眾盯緊公部門與大企業的「監督機構」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "interloper",
+    word: "interloper",
+    ipa: "/ˈɪn.tə.loʊ.pər/",
+    pos: "n.",
+    meaning: "不速之客、入侵者、闖入別人地盤的干涉者",
+    category: "notebook",
+    collocations: ["unwelcome interloper"],
+    example: {
+      en: "Established luxury brands initially dismissed the online startup as an **interloper**.",
+      zh: "老牌精品起初把這家線上新創斥為闖入地盤的不速之客。"
+    },
+    memory: {
+      type: "visual",
+      label: "詞源故事",
+      tip: "inter-（跑進中間）+ loper（跳躍者，荷蘭語源）：未經邀請「突然跳進別人圈子裡插一腳的人」→ 闖入者、不速之客！"
+    },
+    derivatives: []
+  },
+  {
+    id: "rig",
+    word: "rig",
+    ipa: "/rɪɡ/",
+    pos: "v. / n.",
+    meaning: "v. 暗中操縱、動手腳作弊（選舉、比賽或標案）；n. 鑽油平台",
+    category: "notebook",
+    collocations: ["rig a bid / market / election", "oil rig"],
+    example: {
+      en: "Contractors were fined for conspiring to **rig** municipal construction bids.",
+      zh: "承包商因串通暗中操縱市政工程投標而遭到罰款。"
+    },
+    memory: {
+      type: "story",
+      label: "新聞高頻動詞",
+      tip: "三個字母卻很有力！除了海上「鑽油平台（oil rig）」，新聞常說 `The system is rigged`（這套規則被人暗中動了手腳）！"
+    },
+    derivatives: [
+      { word: "rigged", pos: "adj.", meaning: "被暗中操縱作弊的" }
+    ]
+  },
+  {
+    id: "be_privy_to",
+    word: "be privy to",
+    ipa: "/biː ˈprɪv.i tuː/",
+    pos: "phr.",
+    meaning: "私下知悉、獲准知道（外人不知的機密資訊）",
+    category: "notebook",
+    collocations: ["be privy to confidential plans / secrets"],
+    example: {
+      en: "Only three senior executives were **privy to** the merger talks before the press release.",
+      zh: "在新聞稿發布前，只有三位高階主管私下知悉這場併購談判。"
+    },
+    memory: {
+      type: "root",
+      label: "熟詞聯想",
+      tip: "開頭同 **private**（私密的）：被納入「私密小圈圈裡、能看到內幕機密」→ 私下知情！必搭介係詞 **to**。"
+    },
+    derivatives: []
+  },
+  // ==================== Page 8 ====================
+  {
+    id: "harness",
+    word: "harness",
+    ipa: "/ˈhɑːr.nɪs/",
+    pos: "v. / n.",
+    meaning: "v. 善加利用、駕馭控制（自然能量或資源）；n. 馬具安全帶",
+    category: "notebook",
+    collocations: ["harness wind / solar power", "harness technology"],
+    example: {
+      en: "Iceland **harnesses** geothermal steam to heat nearly all of its homes.",
+      zh: "冰島善加利用地熱蒸氣，為全國幾乎所有住宅供暖。"
+    },
+    memory: {
+      type: "visual",
+      label: "馬具意象",
+      tip: "本義是套在駿馬身上的「挽具韁繩」：套上馬具就能把奔騰野馬的力量引導起來替人工作 → 「駕馭利用」風能、科技或數據！"
+    },
+    derivatives: []
+  },
+  {
+    id: "ad_hoc",
+    word: "ad hoc",
+    ipa: "/ˌæd ˈhɒk/",
+    pos: "adj. / adv.",
+    meaning: "臨時安排的、專為此特定目的成立的（非長期常設）",
+    category: "notebook",
+    collocations: ["ad hoc committee / basis / solution"],
+    example: {
+      en: "The board formed an **ad hoc** committee to review the sudden supply disruption.",
+      zh: "董事會臨時成立了一個專案小組來檢視這場突發的供應中斷。"
+    },
+    memory: {
+      type: "story",
+      label: "拉丁文高頻片語",
+      tip: "拉丁文字面意思就是「為了這件事（for this）」：不是固定常態制度，而是「遇事臨時湊起來處理的」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "coincidental",
+    word: "coincidental",
+    ipa: "/koʊˌɪn.sɪˈden.təl/",
+    pos: "adj.",
+    meaning: "巧合的、偶然一致的（沒有因果關係）",
+    category: "notebook",
+    collocations: ["purely coincidental"],
+    example: {
+      en: "Researchers checked whether the simultaneous drop in both indicators was merely **coincidental**.",
+      zh: "研究人員檢驗這兩項指標同時下滑是否純屬巧合。"
+    },
+    memory: {
+      type: "root",
+      label: "詞族聯想",
+      tip: "來自 **coincidence**（巧合）：兩件事剛好「同時掉在一起（co- + incident）」，不代表誰造成誰！"
+    },
+    derivatives: [
+      { word: "coincidence", pos: "n.", meaning: "巧合、偶然一致" },
+      { word: "coincide", pos: "v.", meaning: "同時發生、剛好吻合（常搭 with）" }
+    ]
+  },
+  {
+    id: "rebel",
+    word: "rebel",
+    ipa: "/rɪˈbel/",
+    pos: "v. / n.",
+    meaning: "v. 反抗、造反（rebel against）；n. 反叛者（重音在前 /ˈreb.əl/）",
+    category: "notebook",
+    collocations: ["rebel against authority / norms"],
+    example: {
+      en: "Younger architects **rebelled against** rigid concrete blocks by returning to warm timber.",
+      zh: "年輕一代建築師反抗僵硬的水泥方塊風格，重新擁抱溫潤木材。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "re-（反回來）+ bel（戰爭，同 bellicose 好戰的）：反身開戰 → 反抗！動詞重音在後，名詞重音在前。"
+    },
+    derivatives: [
+      { word: "rebellion", pos: "n.", meaning: "反叛、叛亂" },
+      { word: "rebellious", pos: "adj.", meaning: "叛逆的、反抗的" }
+    ]
+  },
+  {
+    id: "hatch",
+    word: "hatch",
+    ipa: "/hætʃ/",
+    pos: "v.",
+    meaning: "孵化、破殼而出；密謀策劃（計畫或陰謀）",
+    category: "notebook",
+    collocations: ["eggs hatch", "hatch a plan / plot"],
+    example: {
+      en: "Sea turtle eggs **hatch** at night so the tiny hatchlings can reach the surf more safely.",
+      zh: "海龜蛋在夜間孵化，好讓幼龜能更安全地爬向海浪。"
+    },
+    memory: {
+      type: "visual",
+      label: "破殼畫面",
+      tip: "小雞從蛋殼「孵出來（hatch）」，引申為偷偷在暗地裡把一個點子或陰謀「孵出來（hatch a plan）」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "yield",
+    word: "yield",
+    ipa: "/jiːld/",
+    pos: "v. / n.",
+    meaning: "v. 產出、帶來（成果或農產）；屈服讓步（yield to）；n. 產量、債券殖利率",
+    category: "notebook",
+    collocations: ["yield results / insights", "bond yield", "yield to pressure"],
+    example: {
+      en: "Six months of field interviews **yielded** valuable insights into commuter habits.",
+      zh: "六個月的實地訪談產出了關於通勤族習慣的寶貴洞察。"
+    },
+    memory: {
+      type: "story",
+      label: "三面超高頻字！",
+      tip: "三個領域都要認得：① 農產與研究「產出／帶來結果（yield results）」；② 債券金融「殖利率（bond yield）」；③ 交通標誌與辯論「讓行、屈服（yield to）」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "pasture",
+    word: "pasture",
+    ipa: "/ˈpɑːs.tʃər/",
+    pos: "n.",
+    meaning: "牧場、放牧草地",
+    category: "notebook",
+    collocations: ["green pastures", "graze in a pasture"],
+    example: {
+      en: "Dairy cows spend the entire Nordic summer grazing freely on open **pastures**.",
+      zh: "乳牛整個北歐夏季都在開闊牧場上自由吃草。"
+    },
+    memory: {
+      type: "visual",
+      label: "田園畫面",
+      tip: "字根 past- = 放牧餵草（同 pastoral 田園牧歌的）：牛羊悠閒吃草的大片草地就是 **pasture**！"
+    },
+    derivatives: [
+      { word: "pastoral", pos: "adj.", meaning: "田園的、牧羊的、寧靜鄉村風光的" }
+    ]
+  },
+  {
+    id: "martial",
+    word: "martial",
+    ipa: "/ˈmɑːr.ʃəl/",
+    pos: "adj.",
+    meaning: "軍事的、戰爭的、武術的（對照 marital 婚姻的！）",
+    category: "notebook",
+    collocations: ["martial arts（武術）", "martial law（戒嚴令）"],
+    example: {
+      en: "Traditional **martial** arts emphasize self-discipline and balance as much as strength.",
+      zh: "傳統武術重視自律與平衡，程度不亞於力量。"
+    },
+    memory: {
+      type: "pair",
+      label: "超容易看錯雙胞胎：martial vs marital",
+      tip: "看中間字母順序！**mar-ti-al** 藏著 **art**（**martial arts 武術**，源自戰神 Mars → 軍事戰爭）；**mar-i-tal** 藏著 **marry**（婚姻夫妻的）！",
+      pairedWith: "marital"
+    },
+    derivatives: []
+  },
+  {
+    id: "marital",
+    word: "marital",
+    ipa: "/ˈmær.ɪ.təl/",
+    pos: "adj.",
+    meaning: "婚姻的、夫妻的（對照 martial 軍事的！）",
+    category: "notebook",
+    collocations: ["marital status（婚姻狀況）"],
+    example: {
+      en: "Employment forms in many countries no longer ask applicants for their **marital** status.",
+      zh: "許多國家的求職表單不再詢問應徵者的婚姻狀況。"
+    },
+    memory: {
+      type: "pair",
+      label: "超容易看錯雙胞胎：marital vs martial",
+      tip: "mar-**i**-tal 記 **I do**（婚禮誓詞 → 婚姻的）！對照 mar-**ti**-al（戰神 Mars → 軍事／武術）。",
+      pairedWith: "martial"
+    },
+    derivatives: []
+  },
+  {
+    id: "coronary",
+    word: "coronary",
+    ipa: "/ˈkɒr.ə.nər.i/",
+    pos: "adj.",
+    meaning: "冠狀動脈的、心臟血管的",
+    category: "notebook",
+    collocations: ["coronary heart disease", "coronary artery"],
+    example: {
+      en: "Regular aerobic exercise significantly lowers the risk of **coronary** heart disease.",
+      zh: "規律的有氧運動能大幅降低冠狀動脈心臟病的風險。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根聯想",
+      tip: "coron- = 皇冠（同 crown / coronavirus）：環繞在心臟外圍像一頂「皇冠」的血管就是冠狀動脈！"
+    },
+    derivatives: []
+  },
+  {
+    id: "prominent",
+    word: "prominent",
+    ipa: "/ˈprɒm.ɪ.nənt/",
+    pos: "adj.",
+    meaning: "顯著的、突出的、著名的、居重要地位的",
+    category: "notebook",
+    collocations: ["play a prominent role in", "prominent figure"],
+    example: {
+      en: "Clean energy played a **prominent** role in this year's regional economic summit.",
+      zh: "潔淨能源在今年的區域經濟峰會上扮演了舉足輕重的角色。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "pro-（往前突出）+ min（凸起，同 eminent）：從背景中「明顯凸出來、一眼就看到」→ 顯著著名的！"
+    },
+    derivatives: [
+      { word: "prominence", pos: "n.", meaning: "顯赫地位、顯著性（常搭 rise to prominence）" }
+    ]
+  },
+  {
+    id: "vanish",
+    word: "vanish",
+    ipa: "/ˈvæn.ɪʃ/",
+    pos: "v.",
+    meaning: "突然消失、絕跡、化為烏有",
+    category: "notebook",
+    collocations: ["vanish into thin air", "vanishing habitat"],
+    example: {
+      en: "Without wetland protection, several rare frog species could **vanish** within decades.",
+      zh: "若缺乏濕地保護，數種稀有青蛙物種可能會在數十年內絕跡。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根聯想",
+      tip: "van- = 空（同 vacant 空缺的）：瞬間變成一片空白 → 消失得無影無蹤！"
+    },
+    derivatives: []
+  },
+  {
+    id: "longitudinal",
+    word: "longitudinal",
+    ipa: "/ˌlɒn.dʒɪˈtjuː.dɪ.nəl/",
+    pos: "adj.",
+    meaning: "縱向的、經度的；（研究）長期縱貫追蹤的",
+    category: "notebook",
+    collocations: ["longitudinal study（長期追蹤研究）"],
+    example: {
+      en: "A twenty-year **longitudinal** study tracked how early reading habits shape adult vocabulary.",
+      zh: "一項長達二十年的長期追蹤研究，探討早期閱讀習慣如何塑造年長後的字彙量。"
+    },
+    memory: {
+      type: "pair",
+      label: "方向對比：longitudinal vs transverse",
+      tip: "開頭就是 **long**（長／縱向）：順著時間或經線「拉長線縱向看」＝長期追蹤／縱向；橫切過去的則是 **transverse**（橫向的）！",
+      pairedWith: "transverse"
+    },
+    derivatives: [
+      { word: "longitude", pos: "n.", meaning: "經度（對比 latitude 緯度）" }
+    ]
+  },
+  {
+    id: "transverse",
+    word: "transverse",
+    ipa: "/trænzˈvɜːrs/",
+    pos: "adj.",
+    meaning: "橫向的、橫斷的、垂直於主軸的",
+    category: "notebook",
+    collocations: ["transverse wave / section"],
+    example: {
+      en: "Earthquakes produce both fast compressional waves and slower **transverse** waves.",
+      zh: "地震會同時產生快速的壓縮波與較慢的橫向波。"
+    },
+    memory: {
+      type: "pair",
+      label: "方向對比：transverse vs longitudinal",
+      tip: "trans-（橫越穿過）+ verse（轉向）：「橫著切過去」的方向！和 **longitudinal**（縱向）剛好垂直成對記。",
+      pairedWith: "longitudinal"
+    },
+    derivatives: []
+  },
+  {
+    id: "prize",
+    word: "prize",
+    ipa: "/praɪz/",
+    pos: "v.",
+    meaning: "珍視、高度評價、極為看重（熟詞僻義！）",
+    category: "notebook",
+    collocations: ["highly prized for", "prize A above B"],
+    example: {
+      en: "Handwoven linen is **prized** for staying cool in summer and softening with every wash.",
+      zh: "手工編織亞麻布因夏季涼爽且越洗越柔軟而備受珍視。"
+    },
+    memory: {
+      type: "story",
+      label: "熟詞高頻動詞",
+      tip: "當名詞是「獎品」，當動詞就是「把它當成珍貴獎盃一樣寶貝看重」！閱讀極常看到被動 **be prized for**（因…而備受珍視）。"
+    },
+    derivatives: []
+  },
+  {
+    id: "overturn",
+    word: "overturn",
+    ipa: "/ˌoʊ.vəˈtɜːrn/",
+    pos: "v.",
+    meaning: "推翻（判決、傳統理論或政權）；翻倒",
+    category: "notebook",
+    collocations: ["overturn a ruling / verdict / theory"],
+    example: {
+      en: "New DNA evidence led the supreme court to **overturn** the decades-old conviction.",
+      zh: "新的 DNA 證據促使最高法院推翻了這項數十年前的有罪判決。"
+    },
+    memory: {
+      type: "visual",
+      label: "翻轉畫面",
+      tip: "over + turn（整個翻過來）：把原本的判決或舊觀念「整個翻盤推翻」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "hypertension",
+    word: "hypertension",
+    ipa: "/ˌhaɪ.pəˈten.ʃən/",
+    pos: "n.",
+    meaning: "高血壓",
+    category: "notebook",
+    collocations: ["manage / treat hypertension"],
+    example: {
+      en: "Reducing excess sodium intake is a well-proven step in lowering **hypertension**.",
+      zh: "減少過量鈉攝取是降低高血壓公認有效的一步。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "hyper-（過高）+ tension（壓力張力）：血管裡的壓力「過高緊繃」＝高血壓！"
+    },
+    derivatives: []
+  },
+  {
+    id: "domain",
+    word: "domain",
+    ipa: "/doʊˈmeɪn/",
+    pos: "n.",
+    meaning: "領域、範疇、領地；網域名稱",
+    category: "notebook",
+    collocations: ["public domain（公有領域）", "domain expertise"],
+    example: {
+      en: "Once a book enters the public **domain**, anyone may freely print or translate it.",
+      zh: "一旦書籍進入公有領域，任何人皆可自由印製或翻譯。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根聯想",
+      tip: "dom- = 主人／家（同 dominate 支配）：你所管轄或擅長的「專業領域／地盤」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "supreme",
+    word: "supreme",
+    ipa: "/suːˈpriːm/",
+    pos: "adj.",
+    meaning: "最高的、至高無上的、無可匹敵的",
+    category: "notebook",
+    collocations: ["Supreme Court（最高法院）", "supreme confidence"],
+    example: {
+      en: "The **Supreme** Court's decision set a nationwide standard for digital privacy.",
+      zh: "最高法院的裁決為全國數位隱私樹立了標準。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根聯想",
+      tip: "sup- = 在最上方（同 super）：站上金字塔頂端「最高等級的」！常見 Supreme Court（最高法院）。"
+    },
+    derivatives: [
+      { word: "supremacy", pos: "n.", meaning: "至高無上的地位、霸權" }
+    ]
+  },
+  {
+    id: "wrought",
+    word: "wrought",
+    ipa: "/rɔːt/",
+    pos: "adj. / v.",
+    meaning: "由…造成的（wrought by）；鍛造精製的（wrought iron 鍛鐵）",
+    category: "notebook",
+    collocations: ["changes wrought by", "wrought iron"],
+    example: {
+      en: "Historians studied the economic changes **wrought by** the arrival of steamships.",
+      zh: "歷史學家研究了蒸汽船問世所造成的經濟變遷。"
+    },
+    memory: {
+      type: "story",
+      label: "古語變身亮點",
+      tip: "它是 **work** 的古老過去分詞！在正式書面與評論文章裡超愛用 **changes wrought by X** ＝「由 X 所鑄造／帶來的深刻變化」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "accord",
+    word: "accord",
+    ipa: "/əˈkɔːrd/",
+    pos: "n. / v.",
+    meaning: "n. 正式協議、一致；v. 給予、授予（accord A to B）",
+    category: "notebook",
+    collocations: ["peace / trade accord", "of one's own accord（自願地）", "accord recognition to"],
+    example: {
+      en: "Several nations signed a maritime **accord** to curb overfishing in international waters.",
+      zh: "多國簽署了一項海洋協議，以遏止公海過度捕撈。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "ac-（向著）+ cord（心，同 cordial 誠摯的）：大家「心連心達成一致」→ 國際協議！動詞則是正式地「賦予地位或尊重（accord to）」。"
+    },
+    derivatives: [
+      { word: "accordance", pos: "n.", meaning: "一致、依照（in accordance with）" }
+    ]
+  },
+  {
+    id: "unobtrusive",
+    word: "unobtrusive",
+    ipa: "/ˌʌn.əbˈtruː.sɪv/",
+    pos: "adj.",
+    meaning: "不張揚的、低調內斂不打擾人的",
+    category: "notebook",
+    collocations: ["unobtrusive design / service / presence"],
+    example: {
+      en: "Recessed ceiling lights provide warm, **unobtrusive** illumination without visual clutter.",
+      zh: "嵌入式吸頂燈提供溫暖而不張揚的照明，不造成視覺雜亂。"
+    },
+    memory: {
+      type: "root",
+      label: "字首拆解",
+      tip: "un-（不）+ obtrusive（唐突刺眼、愛插嘴惹人注目的）：像貼心的北歐設計一樣「安靜存在、絕不刺眼打擾」！"
+    },
+    derivatives: [
+      { word: "obtrusive", pos: "adj.", meaning: "突兀刺眼的、招搖惹人厭的" }
+    ]
+  },
+  {
+    id: "arable",
+    word: "arable",
+    ipa: "/ˈær.ə.bəl/",
+    pos: "adj.",
+    meaning: "適合耕種的、可耕作的（常搭 land）",
+    category: "notebook",
+    collocations: ["arable land（可耕地）"],
+    example: {
+      en: "Urban sprawl has steadily reduced the amount of **arable** land near coastal cities.",
+      zh: "都市無序擴張已穩步減少沿海城市周邊的可耕地。"
+    },
+    memory: {
+      type: "story",
+      label: "拼字小心！",
+      tip: "別跟剛學過的 **arid**（乾燥不毛的）看反！**arable land** 是肥沃「可以耕種的農地」，**arid land** 才是乾旱荒地！"
+    },
+    derivatives: []
+  }
+]);
+
+
+// Echo Words Vocabulary — Notebook Batch 4 (Pages 9–11) + Extra Curated Pairs
+window.VOCAB_DATA = (window.VOCAB_DATA || []).concat([
+  // ==================== Page 9 ====================
+  {
+    id: "franchise",
+    word: "franchise",
+    ipa: "/ˈfræn.tʃaɪz/",
+    pos: "n.",
+    meaning: "特許經營權、連鎖加盟店；公民選舉權／投票權",
+    category: "notebook",
+    collocations: ["coffee franchise", "enfranchisement / disfranchisement"],
+    example: {
+      en: "Nineteenth-century reforms gradually extended the voting **franchise** to more citizens.",
+      zh: "十九世紀的改革逐步將公民投票權擴大到更多國民。"
+    },
+    memory: {
+      type: "root",
+      label: "詞族打包一次記！",
+      tip: "源自法文「自由權利（frank）」：商業指品牌授權的「加盟經營權」，歷史政治指「公民投票權」——加上 en-（賦予選舉權 **enfranchisement**），加上 dis-（剝奪公民權 **disfranchisement**）！"
+    },
+    derivatives: [
+      { word: "enfranchisement", pos: "n.", meaning: "賦予選舉權／公民權" },
+      { word: "disfranchisement", pos: "n.", meaning: "剝奪選舉權／公民權" }
+    ]
+  },
+  {
+    id: "extinguish",
+    word: "extinguish",
+    ipa: "/ɪkˈstɪŋ.ɡwɪʃ/",
+    pos: "v.",
+    meaning: "撲滅（火焰）；清償消除（債務／權利／希望）",
+    category: "notebook",
+    collocations: ["extinguish a fire / debt / hope / right"],
+    example: {
+      en: "Paying off the final installment formally **extinguished** the company's loan liability.",
+      zh: "繳清最後一期款項後，該公司的貸款債務便正式清償消滅。"
+    },
+    memory: {
+      type: "visual",
+      label: "滅火器延伸義",
+      tip: "滅火器就是 fire extinguisher！在法律與商業文章中，把一筆「債務、希望或權利」徹底終結消除，也用 **extinguish**！"
+    },
+    derivatives: []
+  },
+  {
+    id: "excavate",
+    word: "excavate",
+    ipa: "/ˈek.skə.veɪt/",
+    pos: "v.",
+    meaning: "挖掘、開鑿（考古遺跡或工程地基）",
+    category: "notebook",
+    collocations: ["excavate an ancient site / tunnel"],
+    example: {
+      en: "Archaeologists spent three summers **excavating** a buried Viking trading post.",
+      zh: "考古學家花了三個夏天挖掘一處被掩埋的維京貿易據點。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "ex-（向外）+ **cave**（洞穴）：把泥土往外挖出一個洞穴 → 挖掘、考古發掘！"
+    },
+    derivatives: [
+      { word: "excavation", pos: "n.", meaning: "挖掘、考古發掘現場" }
+    ]
+  },
+  {
+    id: "effigy",
+    word: "effigy",
+    ipa: "/ˈef.ɪ.dʒi/",
+    pos: "n.",
+    meaning: "雕像、模擬像、肖像（尤指石雕或抗議用人偶）",
+    category: "notebook",
+    collocations: ["stone / wax effigy", "burn in effigy"],
+    example: {
+      en: "The museum displays carved marble **effigies** recovered from medieval tombs.",
+      zh: "博物館展出從中世紀陵墓出土的大理石雕刻人像。"
+    },
+    memory: {
+      type: "root",
+      label: "同源字聯想",
+      tip: "開頭同 **figure**（人像外型）：仿照某人樣貌雕刻或紮出來的「肖像、雕像」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "ill",
+    word: "ill",
+    ipa: "/ɪl/",
+    pos: "n.",
+    meaning: "弊病、禍害、問題（常用複數 ills，熟詞僻義！）",
+    category: "notebook",
+    collocations: ["social / economic ills", "cure all ills"],
+    example: {
+      en: "No single policy can cure all the structural **ills** of an aging transit system.",
+      zh: "沒有任何單一政策能根治老化交通系統的所有結構性弊病。"
+    },
+    memory: {
+      type: "story",
+      label: "熟詞名詞義",
+      tip: "除了形容詞「生病」，正式評論超常用複數名詞 **social / economic ills** ＝「社會或經濟上的各種沉痾弊病」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "supplicant",
+    word: "supplicant",
+    ipa: "/ˈsʌp.lɪ.kənt/",
+    pos: "n. / adj.",
+    meaning: "懇求者、祈求者（姿態卑微謙卑地請求）",
+    category: "notebook",
+    collocations: ["humble supplicant"],
+    example: {
+      en: "Small suppliers refused to approach the retail giant as passive **supplicants**.",
+      zh: "小型供應商拒絕以卑微懇求者的姿態去面對這家零售巨頭。"
+    },
+    memory: {
+      type: "visual",
+      label: "動作詞源",
+      tip: "sup-（往下彎）+ plic（折疊雙膝）：古代「屈膝跪下低頭懇求」的人 → 祈求者、懇求者！"
+    },
+    derivatives: []
+  },
+  {
+    id: "hostility",
+    word: "hostility",
+    ipa: "/hɒsˈtɪl.ə.ti/",
+    pos: "n.",
+    meaning: "敵意、對抗情緒、強烈反感；複數 hostilities 指交戰衝突",
+    category: "notebook",
+    collocations: ["open hostility toward", "hostile takeover（敵意併購）"],
+    example: {
+      en: "Clear community briefings eased initial **hostility** toward the wind-farm proposal.",
+      zh: "清楚的社區說明會緩和了居民起初對風電場提案的敵意。"
+    },
+    memory: {
+      type: "root",
+      label: "詞族聯想",
+      tip: "來自 **hostile**（敵對的、不友善的）！商管常見 **hostile takeover**（未經原經營層同意的敵意併購）。"
+    },
+    derivatives: [
+      { word: "hostile", pos: "adj.", meaning: "懷有敵意的、嚴酷惡劣的" }
+    ]
+  },
+  {
+    id: "artery",
+    word: "artery",
+    ipa: "/ˈɑːr.tər.i/",
+    pos: "n.",
+    meaning: "動脈；主要交通幹道、大動脈",
+    category: "notebook",
+    collocations: ["blocked artery", "major traffic artery"],
+    example: {
+      en: "The ring road serves as the city's primary freight **artery**.",
+      zh: "這條環狀道路是該市最主要的貨運大動脈。"
+    },
+    memory: {
+      type: "pair",
+      label: "血管雙胞胎",
+      tip: "**artery**（把血送出心臟的「動脈」／交通大幹道）vs **vein**（送回心臟的「靜脈」／礦脈／文章語氣風格）！",
+      pairedWith: "vein"
+    },
+    derivatives: [
+      { word: "arterial", pos: "adj.", meaning: "動脈的；幹道的" }
+    ]
+  },
+  {
+    id: "vein",
+    word: "vein",
+    ipa: "/veɪn/",
+    pos: "n.",
+    meaning: "靜脈、葉脈、礦脈；語氣風格（in a similar vein）",
+    category: "notebook",
+    collocations: ["in a similar vein（以類似思路／風格）", "gold vein"],
+    example: {
+      en: "In a similar **vein**, several Scandinavian cities have converted parking lots into parks.",
+      zh: "循著類似的理念脈絡，數座北歐城市已將停車場改建為公園。"
+    },
+    memory: {
+      type: "pair",
+      label: "高頻片語必收！",
+      tip: "除了「靜脈／礦脈」，閱讀文章超愛用 **in the same / a similar vein** ＝「循著同一脈絡、基於類似思路」！",
+      pairedWith: "artery"
+    },
+    derivatives: []
+  },
+  {
+    id: "deposit",
+    word: "deposit",
+    ipa: "/dɪˈpɒz.ɪt/",
+    pos: "n. / v.",
+    meaning: "n. 沉積物、礦藏；存款、押金；v. 沉積、存入",
+    category: "notebook",
+    collocations: ["mineral / calcium deposit", "security deposit"],
+    example: {
+      en: "Rich lithium **deposits** beneath dry salt flats have drawn global battery makers.",
+      zh: "乾涸鹽灘下方豐富的鋰礦藏吸引了全球電池製造商。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根雙領域",
+      tip: "de-（往下）+ posit（放置，同 position）：① 把錢放進銀行＝「存款／押金」；② 泥沙礦物質慢慢往下沉落堆積＝「沉積物／礦藏」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "ore",
+    word: "ore",
+    ipa: "/ɔːr/",
+    pos: "n.",
+    meaning: "礦石、原礦（如鐵礦石 iron ore）",
+    category: "notebook",
+    collocations: ["iron / copper ore", "smelt ore"],
+    example: {
+      en: "Northern Sweden ships millions of tons of high-grade iron **ore** by rail each year.",
+      zh: "瑞典北部每年透過鐵路運送數百萬噸高品位鐵礦石。"
+    },
+    memory: {
+      type: "story",
+      label: "工業鍊串聯",
+      tip: "一次記住冶金流程三字組：挖出 **ore**（礦石）→ 用 **charcoal**（木炭）高溫 **smelting**（冶煉）→ 變成純金屬或 **alloy**（合金）！"
+    },
+    derivatives: [
+      { word: "smelting", pos: "n.", meaning: "冶煉、熔煉金屬" },
+      { word: "alloy", pos: "n.", meaning: "合金" }
+    ]
+  },
+  {
+    id: "emit",
+    word: "emit",
+    ipa: "/iˈmɪt/",
+    pos: "v.",
+    meaning: "排放、散發、發出（氣體、熱量、光線或聲音）",
+    category: "notebook",
+    collocations: ["emit carbon dioxide / light", "zero emissions"],
+    example: {
+      en: "Electric heat pumps **emit** far less carbon than oil-fired boilers.",
+      zh: "電熱泵排放的碳量遠低於燃油鍋爐。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "e-（向外）+ mit（送出，同 transmit 傳送）：把氣體、光熱「往外送出來」→ 排放！名詞 **emission**（碳排）超常見。"
+    },
+    derivatives: [
+      { word: "emission", pos: "n.", meaning: "排放物、碳排放量" }
+    ]
+  },
+  {
+    id: "with_an_eye_to",
+    word: "with an eye to",
+    ipa: "/wɪð æn aɪ tuː/",
+    pos: "phr.",
+    meaning: "著眼於、為了…的目的（後接名詞或 V-ing！）",
+    category: "notebook",
+    collocations: ["with an eye to + V-ing / N"],
+    example: {
+      en: "They renovated the storefront **with an eye to** attracting weekend foot traffic.",
+      zh: "他們翻新店面，著眼於吸引週末的逛街人潮。"
+    },
+    memory: {
+      type: "visual",
+      label: "眼神畫面",
+      tip: "眼睛始終「盯著某個長遠目標」做事 → 著眼於！特別記得這裡的 **to 是介係詞**，後面要接名詞或 **V-ing**！"
+    },
+    derivatives: []
+  },
+  {
+    id: "pseudoscience",
+    word: "pseudoscience",
+    ipa: "/ˌsuː.doʊˈsaɪ.əns/",
+    pos: "n.",
+    meaning: "偽科學（包裝得像科學卻缺乏實證的說法）",
+    category: "notebook",
+    collocations: ["dismiss as pseudoscience"],
+    example: {
+      en: "Peer-reviewed journals carefully screen out unsupported **pseudoscience**.",
+      zh: "同儕審查期刊會謹慎篩除缺乏實證支持的偽科學。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "pseudo-（假的、偽造的，p 不發音）+ science（科學）＝披著科學外衣的「偽科學」！同字首還有 pseudonym（筆名假名）。"
+    },
+    derivatives: [
+      { word: "pseudoscientific", pos: "adj.", meaning: "偽科學的" }
+    ]
+  },
+  {
+    id: "afflict",
+    word: "afflict",
+    ipa: "/əˈflɪkt/",
+    pos: "v.",
+    meaning: "折磨、使苦惱、困擾（疾病、災難或長期問題）",
+    category: "notebook",
+    collocations: ["be afflicted with / by + 疾病或困境"],
+    example: {
+      en: "Seasonal allergies **afflict** millions of office workers every spring.",
+      zh: "季節性過敏每年春天都困擾著數百萬名上班族。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根聯想",
+      tip: "af- + flict（打擊，同 conflict 衝突 / inflict 施加痛苦）：疾病或煩惱「反覆打擊折磨」著人！常用被動 be afflicted with。"
+    },
+    derivatives: [
+      { word: "affliction", pos: "n.", meaning: "病痛、折磨、苦難" }
+    ]
+  },
+  {
+    id: "pollutant",
+    word: "pollutant",
+    ipa: "/pəˈluː.tənt/",
+    pos: "n.",
+    meaning: "汙染物（造成空氣或水汙染的具體物質）",
+    category: "notebook",
+    collocations: ["air / industrial pollutants"],
+    example: {
+      en: "Modern exhaust filters trap most fine **pollutants** before they enter city air.",
+      zh: "現代排氣過濾器能在細微汙染物進入城市空氣前將其攔截。"
+    },
+    memory: {
+      type: "root",
+      label: "字尾辨析",
+      tip: "pollute（汙染）+ -ant（物質，同 irritant 刺激物 / antioxidant 抗氧化劑）：指「具體造成汙染的物質」（可數名詞）！"
+    },
+    derivatives: []
+  },
+  {
+    id: "antibody",
+    word: "antibody",
+    ipa: "/ˈæn.tiˌbɒd.i/",
+    pos: "n.",
+    meaning: "抗體（免疫系統用來對抗病毒細菌的蛋白質）",
+    category: "notebook",
+    collocations: ["produce antibodies", "bind to an antibody"],
+    example: {
+      en: "Vaccines train the immune system to produce protective **antibodies** quickly.",
+      zh: "疫苗訓練免疫系統迅速產生具保護力的抗體。"
+    },
+    memory: {
+      type: "root",
+      label: "直覺合成詞",
+      tip: "anti-（對抗外敵）+ body（體內微粒）＝身體免疫軍隊派出去「對抗病原體（antigen）的防禦兵」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "degenerative",
+    word: "degenerative",
+    ipa: "/dɪˈdʒen.ər.ə.tɪv/",
+    pos: "adj.",
+    meaning: "退化性的、逐漸惡化衰退的（尤指醫學疾病）",
+    category: "notebook",
+    collocations: ["degenerative disease / joint condition"],
+    example: {
+      en: "Early physical therapy can slow the progression of several **degenerative** joint conditions.",
+      zh: "早期物理治療能減緩數種退化性關節疾病的惡化進程。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "de-（往下倒退）+ generate（生長生成）：細胞機能「不再生長反而一路退化衰退」→ 退化性的！"
+    },
+    derivatives: [
+      { word: "degenerate", pos: "v.", meaning: "退化、惡化淪為（常搭 into）" }
+    ]
+  },
+  {
+    id: "contract",
+    word: "contract",
+    ipa: "/kənˈtrækt/",
+    pos: "v.",
+    meaning: "罹患（疾病）；收縮萎縮（經濟或肌肉）（熟詞僻義！）",
+    category: "notebook",
+    collocations: ["contract a disease / virus", "the economy contracted by 2%"],
+    example: {
+      en: "The regional economy **contracted** slightly after two major factories closed.",
+      zh: "兩座大型工廠關閉後，該地區經濟略微萎縮。"
+    },
+    memory: {
+      type: "story",
+      label: "兩個必考動詞熟詞僻義！",
+      tip: "名詞 /ˈkɒn.trækt/ 是「合約」；當動詞（重音在後 /kənˈtrækt/）有兩大必考義：① **縮水收縮**（反義 expand）；② **感染罹患**（contract an illness）！"
+    },
+    derivatives: [
+      { word: "contraction", pos: "n.", meaning: "經濟萎縮；肌肉收縮" }
+    ]
+  },
+  {
+    id: "submissive",
+    word: "submissive",
+    ipa: "/səbˈmɪs.ɪv/",
+    pos: "adj.",
+    meaning: "順從的、屈服的、唯命是從的",
+    category: "notebook",
+    collocations: ["submissive posture / attitude"],
+    example: {
+      en: "Younger wolves lower their ears in a **submissive** gesture toward pack leaders.",
+      zh: "年輕的狼會垂下耳朵，向狼群領袖做出順從的姿態。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "sub-（在下方）+ miss（放、送，同 submit 屈服提交）：把自己「放低姿態交由對方擺布」→ 溫順屈服的！"
+    },
+    derivatives: [
+      { word: "submit", pos: "v.", meaning: "提交；屈服（submit to）" }
+    ]
+  },
+  {
+    id: "freight",
+    word: "freight",
+    ipa: "/freɪt/",
+    pos: "n.",
+    meaning: "貨運、大宗貨物運輸（陸海空運貨，對比客運）",
+    category: "notebook",
+    collocations: ["freight train / car / rates", "air freight"],
+    example: {
+      en: "Shifting heavy **freight** from highways to electric rail cuts emissions sharply.",
+      zh: "將重型貨運從公路轉移至電氣化鐵路可大幅減少碳排。"
+    },
+    memory: {
+      type: "story",
+      label: "物流必備字",
+      tip: "發音同 eight（/freɪt/）！筆記本旁還有 **barge**（平底駁船運貨）——兩者常一起出現在供應鏈與內河貨運文章裡！"
+    },
+    derivatives: [
+      { word: "barge", pos: "n. / v.", meaning: "駁船；用駁船載運" }
+    ]
+  },
+  {
+    id: "smear",
+    word: "smear",
+    ipa: "/smɪər/",
+    pos: "v. / n.",
+    meaning: "v. 塗抹弄髒；惡意抹黑誹謗；n. 汙跡、抹黑攻擊",
+    category: "notebook",
+    collocations: ["smear campaign（抹黑造謠行動）"],
+    example: {
+      en: "Voters grew tired of negative **smear** campaigns that ignored actual housing policies.",
+      zh: "選民對忽略實質住宅政策、只顧負面抹黑的選戰感到厭倦。"
+    },
+    memory: {
+      type: "visual",
+      label: "油汙畫面",
+      tip: "把奶油或油汙「抹得糊成一片」是 smear；把這種髒水潑到別人名譽上，就是新聞超常見的 **smear campaign**（抹黑行動）！"
+    },
+    derivatives: []
+  },
+  {
+    id: "fetch",
+    word: "fetch",
+    ipa: "/fetʃ/",
+    pos: "v.",
+    meaning: "賣得（高價）；去拿來、取回",
+    category: "notebook",
+    collocations: ["fetch a high price / millions at auction"],
+    example: {
+      en: "Rare mid-century teak chairs now **fetch** thousands of dollars at Scandinavian auctions.",
+      zh: "稀有的中世紀柚木椅如今在北歐拍賣會上能賣得數千美元高價。"
+    },
+    memory: {
+      type: "story",
+      label: "商業熟詞僻義",
+      tip: "除了對狗狗說「去撿回來（fetch）」，在拍賣與商品新聞裡常指「在市場上賣出某個好價錢（fetch a high price）」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "constitute",
+    word: "constitute",
+    ipa: "/ˈkɒn.stɪ.tjuːt/",
+    pos: "v.",
+    meaning: "構成、組成；相當於、被視為（某種行為）",
+    category: "notebook",
+    collocations: ["constitute a majority / threat / breach"],
+    example: {
+      en: "Small family businesses **constitute** the backbone of the coastal economy.",
+      zh: "小型家族企業構成了沿海經濟的中流砥柱。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根串聯",
+      tip: "con-（共同）+ stitute（站立建立，同 constitution 憲法）：多個部分「站在一起組成整體」→ 構成、相當於！名詞 **constituent** 也常考。"
+    },
+    derivatives: [
+      { word: "constituent", pos: "n. / adj.", meaning: "構成要素、成分；選民" }
+    ]
+  },
+  {
+    id: "proprietary",
+    word: "proprietary",
+    ipa: "/prəˈpraɪ.ə.tər.i/",
+    pos: "adj.",
+    meaning: "專有的、受專利保護的、獨門配方的（非公開開源）",
+    category: "notebook",
+    collocations: ["proprietary technology / software / formula"],
+    example: {
+      en: "Switching away from **proprietary** charging cables saved consumers money and e-waste.",
+      zh: "改掉各家專有充電線規格，替消費者省下荷包也減少了電子廢棄物。"
+    },
+    memory: {
+      type: "root",
+      label: "同源字聯想",
+      tip: "開頭同 **property**（財產、所有權）：屬於單一公司「私有獨佔、不對外開放」的技術或配方（對比 open-source 開源）！"
+    },
+    derivatives: []
+  },
+  {
+    id: "ideology",
+    word: "ideology",
+    ipa: "/ˌaɪ.diˈɒl.ə.dʒi/",
+    pos: "n.",
+    meaning: "意識形態、思想體系、政治或經濟信念",
+    category: "notebook",
+    collocations: ["political / economic ideology"],
+    example: {
+      en: "Pragmatic city mayors often set **ideology** aside when negotiating transit budgets.",
+      zh: "務實的市長在協商交通預算時，往往會把意識形態先放一邊。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "idea（觀念）+ -ology（整套體系）：一整套影響人們看待社會與政治的「核心信念體系」→ 意識形態！"
+    },
+    derivatives: [
+      { word: "ideological", pos: "adj.", meaning: "意識形態上的、思想觀念的" }
+    ]
+  },
+  {
+    id: "pervasive",
+    word: "pervasive",
+    ipa: "/pəˈveɪ.sɪv/",
+    pos: "adj.",
+    meaning: "無所不在的、普遍滲透的、瀰漫各處的",
+    category: "notebook",
+    collocations: ["pervasive influence / sense / problem"],
+    example: {
+      en: "Algorithmic recommendations now exert a **pervasive** influence on how listeners find music.",
+      zh: "演算法推薦如今對聽眾發掘音樂的方式產生了無孔不入的影響。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "per-（穿透每處）+ vas（走動，同 invade 侵入）：像香氣或影響力「滲透到每一個角落」→ 普遍瀰漫的！近義 ubiquitous。"
+    },
+    derivatives: [
+      { word: "pervade", pos: "v.", meaning: "瀰漫、遍及、滲透" }
+    ]
+  },
+  {
+    id: "poignant",
+    word: "poignant",
+    ipa: "/ˈpɔɪn.jənt/",
+    pos: "adj.",
+    meaning: "令人心酸動容的、觸動心弦的、尖銳深刻的",
+    category: "notebook",
+    collocations: ["poignant reminder / story / moment"],
+    example: {
+      en: "The abandoned fishing harbor stood as a **poignant** reminder of a vanished era.",
+      zh: "荒廢的漁港靜靜矗立，成為那個已逝年代令人心酸動容的提醒。"
+    },
+    memory: {
+      type: "root",
+      label: "發音 + 詞源聯想",
+      tip: "g 不發音，唸 /ˈpɔɪn.jənt/！字源同 **point**（針尖刺一下）：像一根細針輕輕「刺進心頭最柔軟的地方」→ 令人心酸鼻酸、印象深刻！"
+    },
+    derivatives: [
+      { word: "poignancy", pos: "n.", meaning: "心酸動容、深刻觸動" }
+    ]
+  },
+  {
+    id: "bureaucracy",
+    word: "bureaucracy",
+    ipa: "/bjʊəˈrɒk.rə.si/",
+    pos: "n.",
+    meaning: "官僚體制、繁瑣公文程序",
+    category: "notebook",
+    collocations: ["cut through bureaucracy", "bureaucratization（官僚化）"],
+    example: {
+      en: "Digital permit portals helped small builders cut through weeks of **bureaucracy**.",
+      zh: "數位執照申辦入口網站協助小型建築商省去了數週繁瑣的官僚流程。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根故事",
+      tip: "bureau（法文：辦公桌／政府局處）+ -cracy（統治，同 democracy）：由一層層辦公桌與公文主導的體制 → 官僚體制！"
+    },
+    derivatives: [
+      { word: "bureaucratic", pos: "adj.", meaning: "官僚作風的、繁文縟節的" },
+      { word: "bureaucratization", pos: "n.", meaning: "官僚化" }
+    ]
+  },
+  {
+    id: "acknowledge",
+    word: "acknowledge",
+    ipa: "/əkˈnɒl.ɪdʒ/",
+    pos: "v.",
+    meaning: "承認、坦承（事實或限制）；致謝、確認收到",
+    category: "notebook",
+    collocations: ["widely acknowledged", "acknowledge the limitations of"],
+    example: {
+      en: "The researchers openly **acknowledged** that seasonal weather may have skewed the results.",
+      zh: "研究人員坦誠承認，季節性天氣可能使結果產生了偏差。"
+    },
+    memory: {
+      type: "root",
+      label: "熟詞藏裡面",
+      tip: "ac- + **knowledge**（知道）：公開點頭表示「我知道而且承認這件事是真的」！常和 concede 互換。"
+    },
+    derivatives: [
+      { word: "acknowledgment", pos: "n.", meaning: "承認、確認收到、致謝" }
+    ]
+  },
+  // ==================== Page 10 ====================
+  {
+    id: "conjunction",
+    word: "conjunction",
+    ipa: "/kənˈdʒʌŋk.ʃən/",
+    pos: "n.",
+    meaning: "結合、同時並用（in conjunction with）；連接詞",
+    category: "notebook",
+    collocations: ["in conjunction with（與…結合／共同配合）"],
+    example: {
+      en: "Diet changes work best **in conjunction with** regular sleep and light exercise.",
+      zh: "飲食調整與規律睡眠及輕度運動相結合時效果最好。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "con-（一起）+ junct（連接，同 junction 交叉口）：兩件事物「接軌配合在一起」！必背片語 **in conjunction with**。"
+    },
+    derivatives: []
+  },
+  {
+    id: "graft",
+    word: "graft",
+    ipa: "/ɡrɑːft/",
+    pos: "v. / n.",
+    meaning: "v. 嫁接（植物）、移植（皮膚／制度）；n. 貪汙受賄",
+    category: "notebook",
+    collocations: ["skin / plant graft", "political graft"],
+    example: {
+      en: "Orchard growers **graft** hardy rootstocks onto sweet apple varieties for resilience.",
+      zh: "果園農夫將耐寒砧木嫁接到甜蘋果品種上以增強抗逆性。"
+    },
+    memory: {
+      type: "visual",
+      label: "植物與新聞雙義",
+      tip: "農業與醫學指把一塊枝條或組織「嫁接移植」到另一株上；政治新聞裡則指不當把公款接進私人口袋的「貪汙舞弊」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "envision",
+    word: "envision",
+    ipa: "/ɪnˈvɪʒ.ən/",
+    pos: "v.",
+    meaning: "展望、構想、在腦中描繪未來藍圖",
+    category: "notebook",
+    collocations: ["envision a future where"],
+    example: {
+      en: "Urban architects **envision** a waterfront lined with wooden boardwalks and bike lanes.",
+      zh: "都市建築師構想著一條沿途鋪設木棧道與單車道的水岸空間。"
+    },
+    memory: {
+      type: "root",
+      label: "熟詞拆解",
+      tip: "en-（在心裡）+ **vision**（願景畫面）：在腦海中先「看見未來落成的樣子」→ 展望、預想！"
+    },
+    derivatives: []
+  },
+  {
+    id: "lateral",
+    word: "lateral",
+    ipa: "/ˈlæt.ər.əl/",
+    pos: "adj.",
+    meaning: "橫向的、側面的、平級調動的",
+    category: "notebook",
+    collocations: ["lateral move（平調轉部門）", "lateral thinking（水平跳躍思考）"],
+    example: {
+      en: "Making a **lateral** move into product design broadened her perspective on user research.",
+      zh: "平調轉入產品設計部門拓展了她對使用者研究的視野。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根串聯",
+      tip: "later- = 側邊（同 bilateral 雙邊的 / collateral 附帶的）：不是垂直上下，而是「往側面橫向移動」！"
+    },
+    derivatives: [
+      { word: "bilateral", pos: "adj.", meaning: "雙邊的（如 bilateral trade）" }
+    ]
+  },
+  {
+    id: "hinge_on",
+    word: "hinge on",
+    ipa: "/hɪndʒ ɒn/",
+    pos: "phr.",
+    meaning: "完全取決於、以…為關鍵樞紐（同 depend on / turn on）",
+    category: "notebook",
+    collocations: ["hinge on / upon + 關鍵條件"],
+    example: {
+      en: "The success of the new train line **hinges on** frequent, reliable connections.",
+      zh: "這條新鐵路線的成功完全取決於班次是否密集且準點可靠。"
+    },
+    memory: {
+      type: "visual",
+      label: "門軸畫面",
+      tip: "hinge 是門框上的「金屬門鉸鏈」：整扇大門能不能開合全「掛在這顆小鉸鏈上」→ 關鍵全取決於…！"
+    },
+    derivatives: []
+  },
+  {
+    id: "interplay",
+    word: "interplay",
+    ipa: "/ˈɪn.tə.pleɪ/",
+    pos: "n.",
+    meaning: "相互作用、交互影響（兩個因素彼此拉扯互動）",
+    category: "notebook",
+    collocations: ["interplay between A and B"],
+    example: {
+      en: "Nordic interiors celebrate the quiet **interplay** between natural light and pale wood.",
+      zh: "北歐室內設計歌頌自然光與淺色原木之間靜謐的交互作用。"
+    },
+    memory: {
+      type: "visual",
+      label: "畫面聯想",
+      tip: "inter-（彼此之間）+ play（互動演出）：兩個元素像雙人舞一樣「你來我往、互相影響」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "legitimate",
+    word: "legitimate",
+    ipa: "/ləˈdʒɪt.ə.mət/",
+    pos: "adj. / v.",
+    meaning: "adj. 合法的、正當合理的；v. 使合法化／合理化",
+    category: "notebook",
+    collocations: ["legitimate concern / claim", "legitimation（正當化）"],
+    example: {
+      en: "Neighbors raised **legitimate** concerns about construction noise near the elementary school.",
+      zh: "鄰居對小學附近的施工噪音提出了合情合理的擔憂。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "leg- = 法律規則（同 legal 合法的）：合乎法律與常理、站得住腳的！否定形 **illegitimate**（非法的、不正當的）。"
+    },
+    derivatives: [
+      { word: "legitimacy", pos: "n.", meaning: "合法性、正當性" },
+      { word: "legitimation", pos: "n.", meaning: "合法化、正當化" },
+      { word: "illegitimate", pos: "adj.", meaning: "非法的、不正當的" }
+    ]
+  },
+  {
+    id: "outweigh",
+    word: "outweigh",
+    ipa: "/ˌaʊtˈweɪ/",
+    pos: "v.",
+    meaning: "比…更重要、份量勝過（常用於利弊權衡）",
+    category: "notebook",
+    collocations: ["benefits outweigh costs / risks"],
+    example: {
+      en: "For most commuters, the time saved easily **outweighs** the slightly higher train fare.",
+      zh: "對多數通勤族而言，省下的時間輕鬆勝過略高的火車票價。"
+    },
+    memory: {
+      type: "visual",
+      label: "天平畫面",
+      tip: "out-（超過）+ weigh（秤重）：放在天平上「比另一邊更重、把對方壓過去」→ 利大於弊（benefits outweigh costs）！"
+    },
+    derivatives: []
+  },
+  {
+    id: "correspondence",
+    word: "correspondence",
+    ipa: "/ˌkɒr.ɪˈspɒn.dəns/",
+    pos: "n.",
+    meaning: "對應關係、一致性；書信往來",
+    category: "notebook",
+    collocations: ["close correspondence between A and B"],
+    example: {
+      en: "Scientists noted a close **correspondence** between tree-ring width and annual rainfall.",
+      zh: "科學家注意到樹木年輪寬度與年降雨量之間存在高度對應關係。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根雙義",
+      tip: "cor-（互相）+ respond（回應）：① 兩個人互相寫信回應＝「書信往來」；② 兩組數據互相呼應吻合＝「對應一致性」！"
+    },
+    derivatives: [
+      { word: "correspond", pos: "v.", meaning: "對應、符合（correspond to/with）；通信" }
+    ]
+  },
+  {
+    id: "transcend",
+    word: "transcend",
+    ipa: "/trænˈsend/",
+    pos: "v.",
+    meaning: "超越、跨越（界線、時代或既有框架）",
+    category: "notebook",
+    collocations: ["transcend borders / limits / eras"],
+    example: {
+      en: "Timeless craftsmanship **transcends** short-lived seasonal interior trends.",
+      zh: "雋永的工藝能超越短暫的季節性居家流行趨勢。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "trans-（越過）+ scend（攀爬，同 ascend 上升）：翻山越嶺「爬過原本的限制天花板」→ 超越、昇華！"
+    },
+    derivatives: [
+      { word: "transcendent", pos: "adj.", meaning: "卓越超凡的、超越常規的" }
+    ]
+  },
+  {
+    id: "understate",
+    word: "understate",
+    ipa: "/ˌʌn.dəˈsteɪt/",
+    pos: "v.",
+    meaning: "輕描淡寫、刻意低估、說得過於保守",
+    category: "notebook",
+    collocations: ["understate the risk / importance of", "understated elegance"],
+    example: {
+      en: "The brief summary **understated** how much maintenance the older bridge actually needed.",
+      zh: "這份簡短摘要低估了這座老橋實際上需要多少維護工作。"
+    },
+    memory: {
+      type: "pair",
+      label: "正反對比：understate vs overstate",
+      tip: "under（低於）+ state（陳述）＝說得太輕描淡寫；反義 **overstate** ＝說得太誇張言過其實！形容詞 **understated** 讚美設計「低調優雅不張揚」。",
+      pairedWith: "overstate"
+    },
+    derivatives: [
+      { word: "understated", pos: "adj.", meaning: "低調含蓄的、不張揚的" },
+      { word: "understatement", pos: "n.", meaning: "輕描淡寫、保守說法" }
+    ]
+  },
+  {
+    id: "overstate",
+    word: "overstate",
+    ipa: "/ˌoʊ.vəˈsteɪt/",
+    pos: "v.",
+    meaning: "誇大、言過其實、高估（效果或威脅）",
+    category: "notebook",
+    collocations: ["overstate the benefits / case", "cannot be overstated（再怎麼強調都不為過）"],
+    example: {
+      en: "Marketing claims often **overstate** how quickly a new gadget pays for itself.",
+      zh: "行銷宣稱往往誇大了新產品回本的速度。"
+    },
+    memory: {
+      type: "pair",
+      label: "正反對比：overstate vs understate",
+      tip: "over（超過）+ state（陳述）＝吹太過頭、誇大其詞！反義記 **understate**（低估輕描淡寫）。必背句型：cannot be overstated（極其重要）！",
+      pairedWith: "understate"
+    },
+    derivatives: [
+      { word: "overstatement", pos: "n.", meaning: "誇大其詞、過分宣稱" }
+    ]
+  },
+  {
+    id: "call_into_question",
+    word: "call into question",
+    ipa: "/kɔːl ˈɪn.tuː ˈkwes.tʃən/",
+    pos: "phr.",
+    meaning: "對…提出質疑、使…受到懷疑動搖",
+    category: "notebook",
+    collocations: ["call into question + 結論／可信度"],
+    example: {
+      en: "Missing lab records **called into question** the reliability of the earlier trial.",
+      zh: "遺失的實驗室紀錄讓早期試驗的可靠性受到質疑。"
+    },
+    memory: {
+      type: "visual",
+      label: "邏輯關鍵片語",
+      tip: "把一個原本被當成理所當然的結論「叫出來打上大問號（into question）」→ 提出質疑、動搖可信度！"
+    },
+    derivatives: []
+  },
+  {
+    id: "chronology",
+    word: "chronology",
+    ipa: "/krəˈnɒl.ə.dʒi/",
+    pos: "n.",
+    meaning: "年代順序、時間軸、年表",
+    category: "notebook",
+    collocations: ["in chronological order"],
+    example: {
+      en: "Radiocarbon dating helped historians establish an accurate **chronology** of the site.",
+      zh: "放射性碳定年法協助歷史學家為這處遺址建立準確的年代順序。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "chron-（時間，同 chronic 慢性的 / synchronize 同步）+ -ology（學問排序）＝把事件按時間排成軸線！"
+    },
+    derivatives: [
+      { word: "chronological", pos: "adj.", meaning: "按時間先後順序的" }
+    ]
+  },
+  {
+    id: "sediment",
+    word: "sediment",
+    ipa: "/ˈsed.ɪ.mənt/",
+    pos: "n.",
+    meaning: "沉積物、泥沙沉澱（河床或海底層層堆積物）",
+    category: "notebook",
+    collocations: ["ocean / river sediment", "sedimentary rock（沉積岩）"],
+    example: {
+      en: "Layers of ocean **sediment** preserve tiny shells that reveal ancient sea temperatures.",
+      zh: "層層海底沉積物保存了微小貝殼，揭示了遠古海洋溫度。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根聯想",
+      tip: "sed- = 坐下沉澱（同 subside 平息）：泥沙在水中慢慢「坐到底部堆積起來」→ 沉積物！"
+    },
+    derivatives: [
+      { word: "sedimentary", pos: "adj.", meaning: "沉積而成的（如沉積岩）" }
+    ]
+  },
+  {
+    id: "evaporate",
+    word: "evaporate",
+    ipa: "/ɪˈvæp.ə.reɪt/",
+    pos: "v.",
+    meaning: "蒸發；逐漸消失殆盡（熱情、資金或領先優勢）",
+    category: "notebook",
+    collocations: ["evaporate rapidly", "gains / support evaporated"],
+    example: {
+      en: "Early investor enthusiasm quickly **evaporated** once quarterly losses were disclosed.",
+      zh: "一旦季度虧損揭露，早期投資人的熱情便迅速煙消雲散。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "e-（向外）+ **vapor**（蒸氣，同 vaporize）：水分曬太陽變成氣體散掉，也超常比喻市場信心或獲利「瞬間蒸發」！"
+    },
+    derivatives: [
+      { word: "evaporation", pos: "n.", meaning: "蒸發作用；消失" }
+    ]
+  },
+  {
+    id: "specimen",
+    word: "specimen",
+    ipa: "/ˈspes.ə.mən/",
+    pos: "n.",
+    meaning: "標本、檢體、典型樣本",
+    category: "notebook",
+    collocations: ["fossil / botanical / blood specimen"],
+    example: {
+      en: "Botanists pressed dried leaf **specimens** into archival notebooks for future study.",
+      zh: "植物學家將乾燥葉片標本壓製保存在典藏筆記本中，供日後研究。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根聯想",
+      tip: "spec- = 看（同 inspect / species 物種）：挑出來放在顯微鏡或展示櫃「供人仔細看」的代表樣本 → 標本！"
+    },
+    derivatives: []
+  },
+  {
+    id: "configuration",
+    word: "configuration",
+    ipa: "/kənˌfɪɡ.əˈreɪ.ʃən/",
+    pos: "n.",
+    meaning: "構造、配置、空間或系統排列方式",
+    category: "notebook",
+    collocations: ["seating / hardware / orbital configuration"],
+    example: {
+      en: "Modular sofas allow residents to change their living-room **configuration** in minutes.",
+      zh: "模組化沙發讓住戶幾分鐘內就能變換客廳的配置排列。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "con-（一起）+ figure（形狀排列）：把各個元件「組合排成某種構型」→ 配置、構造！"
+    },
+    derivatives: [
+      { word: "configure", pos: "v.", meaning: "設定、配置排列" }
+    ]
+  },
+  {
+    id: "sprawling",
+    word: "sprawling",
+    ipa: "/ˈsprɔː.lɪŋ/",
+    pos: "adj.",
+    meaning: "綿延廣闊的、無序向外蔓延的（城市、郊區或藤蔓）",
+    category: "notebook",
+    collocations: ["sprawling metropolis / suburbs", "urban sprawl"],
+    example: {
+      en: "Expanding rail transit is far harder in a **sprawling** car-centric suburb than in a compact town.",
+      zh: "在向外無序蔓延、以汽車為主的郊區擴建軌道運輸，比在緊湊城鎮困難得多。"
+    },
+    memory: {
+      type: "visual",
+      label: "姿勢畫面",
+      tip: "動詞 sprawl 是「四肢大字型攤開佔滿整張沙發」：城市像這樣毫無節制地「往外攤開蔓延」就是 urban sprawl！"
+    },
+    derivatives: [
+      { word: "sprawl", pos: "n. / v.", meaning: "無序蔓延擴張；大字攤開" }
+    ]
+  },
+  {
+    id: "magnitude",
+    word: "magnitude",
+    ipa: "/ˈmæɡ.nɪ.tjuːd/",
+    pos: "n.",
+    meaning: "規模大小、重要性程度；地震規模震級",
+    category: "notebook",
+    collocations: ["orders of magnitude（數量級、大上好幾倍）", "magnitude of a problem"],
+    example: {
+      en: "Early reports underestimated the sheer **magnitude** of the coastal cleanup effort.",
+      zh: "早期報導低估了這場海岸清理工作龐大的規模與難度。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "magn- = 大（同 magnificent 壯麗的 / magnify 放大）：衡量一件事到底有多「大」的尺度！必背片語 **an order of magnitude**（相差一個數量級＝十倍之差）。"
+    },
+    derivatives: []
+  },
+  {
+    id: "distinct",
+    word: "distinct",
+    ipa: "/dɪˈstɪŋkt/",
+    pos: "adj.",
+    meaning: "截然不同的、各自清楚區分的；明顯清晰的",
+    category: "notebook",
+    collocations: ["distinct from", "distinct advantage / style"],
+    example: {
+      en: "Each coastal region has a **distinct** dialect and culinary tradition.",
+      zh: "每個沿海地區都有各自截然不同的方言與飲食傳統。"
+    },
+    memory: {
+      type: "root",
+      label: "詞族聯想",
+      tip: "和 **distinguish**（區分）同一家！輪廓清楚到一眼就能分開 → 截然不同的、鮮明的（常搭 **distinct from**）。"
+    },
+    derivatives: [
+      { word: "distinction", pos: "n.", meaning: "區別、差異；卓越榮譽" },
+      { word: "distinctive", pos: "adj.", meaning: "獨具特色的、與眾不同的" }
+    ]
+  },
+  {
+    id: "congregate",
+    word: "congregate",
+    ipa: "/ˈkɒŋ.ɡrɪ.ɡeɪt/",
+    pos: "v.",
+    meaning: "聚集、成群集合（人或動物）",
+    category: "notebook",
+    collocations: ["congregate around / in"],
+    example: {
+      en: "Neighbors naturally **congregate** around the sunny courtyard fountain on Saturday mornings.",
+      zh: "週六早晨，鄰居們總會自然地聚集在陽光灑落的中庭噴泉旁。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "con-（一起）+ greg（羊群、群體，同 segregate 隔離）：大家像羊群一樣「聚攏在一起」→ 聚集集合！"
+    },
+    derivatives: [
+      { word: "congregation", pos: "n.", meaning: "聚集的人群；教會會眾" }
+    ]
+  },
+  {
+    id: "veer",
+    word: "veer",
+    ipa: "/vɪər/",
+    pos: "v.",
+    meaning: "突然轉向、偏離原本軌道或主題",
+    category: "notebook",
+    collocations: ["veer off the road / course", "veer away from"],
+    example: {
+      en: "The discussion briefly **veered** off topic before the moderator guided it back.",
+      zh: "討論一度偏離主題，隨後主持人將它引回正軌。"
+    },
+    memory: {
+      type: "visual",
+      label: "方向盤畫面",
+      tip: "發音像「微一轉彎」：行進中的車子或談話「突然打方向盤偏離路線（veer off）」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "culprit",
+    word: "culprit",
+    ipa: "/ˈkʌl.prɪt/",
+    pos: "n.",
+    meaning: "罪魁禍首（問題主因）；罪犯、肇事者",
+    category: "notebook",
+    collocations: ["the main / prime culprit behind"],
+    example: {
+      en: "Engineers traced the winter power dips to a single aging transformer as the main **culprit**.",
+      zh: "工程師追查出冬季電壓不穩的罪魁禍首是一座老舊變壓器。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根聯想",
+      tip: "culp- = 過錯罪責（同 culpable 有罪責的）：不只指抓到的嫌犯，科學與商業文章超愛用它指造成問題的「真正元兇」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "irritant",
+    word: "irritant",
+    ipa: "/ˈɪr.ɪ.tənt/",
+    pos: "n.",
+    meaning: "刺激物（引發過敏、發炎或反感的物質或因素）",
+    category: "notebook",
+    collocations: ["skin / respiratory irritant"],
+    example: {
+      en: "Strong synthetic fragrances can act as respiratory **irritants** for people with asthma.",
+      zh: "濃烈的人工香精對氣喘患者來說可能成為呼吸道刺激物。"
+    },
+    memory: {
+      type: "root",
+      label: "熟詞拆解",
+      tip: "來自 **irritate**（刺激、惹惱）+ -ant（物質，同 pollutant）：讓皮膚、氣管或心情發炎不舒服的「刺激來源」！"
+    },
+    derivatives: [
+      { word: "irritate", pos: "v.", meaning: "刺激（皮膚／眼睛）；使煩躁" }
+    ]
+  },
+  {
+    id: "rash",
+    word: "rash",
+    ipa: "/ræʃ/",
+    pos: "adj. / n.",
+    meaning: "adj. 魯莽輕率的、衝動欠考慮的；n. 皮疹；一連串突發事件",
+    category: "notebook",
+    collocations: ["rash decision / promise", "a rash of thefts"],
+    example: {
+      en: "Seasoned founders avoid making **rash** hiring cuts during a brief seasonal dip.",
+      zh: "經驗老道的創辦人會避免在短暫季節性低潮時做出倉促魯莽的裁員決定。"
+    },
+    memory: {
+      type: "story",
+      label: "一字三義",
+      tip: "聯想 **rush**（衝太快）：① 做決定太衝動＝「輕率魯莽的」；② 皮膚突然冒出一片紅點＝「皮疹」；③ 像起疹子一樣接連爆發＝「a rash of（一連串）」！"
+    },
+    derivatives: [
+      { word: "rashly", pos: "adv.", meaning: "魯莽輕率地" }
+    ]
+  },
+  {
+    id: "incidence",
+    word: "incidence",
+    ipa: "/ˈɪn.sɪ.dəns/",
+    pos: "n.",
+    meaning: "發生率、出現頻率（尤指疾病、事故或犯罪）",
+    category: "notebook",
+    collocations: ["the incidence of + 疾病／事件", "high / low incidence"],
+    example: {
+      en: "Dedicated bike lanes sharply reduced the **incidence** of serious road injuries.",
+      zh: "專用自行車道大幅降低了嚴重道路傷害的發生率。"
+    },
+    memory: {
+      type: "pair",
+      label: "形近區分",
+      tip: "**incident**（單起事件，可數）vs **incidence**（事件發生的「比率／頻率」，不可數，常接 of）！公衛與數據文章超常考。"
+    },
+    derivatives: []
+  },
+  {
+    id: "strenuous",
+    word: "strenuous",
+    ipa: "/ˈstren.ju.əs/",
+    pos: "adj.",
+    meaning: "劇烈的、費力的（運動或努力）；強烈堅決的（反對）",
+    category: "notebook",
+    collocations: ["strenuous exercise / effort / objection"],
+    example: {
+      en: "Doctors recommend avoiding **strenuous** workouts right after recovering from a fever.",
+      zh: "醫師建議剛從發燒康復後，應避免過於劇烈的運動。"
+    },
+    memory: {
+      type: "visual",
+      label: "聲音聯想",
+      tip: "唸起來像 **strain**（用力繃緊）：需要全身使出吃奶力氣的「劇烈費力」運動或極力反對！"
+    },
+    derivatives: [
+      { word: "strenuously", pos: "adv.", meaning: "費力地、極力堅決地" }
+    ]
+  },
+  // ==================== Page 11 ====================
+  {
+    id: "reside",
+    word: "reside",
+    ipa: "/rɪˈzaɪd/",
+    pos: "v.",
+    meaning: "居住於；存在於、歸屬於（權力或問題 reside in）",
+    category: "notebook",
+    collocations: ["reside in + 地點／核心原因"],
+    example: {
+      en: "Ultimate authority over zoning changes **resides** with the elected city council.",
+      zh: "土地分區變更的最終決定權歸屬於民選市議會。"
+    },
+    memory: {
+      type: "root",
+      label: "熟詞聯想",
+      tip: "就是 **resident**（居民）的動詞！除了指人「住在哪裡」，在抽象論述裡也指「某特質或權力存在於（reside in）…之中」。"
+    },
+    derivatives: [
+      { word: "residence", pos: "n.", meaning: "住所、居住" },
+      { word: "resident", pos: "n.", meaning: "居民、住院醫師" }
+    ]
+  },
+  {
+    id: "eradicate",
+    word: "eradicate",
+    ipa: "/ɪˈræd.ɪ.keɪt/",
+    pos: "v.",
+    meaning: "根除、徹底消滅（疾病、貧窮或害蟲）",
+    category: "notebook",
+    collocations: ["eradicate poverty / disease / corruption"],
+    example: {
+      en: "Coordinated global vaccination campaigns successfully **eradicated** smallpox.",
+      zh: "全球協調一致的疫苗接種行動成功根除了天花。"
+    },
+    memory: {
+      type: "root",
+      label: "超生動詞根！",
+      tip: "e-（拔出來）+ **radic**（樹根，同 radish 蘿蔔 / radical 根本的）：把雜草「連根整株拔起」→ 徹底根除！（程度比 eliminate 更徹底）"
+    },
+    derivatives: [
+      { word: "eradication", pos: "n.", meaning: "根除、徹底消滅" }
+    ]
+  },
+  {
+    id: "suppress",
+    word: "suppress",
+    ipa: "/səˈpres/",
+    pos: "v.",
+    meaning: "壓制、抑制（症狀、需求、抗議）；刻意封鎖隱瞞（訊息）",
+    category: "notebook",
+    collocations: ["suppress appetite / inflation / evidence"],
+    example: {
+      en: "Cold weather temporarily **suppressed** outdoor dining demand across northern cities.",
+      zh: "寒冷天氣暫時壓抑了北方城市的戶外用餐需求。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根畫面",
+      tip: "sup-（往下）+ press（用力壓）：伸手把冒出頭的東西「用力往下按住」→ 壓制、抑制、封鎖！"
+    },
+    derivatives: [
+      { word: "suppression", pos: "n.", meaning: "壓制、抑制、封鎖" }
+    ]
+  },
+  {
+    id: "immune",
+    word: "immune",
+    ipa: "/ɪˈmjuːn/",
+    pos: "adj.",
+    meaning: "免疫的；不受…影響的、免於受罰或波及的（immune to）",
+    category: "notebook",
+    collocations: ["be immune to + 疾病／批評／衰退", "immune system"],
+    example: {
+      en: "Even well-established heritage brands are not **immune to** shifting consumer tastes.",
+      zh: "就連歷史悠久的經典品牌也無法免於消費品味轉變的衝擊。"
+    },
+    memory: {
+      type: "story",
+      label: "醫學＋商業必背搭配",
+      tip: "商業文章超愛用 **not immune to X** ＝「無法置身事外、同樣會受 X 衝擊」！必搭介係詞 **to**。"
+    },
+    derivatives: [
+      { word: "immunity", pos: "n.", meaning: "免疫力；法律豁免權" }
+    ]
+  },
+  {
+    id: "infested",
+    word: "infested",
+    ipa: "/ɪnˈfes.tɪd/",
+    pos: "adj.",
+    meaning: "充斥著（害蟲、病菌或惡劣事物）、肆虐橫行的",
+    category: "notebook",
+    collocations: ["be infested with + 害蟲／雜草"],
+    example: {
+      en: "Warm winters allowed bark beetles to **infest** wider stretches of pine forest.",
+      zh: "暖冬讓樹皮甲蟲得以在更廣闊的松樹林中肆虐。"
+    },
+    memory: {
+      type: "story",
+      label: "反差提醒",
+      tip: "別跟 festival（歡樂節慶）搞混！**infest** 永遠帶負面色彩，指害蟲、老鼠或惡意軟體「大量盤踞肆虐」，必搭 **with**。"
+    },
+    derivatives: [
+      { word: "infestation", pos: "n.", meaning: "（害蟲或寄生蟲）肆虐侵擾" }
+    ]
+  },
+  {
+    id: "synthesis",
+    word: "synthesis",
+    ipa: "/ˈsɪn.θə.sɪs/",
+    pos: "n.",
+    meaning: "合成（化學／生物）；綜合整合（觀點或風格）",
+    category: "notebook",
+    collocations: ["chemical synthesis", "synthetic materials（人造合成材料）"],
+    example: {
+      en: "The architect's studio is a thoughtful **synthesis** of traditional joinery and modern glass.",
+      zh: "這位建築師的工作室巧妙融合了傳統榫卯工藝與現代玻璃。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根打包記",
+      tip: "syn-（一起）+ thesis（放置）：把不同元素「合在一起創造新整體」→ 合成、綜合！（光合作用 photosynthesis 就是光＋合成）形容詞 **synthetic**＝人造合成的。"
+    },
+    derivatives: [
+      { word: "synthesize", pos: "v.", meaning: "合成、綜合整理" },
+      { word: "synthetic", pos: "adj.", meaning: "人工合成的、人造的（對比 natural）" }
+    ]
+  },
+  {
+    id: "disperse",
+    word: "disperse",
+    ipa: "/dɪˈspɜːrs/",
+    pos: "v.",
+    meaning: "驅散、分散、散播（人群、熱量或植物種子）",
+    category: "notebook",
+    collocations: ["disperse heat / crowds / seeds", "seed dispersal"],
+    example: {
+      en: "Large ears help desert foxes **disperse** excess body heat during hot afternoons.",
+      zh: "大耳朵能幫助沙漠狐狸在炎熱午後散發多餘體熱。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "di-（四散）+ sperse（撒開，同 sparse 稀疏的）：把聚在一起的人群、熱量或種子「向四面八方散開」！名詞 **dispersal**（傳播散布）在生態文章極常見。"
+    },
+    derivatives: [
+      { word: "dispersal", pos: "n.", meaning: "散播、傳播、驅散" }
+    ]
+  },
+  {
+    id: "as_opposed_to",
+    word: "as opposed to",
+    ipa: "/æz əˈpoʊzd tuː/",
+    pos: "phr.",
+    meaning: "與…相對、而不是（用來強調對比）",
+    category: "notebook",
+    collocations: ["A, as opposed to B"],
+    example: {
+      en: "We chose solid oak planks, **as opposed to** thin veneer, so the table lasts decades.",
+      zh: "我們選擇實心橡木板而不是薄貼皮，好讓這張餐桌能用上數十年。"
+    },
+    memory: {
+      type: "story",
+      label: "高頻對比片語",
+      tip: "意思完全等於 **rather than**（而不是），用來把真正選擇的 A 和被排除對照的 B 清清楚楚拉開距離！"
+    },
+    derivatives: []
+  },
+  {
+    id: "unsound",
+    word: "unsound",
+    ipa: "/ʌnˈsaʊnd/",
+    pos: "adj.",
+    meaning: "站不住腳的、不穩固的、有缺陷的（論證、財務或結構）",
+    category: "notebook",
+    collocations: ["financially / logically / structurally unsound"],
+    example: {
+      en: "Inspectors closed the wooden pier after finding its underwater pilings structurally **unsound**.",
+      zh: "檢驗人員發現水下木樁結構不穩固後，關閉了這座木造碼頭。"
+    },
+    memory: {
+      type: "story",
+      label: "熟詞反義延伸",
+      tip: "形容詞 **sound** 不是聲音，而是「穩健可靠、有道理的」（如 sound advice / safe and sound）！加上 un- 就變成「不可靠、站不住腳的」。"
+    },
+    derivatives: []
+  },
+  {
+    id: "specious",
+    word: "specious",
+    ipa: "/ˈspiː.ʃəs/",
+    pos: "adj.",
+    meaning: "似是而非的、表面看似有理實則錯誤的",
+    category: "notebook",
+    collocations: ["specious argument / reasoning / claim"],
+    example: {
+      en: "At first glance the chart looked persuasive, but its comparison proved **specious**.",
+      zh: "這張圖表乍看很有說服力，但其中的比較其實似是而非。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根聯想",
+      tip: "spec-（外表看起來，同 spectacle）：「只有表面看起來好看」，仔細一查邏輯全是漏洞 → 似是而非、華而不實！"
+    },
+    derivatives: []
+  },
+  {
+    id: "encroach",
+    word: "encroach",
+    ipa: "/ɪnˈkroʊtʃ/",
+    pos: "v.",
+    meaning: "侵佔、蠶食、逐步侵犯（領地、時間或權利）",
+    category: "notebook",
+    collocations: ["encroach on / upon + 領地／隱私／森林"],
+    example: {
+      en: "New housing developments began to **encroach on** the wetland buffer zone.",
+      zh: "新建住宅開發案開始逐步侵佔濕地緩衝區。"
+    },
+    memory: {
+      type: "visual",
+      label: "畫面聯想",
+      tip: "想像鄰居的圍籬「一點一點悄悄往前移（encroach on）」吃掉你的院子！必搭介係詞 **on / upon**，名詞 encroachment。"
+    },
+    derivatives: [
+      { word: "encroachment", pos: "n.", meaning: "侵佔、逐步蠶食侵犯" }
+    ]
+  },
+  {
+    id: "flawed",
+    word: "flawed",
+    ipa: "/flɔːd/",
+    pos: "adj.",
+    meaning: "有瑕疵的、有邏輯漏洞的、不完美的",
+    category: "notebook",
+    collocations: ["fundamentally / deeply flawed", "flawed premise / design"],
+    example: {
+      en: "Because the survey excluded renters, its housing forecast was fundamentally **flawed**.",
+      zh: "由於這份調查排除了租屋族，其房市預測存在根本性的漏洞。"
+    },
+    memory: {
+      type: "root",
+      label: "簡潔核心字",
+      tip: "來自 **flaw**（裂痕、瑕疵）！反義 **flawless**（完美無瑕的）也非常實用。"
+    },
+    derivatives: [
+      { word: "flaw", pos: "n.", meaning: "瑕疵、缺點、邏輯漏洞" },
+      { word: "flawless", pos: "adj.", meaning: "完美無瑕的" }
+    ]
+  },
+  {
+    id: "intact",
+    word: "intact",
+    ipa: "/ɪnˈtækt/",
+    pos: "adj.",
+    meaning: "完好無缺的、完整未受損傷的、原封不動的",
+    category: "notebook",
+    collocations: ["remain / leave intact"],
+    example: {
+      en: "Leaving coastal mangrove forests **intact** provides natural protection against storm surges.",
+      zh: "讓沿海紅樹林保持完整無損，能為暴潮提供天然防護。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根拆解",
+      tip: "in-（沒被）+ tact（碰觸，同 contact 接觸 / tactile 觸覺）：「原封不動沒被碰壞」→ 完好無缺！"
+    },
+    derivatives: []
+  },
+  {
+    id: "incarcerate",
+    word: "incarcerate",
+    ipa: "/ɪnˈkɑːr.sə.reɪt/",
+    pos: "v.",
+    meaning: "監禁、關押入獄",
+    category: "notebook",
+    collocations: ["incarceration rate"],
+    example: {
+      en: "Nordic justice systems focus heavily on rehabilitation for **incarcerated** individuals.",
+      zh: "北歐司法體系高度重視受監禁者的更生復歸。"
+    },
+    memory: {
+      type: "story",
+      label: "聯想記憶",
+      tip: "in-（放進去）+ carcer（拉丁文：監獄牢房）：把人關進牢裡監禁！社會學文章常考 **incarceration rate**（監禁率）。"
+    },
+    derivatives: [
+      { word: "incarceration", pos: "n.", meaning: "監禁、關押" }
+    ]
+  },
+  {
+    id: "provisional",
+    word: "provisional",
+    ipa: "/prəˈvɪʒ.ən.əl/",
+    pos: "adj.",
+    meaning: "暫時的、臨時的、尚未最終定案的",
+    category: "notebook",
+    collocations: ["provisional government / license / estimate"],
+    example: {
+      en: "The agency released **provisional** trade figures that will be finalized next month.",
+      zh: "該機構公布了暫定貿易數據，正式定案數字將於下月出爐。"
+    },
+    memory: {
+      type: "root",
+      label: "詞族聯想",
+      tip: "來自 provision（預先安排）：在正式版出來前「先暫時頂著用」的臨時版本！和 **tentative**（暫定試探的）是近義好搭檔。"
+    },
+    derivatives: [
+      { word: "provisionally", pos: "adv.", meaning: "暫時地、臨時性地" }
+    ]
+  },
+  {
+    id: "grounds",
+    word: "grounds",
+    ipa: "/ɡraʊndz/",
+    pos: "n. (pl.)",
+    meaning: "充分理由、根據（常用複數 grounds for）；園區場地",
+    category: "notebook",
+    collocations: ["grounds for + 懷疑／解僱／樂觀", "on the grounds that"],
+    example: {
+      en: "Inspectors found no **grounds for** delaying the opening of the renovated station.",
+      zh: "檢驗人員沒有發現任何延後翻新車站啟用的理由。"
+    },
+    memory: {
+      type: "visual",
+      label: "地基畫面",
+      tip: "論點或決定底下的「土地根基（ground）」！常以複數出現，片語 **on the grounds that** ＝「基於…理由」。"
+    },
+    derivatives: []
+  },
+  {
+    id: "in_light_of",
+    word: "in light of",
+    ipa: "/ɪn laɪt əv/",
+    pos: "phr.",
+    meaning: "鑑於、考量到、根據（最新消息或事實）",
+    category: "notebook",
+    collocations: ["in light of recent findings / events"],
+    example: {
+      en: "**In light of** rising timber prices, the builder revised its autumn renovation quote.",
+      zh: "鑑於木材價格上漲，建築商修訂了秋季翻修報價。"
+    },
+    memory: {
+      type: "visual",
+      label: "光線畫面",
+      tip: "在最新事實「照亮（light）」之下重新審視整件事 → 鑑於、考量到！和 **given** 是正式文章最佳搭檔。"
+    },
+    derivatives: []
+  },
+  {
+    id: "counterproductive",
+    word: "counterproductive",
+    ipa: "/ˌkaʊn.tə.prəˈdʌk.tɪv/",
+    pos: "adj.",
+    meaning: "適得其反的、事與願違的、反而幫倒忙的",
+    category: "notebook",
+    collocations: ["prove counterproductive"],
+    example: {
+      en: "Extending work hours indefinitely often proves **counterproductive**, lowering both morale and accuracy.",
+      zh: "無止盡延長工時往往適得其反，同時拉低士氣與正確率。"
+    },
+    memory: {
+      type: "root",
+      label: "拼字直覺",
+      tip: "counter-（反方向）+ productive（有成效的）：原本想把事情做好，結果反而「往反方向搞砸」→ 事與願違！"
+    },
+    derivatives: []
+  },
+  {
+    id: "fall_short_of",
+    word: "fall short of",
+    ipa: "/fɔːl ʃɔːrt əv/",
+    pos: "phr.",
+    meaning: "未達到、低於（目標、預期或標準）",
+    category: "notebook",
+    collocations: ["fall short of expectations / targets"],
+    example: {
+      en: "Quarterly ticket sales **fell short of** forecasts due to unusually mild winter weather.",
+      zh: "由於冬季異常暖和，本季門票銷量未達原先預測。"
+    },
+    memory: {
+      type: "visual",
+      label: "射箭畫面",
+      tip: "像射箭沒射到紅心、在靶前「差了一截掉下來（fall short）」→ 未達標準、低於預期！"
+    },
+    derivatives: []
+  },
+  {
+    id: "seep",
+    word: "seep",
+    ipa: "/siːp/",
+    pos: "v.",
+    meaning: "滲入、慢慢滲漏、逐漸滲透（液體、寒氣或影響）",
+    category: "notebook",
+    collocations: ["seep into / through"],
+    example: {
+      en: "Rainwater slowly **seeped** through tiny cracks in the limestone cliff.",
+      zh: "雨水透過石灰岩峭壁上的細微裂縫緩緩滲入。"
+    },
+    memory: {
+      type: "visual",
+      label: "聲音畫面",
+      tip: "短短四個字母，感覺像水珠沿著縫隙無聲無息地「一點點滲進去（seep into）」！"
+    },
+    derivatives: [
+      { word: "seepage", pos: "n.", meaning: "滲漏、滲出的液體" }
+    ]
+  },
+  {
+    id: "census",
+    word: "census",
+    ipa: "/ˈsen.səs/",
+    pos: "n.",
+    meaning: "人口普查、官方全面統計調查",
+    category: "notebook",
+    collocations: ["national census", "census data / taker"],
+    example: {
+      en: "Every ten years, the national **census** guides how public school funds are allocated.",
+      zh: "每十年一次的全國人口普查，指導公立學校經費該如何分配。"
+    },
+    memory: {
+      type: "story",
+      label: "詞源聯想",
+      tip: "源自古羅馬定期清點全國人口與財產的官員（censor）：每十年逐戶統計一次的全國「人口普查」！"
+    },
+    derivatives: []
+  },
+  {
+    id: "tellingly",
+    word: "tellingly",
+    ipa: "/ˈtel.ɪŋ.li/",
+    pos: "adv.",
+    meaning: "顯著地、有力地證明地、耐人尋味地",
+    category: "notebook",
+    collocations: ["most tellingly", "a telling detail / sign"],
+    example: {
+      en: "Most **tellingly**, customer renewals rose fastest in cities with local repair shops.",
+      zh: "最耐人尋味且有力的是，設有在地維修據點的城市，顧客續訂率上升最快。"
+    },
+    memory: {
+      type: "story",
+      label: "熟詞進階亮點！",
+      tip: "形容詞 **telling** 不是「講話」，而是「不用多說、光看這個細節就說明一切（極具說服力的）」！副詞 **tellingly** 放句首超常見。"
+    },
+    derivatives: [
+      { word: "telling", pos: "adj.", meaning: "說明問題的、極具說服力的" }
+    ]
+  },
+  {
+    id: "conceal",
+    word: "conceal",
+    ipa: "/kənˈsiːl/",
+    pos: "v.",
+    meaning: "隱瞞、掩蓋、藏匿（事實、缺陷或情緒）",
+    category: "notebook",
+    collocations: ["conceal A from B", "barely concealed"],
+    example: {
+      en: "Fresh paint could not **conceal** the water stains along the basement ceiling.",
+      zh: "新刷的油漆無法掩蓋地下室天花板上的水漬。"
+    },
+    memory: {
+      type: "pair",
+      label: "反義聯想",
+      tip: "彩妝裡的「遮瑕膏」就是 **concealer**（把痘痘黑眼圈藏起來）！反義記 **reveal**（揭露），一藏一露超好記。"
+    },
+    derivatives: [
+      { word: "concealment", pos: "n.", meaning: "隱瞞、藏匿" }
+    ]
+  },
+  {
+    id: "dissolve",
+    word: "dissolve",
+    ipa: "/dɪˈzɒlv/",
+    pos: "v.",
+    meaning: "溶解（於液體中）；正式解散（公司、議會或合夥關係）",
+    category: "notebook",
+    collocations: ["dissolve in water", "dissolve a partnership / parliament"],
+    example: {
+      en: "Sea salt **dissolves** rapidly in warm water, leaving no gritty residue.",
+      zh: "海鹽在溫水中迅速溶解，不留任何顆粒殘渣。"
+    },
+    memory: {
+      type: "root",
+      label: "詞根雙義",
+      tip: "dis-（散開）+ solve（解開，同 solvent 溶劑）：固體在水中「散開融掉」＝溶解；合作夥伴或議會「散掉結束」＝解散！"
+    },
+    derivatives: [
+      { word: "dissolution", pos: "n.", meaning: "解散、解除（婚姻或公司）；溶解" }
+    ]
+  }
+]);
+
+// Add Extra High-Value Contrastive Pairs Discovered in Notebook
+window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
+  { a: "martial", b: "marital", tag: "超易看錯", cue: "mar-ti-al（martial arts）「軍事／戰爭的」 vs mar-i-tal（I do）「婚姻／夫妻的」" },
+  { a: "understate", b: "overstate", tag: "程度反義", cue: "under-state「輕描淡寫、低估」 vs over-state「誇大、言過其實」" },
+  { a: "inhale", b: "exhale", tag: "動作反義", cue: "in-hale「往裡吸入」 vs ex-hale（exit）「往外呼出」" },
+  { a: "imperative", b: "imperial", tag: "形近區分", cue: "imperative「極其重要、勢在必行」 vs imperial（emperor）「帝國／皇家的」" },
+  { a: "analogous", b: "homologous", tag: "科學對比", cue: "analogous「功能類似可比擬的」 vs homologous（homo-）「起源相同的、同源的」" },
+  { a: "longitudinal", b: "transverse", tag: "方向對比", cue: "long-itudinal「縱向的／長期追蹤」 vs trans-verse「橫向切過的」" }
+]);
+
+
 // Echo Words — Warm Natural Pronunciation Audio Engine (Web Speech API)
 (function () {
   const synth = typeof window !== "undefined" && "speechSynthesis" in window ? window.speechSynthesis : null;
@@ -9896,7 +16350,8 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
     { id: "change", label: "🌊 因果與增減" },
     { id: "business", label: "🏛️ 商業與經濟" },
     { id: "nuance", label: "🔍 特徵與程度" },
-    { id: "pairs", label: "🔗 易混淆配對組" }
+    { id: "pairs", label: "🔗 易混淆配對組" },
+    { id: "notebook", label: "📓 筆記本擴充" }
   ];
 
   function updateDeckPickerLabel() {
@@ -10866,6 +17321,7 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
               <option value="business">🏛️ 商業與經濟</option>
               <option value="nuance">🔍 特徵與程度</option>
               <option value="pairs">🔗 易混淆配對</option>
+              <option value="notebook">📓 筆記本擴充</option>
             </select>
           </div>
           <div class="form-field">
