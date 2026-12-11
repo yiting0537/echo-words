@@ -163,12 +163,14 @@ button {
 .brand {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 9px;
+  min-width: 0;
+  flex: 1;
 }
 
 .brand-mark {
-  width: 36px;
-  height: 36px;
+  width: 34px;
+  height: 34px;
   flex-shrink: 0;
 }
 
@@ -176,39 +178,46 @@ button {
   display: flex;
   flex-direction: column;
   line-height: 1.2;
+  min-width: 0;
 }
 
 .brand-name {
   font-family: var(--font-serif);
   font-weight: 600;
-  font-size: 1.12rem;
+  font-size: 1.08rem;
   letter-spacing: -0.01em;
   color: var(--ink-primary);
+  white-space: nowrap;
 }
 
 .brand-sub {
-  font-size: 0.74rem;
+  font-size: 0.72rem;
   color: var(--ink-muted);
   margin-top: 1px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .top-actions {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
+  flex-shrink: 0;
 }
 
 .pill-stat {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 6px 12px;
+  gap: 5px;
+  padding: 5px 10px;
   border-radius: var(--radius-pill);
   background: var(--bg-card);
   border: 1px solid var(--border-soft);
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   font-weight: 600;
   color: var(--ink-secondary);
+  white-space: nowrap;
   box-shadow: 0 2px 6px rgba(72, 58, 40, 0.03);
   transition: transform 0.16s ease, border-color 0.2s ease;
 }
@@ -2155,6 +2164,268 @@ mark.hl {
   background: rgba(255, 253, 249, 0.25);
 }
 
+/* ==========================================================================
+   Account Button, Cloud Sync Card & Nordic Auth Bottom Sheet
+   ========================================================================== */
+
+.account-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink-secondary);
+  position: relative;
+  padding: 0;
+  overflow: visible;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.14s ease;
+}
+
+.account-btn:hover {
+  background: var(--sage-tint);
+  border-color: var(--sage-light);
+  color: var(--sage-dark);
+}
+
+.account-btn:active {
+  transform: scale(0.94);
+}
+
+.account-btn.is-signed-in {
+  background: var(--sage);
+  border-color: var(--sage);
+  color: #FFFDF9;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.account-btn img.account-avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.sync-status-dot {
+  position: absolute;
+  right: -1px;
+  bottom: -1px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2px solid var(--bg-canvas);
+  background: #4E9A67;
+}
+
+.sync-status-dot.is-syncing {
+  background: var(--ochre);
+}
+
+.sync-status-dot.is-error {
+  background: var(--terracotta);
+}
+
+/* Account Card in Pace View */
+.account-card {
+  background: linear-gradient(150deg, #FFFDF9 0%, #F2F6F3 100%);
+}
+
+.account-card-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.account-identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.account-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--sage-tint);
+  color: var(--sage-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1rem;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.account-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.account-meta {
+  min-width: 0;
+}
+
+.account-name {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.account-sub {
+  font-size: 0.78rem;
+  color: var(--ink-secondary);
+  margin-top: 2px;
+  line-height: 1.4;
+}
+
+.sync-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 6px;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 0.73rem;
+  font-weight: 600;
+  background: var(--sage-tint);
+  color: var(--sage-dark);
+}
+
+.sync-pill.is-syncing {
+  background: var(--ochre-tint);
+  color: var(--ochre-dark);
+}
+
+.sync-pill.is-error {
+  background: var(--terracotta-tint);
+  color: var(--terracotta-dark);
+}
+
+.account-card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.account-card-actions > button {
+  flex: 1;
+}
+
+/* Auth Modal Inside Bottom Sheet */
+.auth-intro {
+  margin: 0 0 12px;
+  font-size: 0.83rem;
+  color: var(--ink-secondary);
+  line-height: 1.5;
+}
+
+.btn-google-nordic {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 16px;
+  border-radius: var(--radius-lg);
+  background: var(--bg-card);
+  border: 1.5px solid var(--border-strong);
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  box-shadow: 0 3px 10px rgba(72, 58, 40, 0.05);
+  transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.14s ease;
+}
+
+.btn-google-nordic:hover:not(:disabled) {
+  background: var(--bg-inset);
+  border-color: var(--sage-light);
+}
+
+.btn-google-nordic:active:not(:disabled) {
+  transform: scale(0.985);
+}
+
+.btn-google-nordic:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0 10px;
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--border-soft);
+}
+
+.auth-mode-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  padding: 4px;
+  background: var(--bg-pill);
+  border-radius: var(--radius-pill);
+  margin-bottom: 14px;
+}
+
+.auth-error-box {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--terracotta-tint);
+  color: var(--terracotta-dark);
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  line-height: 1.45;
+}
+
+.auth-info-box {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--ochre-tint);
+  color: var(--ochre-dark);
+  font-size: 0.8rem;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.auth-footer-links {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -4px;
+}
+
+.btn-link-subtle {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--fjord);
+  padding: 2px 0;
+}
+
+.btn-link-subtle:hover {
+  text-decoration: underline;
+}
+
+
   </style>
 </head>
 <body>
@@ -2184,6 +2455,9 @@ mark.hl {
         </button>
         <button class="icon-btn" id="btn-quick-accent" type="button" aria-label="切換美式或英式發音" title="切換美式/英式發音">
           <span id="accent-badge">US</span>
+        </button>
+        <button class="account-btn" id="btn-account" type="button" aria-label="帳號登入與雲端同步" title="帳號登入與雲端同步">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
         </button>
       </div>
     </header>
@@ -2284,6 +2558,9 @@ mark.hl {
           <h1>我的學習步調</h1>
           <p>不需要一次背完所有字，每天 10 分鐘的間隔複習最符合大腦節奏。</p>
         </div>
+
+        <!-- Account & Cloud Sync Card -->
+        <div class="nordic-card account-card" id="pace-account-card"></div>
 
         <!-- Warm Stats Grid -->
         <div class="stats-grid" id="pace-stats-grid"></div>
@@ -2425,6 +2702,11 @@ mark.hl {
 
   <!-- Warm Toast with Undo -->
   <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <!-- Firebase SDK (Compat v10 for Google & Email Auth + Firestore Sync) -->
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
 
   <script>
 // Echo Words Vocabulary — Part 1: 論證與邏輯 (logic) + 態度與語氣 (tone)
@@ -15781,6 +16063,20 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
   }
 
   let state = loadState();
+  const changeListeners = new Set();
+
+  function onStateChange(fn) {
+    changeListeners.add(fn);
+    return () => changeListeners.delete(fn);
+  }
+
+  function emitChange(source) {
+    changeListeners.forEach((fn) => {
+      try {
+        fn(source || "local");
+      } catch (_) {}
+    });
+  }
 
   function loadState() {
     try {
@@ -15800,12 +16096,73 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
     }
   }
 
-  function saveState() {
+  function saveState(source) {
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
     } catch (_) {
       // Ignore storage quota errors gracefully
     }
+    emitChange(source || "local");
+  }
+
+  function getRawState() {
+    return JSON.parse(JSON.stringify(state));
+  }
+
+  // Smart bidirectional merge when syncing across devices (keeps newest per-word progress + custom words union)
+  function mergeExternalState(remote) {
+    if (!remote || typeof remote !== "object") return getRawState();
+
+    const mergedRecords = Object.assign({}, state.records || {});
+    const remoteRecords = remote.records || {};
+    Object.keys(remoteRecords).forEach((id) => {
+      const rem = remoteRecords[id];
+      const loc = mergedRecords[id];
+      if (!loc) {
+        mergedRecords[id] = rem;
+      } else {
+        const remTs = Math.max(rem.lastReviewed || 0, rem.archivedAt || 0);
+        const locTs = Math.max(loc.lastReviewed || 0, loc.archivedAt || 0);
+        if (remTs > locTs) {
+          mergedRecords[id] = rem;
+        }
+      }
+    });
+
+    // Union custom words by ID
+    const customMap = new Map();
+    (state.customWords || []).forEach((w) => customMap.set(w.id, w));
+    (remote.customWords || []).forEach((w) => {
+      if (!customMap.has(w.id)) customMap.set(w.id, w);
+    });
+
+    // Merge stats conservatively (never shrink progress)
+    const locStats = state.stats || {};
+    const remStats = remote.stats || {};
+    const today = todayISO();
+    const locToday = locStats.todayDate === today ? locStats.todayCount || 0 : 0;
+    const remToday = remStats.todayDate === today ? remStats.todayCount || 0 : 0;
+    const latestStudyDate =
+      (locStats.lastStudyDate || "") >= (remStats.lastStudyDate || "")
+        ? locStats.lastStudyDate || null
+        : remStats.lastStudyDate || null;
+
+    state = {
+      version: 1,
+      records: mergedRecords,
+      customWords: Array.from(customMap.values()),
+      settings: Object.assign({}, state.settings, remote.settings || {}),
+      stats: {
+        todayDate: today,
+        todayCount: Math.max(locToday, remToday),
+        streakDays: Math.max(locStats.streakDays || 0, remStats.streakDays || 0),
+        lastStudyDate: latestStudyDate,
+        totalReviews: Math.max(locStats.totalReviews || 0, remStats.totalReviews || 0)
+      }
+    };
+
+    saveState("remote");
+    return getRawState();
   }
 
   function ensureTodayStats() {
@@ -16189,7 +16546,313 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
     updateSetting,
     exportJSON,
     importJSON,
-    resetAllProgress
+    resetAllProgress,
+    getRawState,
+    mergeExternalState,
+    onStateChange
+  };
+})();
+
+
+// Echo Words — Cloud Auth (Email + Google) & Firestore Automatic Cross-Device Sync
+(function () {
+  // Firebase Web App config for cross-device Email & Google Auth + Firestore sync
+  window.ECHO_CLOUD_CONFIG = window.ECHO_CLOUD_CONFIG || {
+    apiKey: "AIzaSyDGpAVrj2Ne_mmTk6ThZ5dcFoA1KAzTPGM",
+    authDomain: "echo-words.firebaseapp.com",
+    projectId: "echo-words",
+    storageBucket: "echo-words.firebasestorage.app",
+    messagingSenderId: "613725700202",
+    appId: "1:613725700202:web:8d9b31a8ace3f7ecdd8a13"
+  };
+
+  let app = null;
+  let auth = null;
+  let db = null;
+  let currentUser = null;
+  let unsubscribeDoc = null;
+  let pushTimer = null;
+  let syncStatus = "offline"; // 'unconfigured' | 'signed_out' | 'syncing' | 'synced' | 'error' | 'offline'
+  let lastSyncedAt = 0;
+  const listeners = new Set();
+  const CLIENT_ID = "c_" + Math.random().toString(36).slice(2, 10);
+
+  function isConfigured() {
+    const cfg = window.ECHO_CLOUD_CONFIG || {};
+    return Boolean(cfg.apiKey && cfg.projectId && cfg.authDomain);
+  }
+
+  function isSdkLoaded() {
+    return typeof window.firebase !== "undefined" && typeof window.firebase.auth === "function";
+  }
+
+  function notify() {
+    const snapshot = getStatus();
+    listeners.forEach((fn) => {
+      try {
+        fn(snapshot);
+      } catch (_) {}
+    });
+  }
+
+  function setStatus(nextStatus) {
+    syncStatus = nextStatus;
+    notify();
+  }
+
+  function getStatus() {
+    return {
+      configured: isConfigured(),
+      sdkLoaded: isSdkLoaded(),
+      user: currentUser
+        ? {
+            uid: currentUser.uid,
+            email: currentUser.email || "",
+            displayName: currentUser.displayName || "",
+            photoURL: currentUser.photoURL || "",
+            provider:
+              currentUser.providerData && currentUser.providerData[0]
+                ? currentUser.providerData[0].providerId
+                : "password"
+          }
+        : null,
+      syncStatus,
+      lastSyncedAt
+    };
+  }
+
+  function subscribe(fn) {
+    listeners.add(fn);
+    return () => listeners.delete(fn);
+  }
+
+  function friendlyAuthError(err) {
+    const code = (err && err.code) || "";
+    const map = {
+      "auth/invalid-email": "Email 格式不正確，請再確認一下。",
+      "auth/user-not-found": "找不到這個 Email 帳號，請先註冊或改用 Google 登入。",
+      "auth/wrong-password": "密碼不正確，請再試一次或點擊忘記密碼。",
+      "auth/invalid-credential": "Email 或密碼不正確，請再確認一下。",
+      "auth/email-already-in-use": "這個 Email 已經註冊過了，請直接登入。",
+      "auth/weak-password": "密碼至少需要 6 個字元喔。",
+      "auth/too-many-requests": "嘗試次數過多，請稍等幾分鐘再試。",
+      "auth/popup-closed-by-user": "登入視窗已關閉，若要同步進度可隨時再點一次。",
+      "auth/network-request-failed": "目前網路連線不穩定，請稍後再試。",
+      "auth/unauthorized-domain": "此網域尚未加入 Firebase 授權網域清單。"
+    };
+    return map[code] || (err && err.message) || "登入時發生錯誤，請稍後再試。";
+  }
+
+  function userDocRef(uid) {
+    return db.collection("users").doc(uid);
+  }
+
+  async function pushToCloudNow() {
+    if (!currentUser || !db) return false;
+    clearTimeout(pushTimer);
+    pushTimer = null;
+    try {
+      setStatus("syncing");
+      const rawState = window.EchoSRS.getRawState();
+      await userDocRef(currentUser.uid).set(
+        {
+          state: rawState,
+          updatedAt: Date.now(),
+          clientId: CLIENT_ID
+        },
+        { merge: true }
+      );
+      lastSyncedAt = Date.now();
+      setStatus("synced");
+      return true;
+    } catch (err) {
+      console.error("Cloud push failed:", err);
+      setStatus("error");
+      return false;
+    }
+  }
+
+  function schedulePush() {
+    if (!currentUser || !db) return;
+    setStatus("syncing");
+    clearTimeout(pushTimer);
+    pushTimer = setTimeout(() => {
+      pushToCloudNow();
+    }, 900);
+  }
+
+  async function attachUserSync(user) {
+    detachUserSync();
+    if (!user || !db) return;
+
+    setStatus("syncing");
+    const ref = userDocRef(user.uid);
+
+    try {
+      const snap = await ref.get();
+      if (snap.exists && snap.data() && snap.data().state) {
+        const cloudState = snap.data().state;
+        const merged = window.EchoSRS.mergeExternalState(cloudState);
+        await ref.set(
+          {
+            state: merged,
+            updatedAt: Date.now(),
+            clientId: CLIENT_ID
+          },
+          { merge: true }
+        );
+      } else {
+        // First time cloud backup for this account: upload current local progress
+        await ref.set({
+          state: window.EchoSRS.getRawState(),
+          updatedAt: Date.now(),
+          clientId: CLIENT_ID
+        });
+      }
+      lastSyncedAt = Date.now();
+      setStatus("synced");
+    } catch (err) {
+      console.error("Initial cloud sync failed:", err);
+      setStatus("error");
+    }
+
+    // Real-time cross-device updates
+    unsubscribeDoc = ref.onSnapshot(
+      (doc) => {
+        if (!doc.exists) return;
+        const data = doc.data();
+        if (!data || !data.state || data.clientId === CLIENT_ID) return;
+        window.EchoSRS.mergeExternalState(data.state);
+        lastSyncedAt = data.updatedAt || Date.now();
+        setStatus("synced");
+      },
+      (err) => {
+        console.error("Realtime sync listener error:", err);
+      }
+    );
+  }
+
+  function detachUserSync() {
+    clearTimeout(pushTimer);
+    pushTimer = null;
+    if (unsubscribeDoc) {
+      try {
+        unsubscribeDoc();
+      } catch (_) {}
+      unsubscribeDoc = null;
+    }
+  }
+
+  function init() {
+    if (!isConfigured()) {
+      setStatus("unconfigured");
+      return;
+    }
+    if (!isSdkLoaded()) {
+      setStatus("offline");
+      return;
+    }
+
+    try {
+      app = window.firebase.apps && window.firebase.apps.length
+        ? window.firebase.app()
+        : window.firebase.initializeApp(window.ECHO_CLOUD_CONFIG);
+      auth = window.firebase.auth();
+      db = window.firebase.firestore();
+
+      // Handle mobile redirect result cleanly if redirect flow was used
+      auth.getRedirectResult().catch(() => {});
+
+      auth.onAuthStateChanged((user) => {
+        currentUser = user || null;
+        if (currentUser) {
+          attachUserSync(currentUser);
+        } else {
+          detachUserSync();
+          setStatus("signed_out");
+        }
+      });
+
+      // Hook local SRS edits to auto-sync to cloud
+      if (window.EchoSRS && typeof window.EchoSRS.onStateChange === "function") {
+        window.EchoSRS.onStateChange((source) => {
+          if (source === "local" && currentUser) {
+            schedulePush();
+          }
+        });
+      }
+    } catch (err) {
+      console.error("Cloud init error:", err);
+      setStatus("error");
+    }
+  }
+
+  async function signInWithGoogle() {
+    if (!auth) throw new Error("雲端同步尚未完成設定");
+    const provider = new window.firebase.auth.GoogleAuthProvider();
+    provider.setCustomParameters({ prompt: "select_account" });
+    try {
+      await auth.signInWithPopup(provider);
+    } catch (err) {
+      if (
+        err &&
+        (err.code === "auth/popup-blocked" ||
+          err.code === "auth/operation-not-supported-in-this-environment")
+      ) {
+        await auth.signInWithRedirect(provider);
+        return;
+      }
+      throw new Error(friendlyAuthError(err));
+    }
+  }
+
+  async function signInWithEmail(email, password) {
+    if (!auth) throw new Error("雲端同步尚未完成設定");
+    try {
+      await auth.signInWithEmailAndPassword(email.trim(), password);
+    } catch (err) {
+      throw new Error(friendlyAuthError(err));
+    }
+  }
+
+  async function signUpWithEmail(email, password, displayName) {
+    if (!auth) throw new Error("雲端同步尚未完成設定");
+    try {
+      const cred = await auth.createUserWithEmailAndPassword(email.trim(), password);
+      if (displayName && cred.user) {
+        await cred.user.updateProfile({ displayName: displayName.trim() });
+      }
+    } catch (err) {
+      throw new Error(friendlyAuthError(err));
+    }
+  }
+
+  async function sendPasswordReset(email) {
+    if (!auth) throw new Error("雲端同步尚未完成設定");
+    try {
+      await auth.sendPasswordResetEmail(email.trim());
+    } catch (err) {
+      throw new Error(friendlyAuthError(err));
+    }
+  }
+
+  async function signOut() {
+    if (!auth) return;
+    detachUserSync();
+    await auth.signOut();
+  }
+
+  window.EchoCloud = {
+    init,
+    isConfigured,
+    getStatus,
+    subscribe,
+    signInWithGoogle,
+    signInWithEmail,
+    signUpWithEmail,
+    sendPasswordReset,
+    signOut,
+    pushToCloudNow
   };
 })();
 
@@ -16198,6 +16861,7 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
 (function () {
   const SRS = window.EchoSRS;
   const Audio = window.EchoAudio;
+  const Cloud = window.EchoCloud;
 
   // App UI State
   const ui = {
@@ -16220,7 +16884,9 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
     speaker: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>`,
     speakerSm: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>`,
     checkRemove: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>`,
-    spark: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>`
+    spark: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>`,
+    user: `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>`,
+    google: `<svg width="18" height="18" viewBox="0 0 24 24"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.2-2.27H12v4.51h6.47a5.54 5.54 0 0 1-2.4 3.63v3h3.88c2.27-2.09 3.54-5.17 3.54-8.87z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.94-2.91l-3.88-3c-1.07.72-2.45 1.15-4.06 1.15-3.13 0-5.78-2.11-6.73-4.96H1.26v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.27 14.28A7.2 7.2 0 0 1 4.9 12c0-.79.14-1.56.37-2.28v-3.1H1.26A12 12 0 0 0 0 12c0 1.94.46 3.77 1.26 5.38l4.01-3.1z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.45-3.45C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.26 6.62l4.01 3.1c.95-2.85 3.6-4.97 6.73-4.97z"/></svg>`
   };
 
   const MEMORY_TYPE_ICON = {
@@ -16281,6 +16947,283 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
     if (accentBadge) {
       accentBadge.textContent = settings.accent === "en-GB" ? "UK" : "US";
     }
+    updateAccountButton();
+  }
+
+  function formatSyncTime(ts) {
+    if (!ts) return "已連線";
+    const diffSec = Math.floor((Date.now() - ts) / 1000);
+    if (diffSec < 30) return "剛才";
+    if (diffSec < 3600) return `${Math.floor(diffSec / 60)} 分鐘前`;
+    const d = new Date(ts);
+    return `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
+  }
+
+  function updateAccountButton() {
+    const btn = document.getElementById("btn-account");
+    if (!btn || !Cloud) return;
+    const st = Cloud.getStatus();
+    if (st.user) {
+      btn.classList.add("is-signed-in");
+      const initial = (st.user.displayName || st.user.email || "U").slice(0, 1).toUpperCase();
+      const dotCls =
+        st.syncStatus === "syncing"
+          ? "is-syncing"
+          : st.syncStatus === "error"
+          ? "is-error"
+          : "";
+      btn.innerHTML = st.user.photoURL
+        ? `<img class="account-avatar" src="${escapeHtml(st.user.photoURL)}" alt="帳號頭像" /><span class="sync-status-dot ${dotCls}"></span>`
+        : `<span>${escapeHtml(initial)}</span><span class="sync-status-dot ${dotCls}"></span>`;
+      btn.title = `${st.user.displayName || st.user.email}（雲端同步）`;
+    } else {
+      btn.classList.remove("is-signed-in");
+      btn.innerHTML = ICONS.user;
+      btn.title = "登入以自動同步學習進度";
+    }
+  }
+
+  function renderAccountCard() {
+    const card = document.getElementById("pace-account-card");
+    if (!card || !Cloud) return;
+    const st = Cloud.getStatus();
+
+    if (st.user) {
+      const displayName = st.user.displayName || st.user.email.split("@")[0] || "學習者";
+      const initial = displayName.slice(0, 1).toUpperCase();
+      let pillText = `☁️ 已自動同步至雲端 · ${formatSyncTime(st.lastSyncedAt)}`;
+      let pillCls = "";
+      if (st.syncStatus === "syncing") {
+        pillText = "☁️ 正在同步進度…";
+        pillCls = "is-syncing";
+      } else if (st.syncStatus === "error") {
+        pillText = "⚠️ 暫時無法同步，將稍後重試";
+        pillCls = "is-error";
+      }
+
+      card.innerHTML = `
+        <div class="account-card-row">
+          <div class="account-identity">
+            <div class="account-circle">
+              ${
+                st.user.photoURL
+                  ? `<img src="${escapeHtml(st.user.photoURL)}" alt="頭像" />`
+                  : escapeHtml(initial)
+              }
+            </div>
+            <div class="account-meta">
+              <div class="account-name">${escapeHtml(displayName)}</div>
+              <div class="account-sub">${escapeHtml(st.user.email)}</div>
+              <span class="sync-pill ${pillCls}">${escapeHtml(pillText)}</span>
+            </div>
+          </div>
+        </div>
+        <div class="account-card-actions">
+          <button type="button" class="btn-outline" id="btn-pace-sync-now">立即同步</button>
+          <button type="button" class="btn-outline" id="btn-pace-signout">登出帳號</button>
+        </div>
+      `;
+
+      document.getElementById("btn-pace-sync-now").addEventListener("click", async () => {
+        const ok = await Cloud.pushToCloudNow();
+        showToast(ok ? "進度已同步到雲端 ☁️" : "同步失敗，請檢查網路連線");
+      });
+      document.getElementById("btn-pace-signout").addEventListener("click", async () => {
+        await Cloud.signOut();
+        showToast("已登出帳號，本機進度仍安全保留");
+      });
+    } else {
+      card.innerHTML = `
+        <div class="account-card-row">
+          <div class="account-identity">
+            <div class="account-circle">☁️</div>
+            <div class="account-meta">
+              <div class="account-name">跨裝置雲端同步</div>
+              <div class="account-sub">登入 Google 或 Email 帳號，換手機或瀏覽器進度自動跟著走。</div>
+            </div>
+          </div>
+        </div>
+        <div class="account-card-actions">
+          <button type="button" class="btn-reveal-primary" id="btn-pace-open-auth" style="padding:12px 16px;font-size:0.9rem;">登入 / 註冊帳號</button>
+        </div>
+      `;
+      document.getElementById("btn-pace-open-auth").addEventListener("click", () => openAccountSheet("login"));
+    }
+  }
+
+  function openAccountSheet(initialMode) {
+    if (!Cloud) return;
+    const st = Cloud.getStatus();
+
+    // If already signed in, show cozy Account & Sync sheet
+    if (st.user) {
+      const displayName = st.user.displayName || st.user.email.split("@")[0] || "學習者";
+      const initial = displayName.slice(0, 1).toUpperCase();
+      const providerLabel = st.user.provider === "google.com" ? "Google 帳號連結" : "Email 帳號登入";
+
+      const html = `
+        <div class="account-identity" style="margin-bottom:16px;">
+          <div class="account-circle" style="width:52px;height:52px;font-size:1.15rem;">
+            ${
+              st.user.photoURL
+                ? `<img src="${escapeHtml(st.user.photoURL)}" alt="頭像" />`
+                : escapeHtml(initial)
+            }
+          </div>
+          <div class="account-meta">
+            <div class="account-name" style="font-size:1.05rem;">${escapeHtml(displayName)}</div>
+            <div class="account-sub">${escapeHtml(st.user.email)} · ${escapeHtml(providerLabel)}</div>
+            <span class="sync-pill">☁️ 每次複習或移除單字皆自動雲端備份</span>
+          </div>
+        </div>
+        <div class="account-card-actions">
+          <button type="button" class="btn-reveal-primary" id="sheet-sync-now" style="padding:12px 16px;font-size:0.9rem;">立即同步至雲端</button>
+          <button type="button" class="btn-outline" id="sheet-signout">登出</button>
+        </div>
+      `;
+      openSheet("我的雲端帳號", html);
+
+      document.getElementById("sheet-sync-now").addEventListener("click", async () => {
+        const ok = await Cloud.pushToCloudNow();
+        closeSheet();
+        showToast(ok ? "已成功同步最新進度 ☁️" : "同步失敗，請稍後再試");
+      });
+      document.getElementById("sheet-signout").addEventListener("click", async () => {
+        await Cloud.signOut();
+        closeSheet();
+        showToast("已登出帳號");
+      });
+      return;
+    }
+
+    // Signed-out Auth Sheet (Google + Email/Password Login/Register)
+    let mode = initialMode || "login";
+
+    function renderAuthBody(errMsg) {
+      const configured = Cloud.isConfigured();
+      return `
+        <p class="auth-intro">登入後，你背熟移除的單字、記憶曲線排程與自訂單字會自動合併並同步到所有裝置。</p>
+
+        ${
+          !configured
+            ? `<div class="auth-info-box">🌿 雲端同步介面已就緒，連結你的免費 Firebase 專案設定後即可立即啟用 Google 與 Email 跨裝置登入。</div>`
+            : ""
+        }
+        ${errMsg ? `<div class="auth-error-box" id="auth-error-msg">${escapeHtml(errMsg)}</div>` : ""}
+
+        <button type="button" class="btn-google-nordic" id="btn-auth-google" ${!configured ? "disabled" : ""}>
+          ${ICONS.google}
+          <span>使用 Google 帳號繼續</span>
+        </button>
+
+        <div class="auth-divider">或使用一般 Email 帳號</div>
+
+        <div class="auth-mode-tabs">
+          <button type="button" class="seg-btn ${mode === "login" ? "active" : ""}" data-auth-mode="login">登入</button>
+          <button type="button" class="seg-btn ${mode === "signup" ? "active" : ""}" data-auth-mode="signup">註冊新帳號</button>
+        </div>
+
+        <form id="auth-email-form" class="form-stack">
+          ${
+            mode === "signup"
+              ? `<div class="form-field">
+                  <label for="auth-name">暱稱（選填）</label>
+                  <input id="auth-name" type="text" placeholder="例如：Yiting" autocomplete="name" />
+                </div>`
+              : ""
+          }
+          <div class="form-field">
+            <label for="auth-email">Email 信箱</label>
+            <input id="auth-email" type="email" required placeholder="you@example.com" autocomplete="email" />
+          </div>
+          <div class="form-field">
+            <label for="auth-password">密碼${mode === "signup" ? "（至少 6 個字元）" : ""}</label>
+            <input id="auth-password" type="password" required minlength="6" placeholder="請輸入密碼" autocomplete="${mode === "signup" ? "new-password" : "current-password"}" />
+          </div>
+          ${
+            mode === "login"
+              ? `<div class="auth-footer-links">
+                  <button type="button" class="btn-link-subtle" id="btn-auth-reset">忘記密碼？</button>
+                </div>`
+              : ""
+          }
+          <button type="submit" class="btn-reveal-primary" id="btn-auth-submit" ${!configured ? "disabled" : ""}>
+            ${mode === "login" ? "使用 Email 登入" : "建立帳號並開始同步"}
+          </button>
+        </form>
+      `;
+    }
+
+    function mountAuthSheet(errMsg) {
+      openSheet("登入與雲端同步", renderAuthBody(errMsg));
+
+      document.querySelectorAll("[data-auth-mode]").forEach((b) => {
+        b.addEventListener("click", () => {
+          mode = b.dataset.authMode;
+          mountAuthSheet("");
+        });
+      });
+
+      const btnGoogle = document.getElementById("btn-auth-google");
+      if (btnGoogle) {
+        btnGoogle.addEventListener("click", async () => {
+          btnGoogle.disabled = true;
+          try {
+            await Cloud.signInWithGoogle();
+            closeSheet();
+            showToast("已連結 Google 帳號並開始同步進度 ☁️");
+          } catch (err) {
+            mountAuthSheet(err.message);
+          }
+        });
+      }
+
+      const btnReset = document.getElementById("btn-auth-reset");
+      if (btnReset) {
+        btnReset.addEventListener("click", async () => {
+          const emailVal = (document.getElementById("auth-email").value || "").trim();
+          if (!emailVal) {
+            mountAuthSheet("請先在上方輸入你的 Email 信箱，再點一次忘記密碼。");
+            return;
+          }
+          try {
+            await Cloud.sendPasswordReset(emailVal);
+            showToast(`已寄送重設密碼信件至 ${emailVal} ✉️`);
+          } catch (err) {
+            mountAuthSheet(err.message);
+          }
+        });
+      }
+
+      const form = document.getElementById("auth-email-form");
+      if (form) {
+        form.addEventListener("submit", async (e) => {
+          e.preventDefault();
+          const email = document.getElementById("auth-email").value.trim();
+          const password = document.getElementById("auth-password").value;
+          const nameInput = document.getElementById("auth-name");
+          const displayName = nameInput ? nameInput.value.trim() : "";
+          const submitBtn = document.getElementById("btn-auth-submit");
+          if (submitBtn) submitBtn.disabled = true;
+
+          try {
+            if (mode === "signup") {
+              await Cloud.signUpWithEmail(email, password, displayName);
+              closeSheet();
+              showToast("帳號建立完成，進度已自動雲端同步 🌿");
+            } else {
+              await Cloud.signInWithEmail(email, password);
+              closeSheet();
+              showToast("歡迎回來！已同步你的雲端學習進度 ☁️");
+            }
+          } catch (err) {
+            mountAuthSheet(err.message);
+          }
+        });
+      }
+    }
+
+    mountAuthSheet("");
   }
 
   // ==================== TOAST WITH UNDO ====================
@@ -17106,6 +18049,7 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
 
   // ==================== VIEW 4: PACE & SETTINGS ====================
   function renderPaceView() {
+    renderAccountCard();
     const s = SRS.getSummary();
     const settings = SRS.getSettings();
 
@@ -17392,6 +18336,7 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
 
     // Top Header shortcuts
     document.getElementById("btn-top-progress").addEventListener("click", () => switchView("pace"));
+    document.getElementById("btn-account").addEventListener("click", () => openAccountSheet("login"));
     document.getElementById("btn-quick-accent").addEventListener("click", () => {
       const cur = SRS.getSettings().accent;
       const next = cur === "en-US" ? "en-GB" : "en-US";
@@ -17612,6 +18557,26 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
     bindGlobalEvents();
     updateHeaderStats();
     startNewSession("all");
+
+    if (Cloud) {
+      Cloud.subscribe(() => {
+        updateAccountButton();
+        if (ui.activeView === "pace") renderAccountCard();
+      });
+      Cloud.init();
+    }
+
+    if (SRS && typeof SRS.onStateChange === "function") {
+      SRS.onStateChange((source) => {
+        if (source === "remote") {
+          updateHeaderStats();
+          if (ui.activeView === "study") renderStudyView(false);
+          else if (ui.activeView === "explore") renderExploreView();
+          else if (ui.activeView === "wordbook") renderWordbookView();
+          else if (ui.activeView === "pace") renderPaceView();
+        }
+      });
+    }
   }
 
   if (document.readyState === "loading") {
