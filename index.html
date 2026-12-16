@@ -2630,10 +2630,10 @@ mark.hl {
               <div class="setting-desc">微學習組數讓大腦保持專注不疲勞</div>
             </div>
             <div class="setting-toggle-group" id="setting-session-size">
-              <button type="button" data-val="5" class="chip-opt">5</button>
               <button type="button" data-val="10" class="chip-opt">10</button>
-              <button type="button" data-val="15" class="chip-opt">15</button>
               <button type="button" data-val="20" class="chip-opt">20</button>
+              <button type="button" data-val="30" class="chip-opt">30</button>
+              <button type="button" data-val="50" class="chip-opt">50</button>
             </div>
           </div>
         </div>
@@ -50566,6 +50566,16 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
 
   // Ebbinghaus-inspired gentle interval progression (days)
   const INTERVAL_STEPS = [1, 3, 7, 14, 30];
+  const ALLOWED_SESSION_SIZES = [10, 20, 30, 50];
+
+  function normalizeSessionSize(val) {
+    const n = Number(val);
+    if (ALLOWED_SESSION_SIZES.includes(n)) return n;
+    if (n <= 10 || !Number.isFinite(n)) return 10;
+    if (n <= 20) return 20;
+    if (n <= 35) return 30;
+    return 50;
+  }
 
   function todayISO() {
     const d = new Date();
@@ -50626,11 +50636,13 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
       if (!raw) return defaultState();
       const parsed = JSON.parse(raw);
       const base = defaultState();
+      const mergedSettings = Object.assign(base.settings, parsed.settings || {});
+      mergedSettings.sessionSize = normalizeSessionSize(mergedSettings.sessionSize);
       return {
         version: 1,
         records: parsed.records || {},
         customWords: Array.isArray(parsed.customWords) ? parsed.customWords : [],
-        settings: Object.assign(base.settings, parsed.settings || {}),
+        settings: mergedSettings,
         stats: Object.assign(base.stats, parsed.stats || {})
       };
     } catch (_) {
@@ -50689,11 +50701,14 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
         ? locStats.lastStudyDate || null
         : remStats.lastStudyDate || null;
 
+    const mergedSettings = Object.assign({}, state.settings, remote.settings || {});
+    mergedSettings.sessionSize = normalizeSessionSize(mergedSettings.sessionSize);
+
     state = {
       version: 1,
       records: mergedRecords,
       customWords: Array.from(customMap.values()),
-      settings: Object.assign({}, state.settings, remote.settings || {}),
+      settings: mergedSettings,
       stats: {
         todayDate: today,
         todayCount: Math.max(locToday, remToday),
@@ -50771,11 +50786,19 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
     return rec.nextReview <= now;
   }
 
+  // Count opening/inspecting a word card from the Wordbook toward today's review count
+  function recordInspectView(id) {
+    if (!id) return;
+    recordStudyActivity();
+    saveState();
+  }
+
   // Review a word with brain-friendly 3-level rating:
   // 'again' (還不熟 -> re-queue in current session + reset step)
   // 'hard'  (有點印象 -> short 1-day interval)
   // 'good'  (記住了 -> expanding Ebbinghaus interval 1 -> 3 -> 7 -> 14 -> 30d)
-  function reviewWord(id, rating) {
+  function reviewWord(id, rating, opts) {
+    const options = opts || {};
     const prev = getRecord(id);
     const now = Date.now();
     let next = Object.assign({}, prev);
@@ -50815,7 +50838,9 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
     }
 
     state.records[id] = next;
-    recordStudyActivity();
+    if (!options.skipActivityCount) {
+      recordStudyActivity();
+    }
     saveState();
 
     return {
@@ -50827,7 +50852,8 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
   }
 
   // Effortless 1-tap delete / archive mastered word so it never appears again
-  function archiveWord(id) {
+  function archiveWord(id, opts) {
+    const options = opts || {};
     const prev = state.records[id] ? Object.assign({}, state.records[id]) : null;
     const now = Date.now();
     const next = Object.assign(getRecord(id), {
@@ -50836,7 +50862,9 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
       archivedAt: now
     });
     state.records[id] = next;
-    recordStudyActivity();
+    if (!options.skipActivityCount) {
+      recordStudyActivity();
+    }
     saveState();
     return prev;
   }
@@ -51035,7 +51063,7 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
   }
 
   function updateSetting(key, value) {
-    state.settings[key] = value;
+    state.settings[key] = key === "sessionSize" ? normalizeSessionSize(value) : value;
     saveState();
   }
 
@@ -51049,11 +51077,13 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
       throw new Error("備份檔案格式不正確");
     }
     const base = defaultState();
+    const importedSettings = Object.assign(base.settings, parsed.settings || {});
+    importedSettings.sessionSize = normalizeSessionSize(importedSettings.sessionSize);
     state = {
       version: 1,
       records: parsed.records || {},
       customWords: Array.isArray(parsed.customWords) ? parsed.customWords : [],
-      settings: Object.assign(base.settings, parsed.settings || {}),
+      settings: importedSettings,
       stats: Object.assign(base.stats, parsed.stats || {})
     };
     saveState();
@@ -51075,6 +51105,7 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
     getRecord,
     isArchived,
     isDue,
+    recordInspectView,
     reviewWord,
     archiveWord,
     restoreWord,
@@ -52705,13 +52736,26 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
   function openWordDetailSheet(wordId) {
     const word = SRS.getWordById(wordId);
     if (!word) return;
+
+    // Count inspecting this word card toward today's review count immediately
+    SRS.recordInspectView(word.id);
+    const countedOnOpen = true;
+    updateHeaderStats();
+
+    const rec = SRS.getRecord(word.id);
     const archived = SRS.isArchived(word.id);
     const cat = getCategoryInfo(word.category);
+    const stageMeta = archived
+      ? { label: "已熟記移除", cls: "is-review" }
+      : getStageMeta(rec);
 
     const html = `
       <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;">
         <div>
-          <span class="cat-badge">${cat.icon} ${escapeHtml(cat.name)}</span>
+          <div class="meta-badges">
+            <span class="cat-badge">${cat.icon} ${escapeHtml(cat.name)}</span>
+            <span class="stage-badge ${stageMeta.cls}">${escapeHtml(stageMeta.label)}</span>
+          </div>
           <h3 class="back-word" style="margin-top:8px;">${escapeHtml(word.word)}</h3>
           ${word.ipa ? `<div class="back-ipa">${escapeHtml(word.ipa)}</div>` : ""}
         </div>
@@ -52720,11 +52764,27 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
 
       ${renderRichCardBody(word)}
 
-      <div style="margin-top:16px;display:flex;flex-direction:column;gap:8px;">
+      <div style="margin-top:16px;display:flex;flex-direction:column;gap:10px;">
         ${
           archived
             ? `<button type="button" class="btn-reveal-primary" id="sheet-restore-btn">復原到學習單字庫</button>`
-            : `<button type="button" class="btn-reveal-primary" id="sheet-archive-btn">✓ 我背熟了，移出單字庫不再出現</button>`
+            : `<div class="rating-grid">
+                <button type="button" class="rate-btn rate-again" data-sheet-rate="again">
+                  <span class="rate-title">還不熟</span>
+                  <span class="rate-sub">排入稍後複習</span>
+                </button>
+                <button type="button" class="rate-btn rate-hard" data-sheet-rate="hard">
+                  <span class="rate-title">有點印象</span>
+                  <span class="rate-sub">明天再溫習</span>
+                </button>
+                <button type="button" class="rate-btn rate-good" data-sheet-rate="good">
+                  <span class="rate-title">記住了</span>
+                  <span class="rate-sub">${escapeHtml(nextGoodIntervalLabel(rec))}</span>
+                </button>
+              </div>
+              <button type="button" class="btn-master-footer" id="sheet-archive-btn">
+                ✓ 這個字已經背熟了，移出單字庫不再出現
+              </button>`
         }
         ${
           word.isCustom
@@ -52736,15 +52796,56 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
 
     openSheet("單字筆記卡", html);
 
+    document.querySelectorAll("[data-sheet-rate]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const rating = btn.dataset.sheetRate;
+        const res = SRS.reviewWord(word.id, rating, { skipActivityCount: countedOnOpen });
+        if (rating === "again") {
+          ui.sessionQueue = ui.sessionQueue.filter((id) => id !== word.id);
+          const insertAt = Math.min(1, ui.sessionQueue.length);
+          ui.sessionQueue.splice(insertAt, 0, word.id);
+        } else {
+          ui.sessionQueue = ui.sessionQueue.filter((id) => id !== word.id);
+        }
+        closeSheet();
+        updateHeaderStats();
+        if (ui.activeView === "wordbook") renderWordbookView();
+        else if (ui.activeView === "explore") renderExploreView();
+        else if (ui.activeView === "pace") renderPaceView();
+
+        if (rating === "again") {
+          showToast(`「${word.word}」已標記還不熟，已排入今日記憶進程 🌿`);
+        } else if (res.suggestArchive) {
+          showToast(
+            `「${word.word}」已連續記住 ${res.record.reps} 次！要移出字庫嗎？`,
+            "移出不再出現",
+            () => {
+              SRS.archiveWord(word.id, { skipActivityCount: true });
+              updateHeaderStats();
+              if (ui.activeView === "wordbook") renderWordbookView();
+              showToast(`已移除「${word.word}」`, "復原", () => {
+                SRS.restoreWord(word.id);
+                updateHeaderStats();
+                if (ui.activeView === "wordbook") renderWordbookView();
+              });
+            }
+          );
+        } else {
+          showToast(`「${word.word}」已進入複習進程：${res.nextIntervalLabel} 🌿`);
+        }
+      });
+    });
+
     const archBtn = document.getElementById("sheet-archive-btn");
     if (archBtn) {
       archBtn.addEventListener("click", () => {
-        SRS.archiveWord(word.id);
+        SRS.archiveWord(word.id, { skipActivityCount: countedOnOpen });
         ui.sessionQueue = ui.sessionQueue.filter((id) => id !== word.id);
         closeSheet();
         updateHeaderStats();
         if (ui.activeView === "wordbook") renderWordbookView();
         else if (ui.activeView === "explore") renderExploreView();
+        else if (ui.activeView === "pace") renderPaceView();
         showToast(`已移除「${word.word}」，之後不再出現`, "復原", () => {
           SRS.restoreWord(word.id);
           updateHeaderStats();
@@ -52988,6 +53089,9 @@ window.VOCAB_PAIRS = (window.VOCAB_PAIRS || []).concat([
     document.querySelectorAll("#setting-session-size .chip-opt").forEach((btn) => {
       btn.addEventListener("click", () => {
         SRS.updateSetting("sessionSize", Number(btn.dataset.val));
+        if (ui.sessionCompletedCount === 0) {
+          startNewSession(ui.deckFilter);
+        }
         updateHeaderStats();
         renderPaceView();
         showToast(`每組學習字數已調整為 ${btn.dataset.val} 字`);
